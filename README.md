@@ -127,9 +127,9 @@ If you use this data in a project, attribution to [TradingCardDex.com](https://t
 | Sun & Moon | 18 |
 | Sword & Shield | 25 |
 | Scarlet & Violet | 18 |
-| Mega Evolution | 3 |
+| Mega Evolution | 7 |
 
-**Total: 171 sets across 17 series**
+**Total: 175 sets across 17 series**
 
 ---
 
@@ -198,9 +198,9 @@ If you use this data in a project, attribution to [TradingCardDex.com](https://t
 | Sandstorm | `EX/Pokemon-Sandstorm.csv` |
 | Dragon | `EX/Pokemon-Dragon.csv` |
 | Team Magma vs Team Aqua | `EX/Pokemon-Team-Magma-vs-Team-Aqua.csv` |
+| Hidden Legends | `EX/Pokemon-Hidden-Legends.csv` |
 | EX Trainer Kit Latias | `EX/Pokemon-EX-Trainer-Kit-Latias.csv` |
 | EX Trainer Kit Latios | `EX/Pokemon-EX-Trainer-Kit-Latios.csv` |
-| Hidden Legends | `EX/Pokemon-Hidden-Legends.csv` |
 | FireRed & LeafGreen | `EX/Pokemon-FireRed-and-LeafGreen.csv` |
 | Team Rocket Returns | `EX/Pokemon-Team-Rocket-Returns.csv` |
 | Deoxys | `EX/Pokemon-Deoxys.csv` |
@@ -365,8 +365,8 @@ If you use this data in a project, attribution to [TradingCardDex.com](https://t
 | Set Name | File |
 |---|---|
 | Scarlet & Violet Black Star Promos | `Scarlet & Violet/Pokemon-Scarlet-and-Violet-Black-Star-Promos.csv` |
-| Scarlet & Violet Energies | `Scarlet & Violet/Pokemon-Scarlet-and-Violet-Energies.csv` |
 | Scarlet & Violet | `Scarlet & Violet/Pokemon-Scarlet-and-Violet.csv` |
+| Scarlet & Violet Energies | `Scarlet & Violet/Pokemon-Scarlet-and-Violet-Energies.csv` |
 | Paldea Evolved | `Scarlet & Violet/Pokemon-Paldea-Evolved.csv` |
 | Obsidian Flames | `Scarlet & Violet/Pokemon-Obsidian-Flames.csv` |
 | 151 | `Scarlet & Violet/Pokemon-151.csv` |
@@ -380,16 +380,20 @@ If you use this data in a project, attribution to [TradingCardDex.com](https://t
 | Prismatic Evolutions | `Scarlet & Violet/Pokemon-Prismatic-Evolutions.csv` |
 | Journey Together | `Scarlet & Violet/Pokemon-Journey-Together.csv` |
 | Destined Rivals | `Scarlet & Violet/Pokemon-Destined-Rivals.csv` |
-| Black Bolt | `Scarlet & Violet/Pokemon-Black-Bolt.csv` |
 | White Flare | `Scarlet & Violet/Pokemon-White-Flare.csv` |
+| Black Bolt | `Scarlet & Violet/Pokemon-Black-Bolt.csv` |
 
-### Mega Evolution (3 sets)
+### Mega Evolution (7 sets)
 
 | Set Name | File |
 |---|---|
 | Mega Evolution | `Mega Evolution/Pokemon-Mega-Evolution.csv` |
 | Phantasmal Flames | `Mega Evolution/Pokemon-Phantasmal-Flames.csv` |
 | Ascended Heroes | `Mega Evolution/Pokemon-Ascended-Heroes.csv` |
+| Perfect Order | `Mega Evolution/Pokemon-Perfect-Order.csv` |
+| Chaos Rising | `Mega Evolution/Pokemon-Chaos-Rising.csv` |
+| Pitch Black | `Mega Evolution/Pokemon-Pitch-Black.csv` |
+| 30th Celebration | `Mega Evolution/Pokemon-30th-Celebration.csv` |
 
 ## License
 
