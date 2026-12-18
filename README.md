@@ -67,15 +67,15 @@ const csv = await response.text();
 
 ## About Trading Card Dex
 
-Trading Card Dex (TCD) is a free card database and collection app for 17+ trading card games. The [Pokemon Card Database](https://pokemon.tradingcarddex.com/database) covers every Pokemon TCG set with high-res card art, 3D card viewer, rarity, market prices, and full-text search.
+Trading Card Dex (TCD) is a free card database and collection app for 17+ trading card games. The [Pokemon Card Database](https://pokemon.tradingcarddex.com/database) covers every Pokemon TCG set with high-res card art, 3D card viewer, rarity, market prices, and full-text search. Track live TCG prices and historical price charts on [Cardlytics](https://cardlytics.app).
 
 ### Connect
 
 - 🌐 [Trading Card Dex](https://tradingcarddex.com)
 - 🎴 [Pokemon Card Database](https://pokemon.tradingcarddex.com/database)
+- 📈 [Cardlytics (TCG Prices & History)](https://cardlytics.app)
 - 📌 [Pinterest](https://www.pinterest.com/tradingcarddex/)
 - 𝕏 [Twitter / X](https://x.com/tradingcard_dex)
-- 🔵 [Reddit](https://www.reddit.com/r/TradingCardDex/)
 - 📘 [Facebook](https://www.facebook.com/tradingcarddex)
 - ⚙️ [GitHub](https://github.com/tradingcarddex)
 - ▶️ [YouTube](https://www.youtube.com/@tradingcarddex)
