@@ -4,13 +4,13 @@ Clean, auto-updated CSV checklists for every Pokemon TCG set (**176 sets**, **20
 
 **Browse the full [Pokemon Card Database](https://pokemon.tradingcarddex.com/database)** with high-res card art, 3D card viewer, set statistics, and filters — completely free.
 
-Maintained by **[Trading Card Dex](https://tradingcarddex.com)**, a free trading card database covering 17 TCGs.
+Maintained by **[Trading Card Dex](https://tradingcarddex.com)** — Trading Card Dex (TCD) is a free card database and collection app for 17+ trading card games.
 
 ---
 
 ## What's Inside
 
-Each set CSV includes four columns:
+This repository contains CSV files for every Pokemon TCG set ever released. Each set CSV includes four columns:
 
 | Field | Description |
 |---|---|
@@ -25,29 +25,84 @@ Sets are organized by series folder. Updated automatically every week when new s
 
 ## Quick Start
 
-### Google Sheets (Live Auto-Updating Set Checklist — No Coding)
-
-Paste into any cell in Google Sheets:
-
-```
-=IMPORTDATA("https://raw.githubusercontent.com/tradingcarddex/Pokemon-Card-CSV/main/Scarlet%20%26%20Violet/Pokemon-151.csv")
-```
-
 ### Download a Single Set
 
 ```bash
 curl -O "https://raw.githubusercontent.com/tradingcarddex/Pokemon-Card-CSV/main/Scarlet%20%26%20Violet/Pokemon-151.csv"
 ```
 
-### Python (pandas)
+### Use in Google Sheets (No Coding Required)
+
+Paste this formula into any cell to import a set directly into your spreadsheet:
+
+```
+=IMPORTDATA("https://raw.githubusercontent.com/tradingcarddex/Pokemon-Card-CSV/main/Scarlet%20%26%20Violet/Pokemon-151.csv")
+```
+
+### Use in Python
 
 ```python
 import pandas as pd
+
 df = pd.read_csv("https://raw.githubusercontent.com/tradingcarddex/Pokemon-Card-CSV/main/Scarlet%20%26%20Violet/Pokemon-151.csv")
 print(df.head())
 ```
 
+### Use in JavaScript
+
+```javascript
+const response = await fetch("https://raw.githubusercontent.com/tradingcarddex/Pokemon-Card-CSV/main/Scarlet%20%26%20Violet/Pokemon-151.csv");
+const csv = await response.text();
+```
+
 ---
+
+## Available Sets
+
+This Pokemon card database includes every English-language Pokemon TCG set. A few highlights:
+
+| Era | Example Sets | Status |
+|---|---|---|
+| Base Era (1999-2003) | Base Set, Jungle, Fossil, Team Rocket, Gym Heroes, Neo Genesis | ✅ Complete |
+| EX Era (2003-2007) | Ruby & Sapphire, FireRed & LeafGreen, Delta Species, Dragon Frontiers | ✅ Complete |
+| Diamond & Pearl (2007-2010) | Diamond & Pearl, Mysterious Treasures, Legends Awakened, Platinum | ✅ Complete |
+| Black & White (2011-2013) | Black & White, Noble Victories, Boundaries Crossed, Plasma Storm | ✅ Complete |
+| XY Era (2014-2017) | XY, Flashfire, Phantom Forces, Roaring Skies, Evolutions | ✅ Complete |
+| Sun & Moon (2017-2020) | Sun & Moon, Guardians Rising, Burning Shadows, Cosmic Eclipse | ✅ Complete |
+| Sword & Shield (2020-2023) | Sword & Shield, Evolving Skies, Brilliant Stars, Crown Zenith | ✅ Complete |
+| Scarlet & Violet (2023-2025) | Scarlet & Violet, Paldea Evolved, 151, Prismatic Evolutions, Destined Rivals | ✅ Complete |
+| Mega Evolution (2025-present) | Mega Evolution, Phantasmal Flames, Ascended Heroes, 30th Celebration | ✅ Complete |
+| Promos & Special | SWSH Promos, SVP Promos, McDonald's Promos, Celebrations | ✅ Complete |
+
+## Who Uses This
+
+- **Collectors** building personal checklists and tracking their collections
+- **Content creators** referencing card data for articles, videos, and guides
+- **Data enthusiasts** analyzing rarity distributions and set compositions
+
+---
+
+## About Trading Card Dex
+
+Trading Card Dex (TCD) is a free card database and collection app for 17+ trading card games. The [Pokemon Card Database](https://pokemon.tradingcarddex.com/database) covers every Pokemon TCG set with high-res card art, 3D card viewer, rarity, market prices, and full-text search.
+
+### Connect
+
+- 🌐 [Trading Card Dex](https://tradingcarddex.com)
+- 🔴 [Pokemon Card Database](https://pokemon.tradingcarddex.com/database)
+- 📌 [Pinterest](https://www.pinterest.com/tradingcarddex/)
+- 𝕏 [Twitter / X](https://x.com/tradingcard_dex)
+- 🔵 [Reddit](https://www.reddit.com/r/TradingCardDex/)
+- 📘 [Facebook](https://www.facebook.com/tradingcarddex)
+- ⚙️ [GitHub](https://github.com/tradingcarddex)
+- ▶️ [YouTube](https://www.youtube.com/@tradingcarddex)
+- 🔍 [Google](https://share.google/29KhJqD7Ubp6fCCMZ)
+- 📄 [Scribd](https://www.scribd.com/user/949762294/Trading-Card-Dex)
+- 🔖 [Substack](https://tradingcarddex.substack.com/)
+
+---
+
+# Pokemon Card CSV Index
 
 ## Series Overview
 
