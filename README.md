@@ -1,25 +1,25 @@
 # Pokemon Card CSVs: Every Set Released in CSV Format
 
-Clean, auto-updated CSV checklists for every Pokemon TCG set (**176 sets**, **20,746 cards** across 17 series).
+Clean, auto-updated CSV checklists for every Pokemon TCG set (**176 sets**, **20,746 cards**).
 
-**Browse the full [Pokemon Card Database](https://pokemon.tradingcarddex.com/database)** with high-res card art, 3D card viewer, set statistics, and filters — completely free.
+**Browse the full [Pokemon Card Database](https://pokemon.tradingcarddex.com/database)** with high-res card art, 3D card viewer, set statistics, and filters, completely free.
 
-Maintained by **[Trading Card Dex](https://tradingcarddex.com)** — Trading Card Dex (TCD) is a free card database and collection app for 17+ trading card games.
+Maintained by **[Trading Card Dex](https://tradingcarddex.com)**: Trading Card Dex (TCD) is a free card database and collection app for 17+ trading card games.
 
 ---
 
 ## What's Inside
 
-This repository contains CSV files for every Pokemon TCG set ever released. Each set CSV includes four columns:
+This repository contains CSV files for every Pokemon TCG set. Each set CSV includes four columns:
 
 | Field | Description |
 |---|---|
-| `Name` | Card name (e.g., Charizard ex, Pikachu VMAX) |
-| `Number` | Collector number within the set (e.g., `6/165`) |
-| `Rarity` | Official rarity (Common, Uncommon, Rare, Illustration Rare, Secret Rare, etc.) |
+| `Name` | Card name |
+| `Number` | Collector / serial number within the set |
+| `Rarity` | Official card rarity |
 | `URL` | Direct link to the card page on [Trading Card Dex](https://pokemon.tradingcarddex.com/database) (images, text, variants & market prices) |
 
-Sets are organized by series folder. Updated automatically every week when new sets release.
+Updated automatically every week when new sets release.
 
 ---
 
@@ -57,23 +57,6 @@ const csv = await response.text();
 
 ---
 
-## Available Sets
-
-This Pokemon card database includes every English-language Pokemon TCG set. A few highlights:
-
-| Era | Example Sets | Status |
-|---|---|---|
-| Base Era (1999-2003) | Base Set, Jungle, Fossil, Team Rocket, Gym Heroes, Neo Genesis | ✅ Complete |
-| EX Era (2003-2007) | Ruby & Sapphire, FireRed & LeafGreen, Delta Species, Dragon Frontiers | ✅ Complete |
-| Diamond & Pearl (2007-2010) | Diamond & Pearl, Mysterious Treasures, Legends Awakened, Platinum | ✅ Complete |
-| Black & White (2011-2013) | Black & White, Noble Victories, Boundaries Crossed, Plasma Storm | ✅ Complete |
-| XY Era (2014-2017) | XY, Flashfire, Phantom Forces, Roaring Skies, Evolutions | ✅ Complete |
-| Sun & Moon (2017-2020) | Sun & Moon, Guardians Rising, Burning Shadows, Cosmic Eclipse | ✅ Complete |
-| Sword & Shield (2020-2023) | Sword & Shield, Evolving Skies, Brilliant Stars, Crown Zenith | ✅ Complete |
-| Scarlet & Violet (2023-2025) | Scarlet & Violet, Paldea Evolved, 151, Prismatic Evolutions, Destined Rivals | ✅ Complete |
-| Mega Evolution (2025-present) | Mega Evolution, Phantasmal Flames, Ascended Heroes, 30th Celebration | ✅ Complete |
-| Promos & Special | SWSH Promos, SVP Promos, McDonald's Promos, Celebrations | ✅ Complete |
-
 ## Who Uses This
 
 - **Collectors** building personal checklists and tracking their collections
@@ -89,7 +72,7 @@ Trading Card Dex (TCD) is a free card database and collection app for 17+ tradin
 ### Connect
 
 - 🌐 [Trading Card Dex](https://tradingcarddex.com)
-- 🔴 [Pokemon Card Database](https://pokemon.tradingcarddex.com/database)
+- 🎴 [Pokemon Card Database](https://pokemon.tradingcarddex.com/database)
 - 📌 [Pinterest](https://www.pinterest.com/tradingcarddex/)
 - 𝕏 [Twitter / X](https://x.com/tradingcard_dex)
 - 🔵 [Reddit](https://www.reddit.com/r/TradingCardDex/)
@@ -104,9 +87,9 @@ Trading Card Dex (TCD) is a free card database and collection app for 17+ tradin
 
 # Pokemon Card CSV Index
 
-## Series Overview
+## Overview
 
-| Series | Sets | Cards |
+| Group | Sets | Cards |
 |---|---:|---:|
 | Base | 6 | 494 |
 | Gym | 2 | 264 |
@@ -126,11 +109,11 @@ Trading Card Dex (TCD) is a free card database and collection app for 17+ tradin
 | Scarlet & Violet | 18 | 3,595 |
 | Mega Evolution | 8 | 1,281 |
 
-**Total: 176 sets (20,746 cards) across 17 series**
+**Total: 176 sets (20,746 cards) across 17 groups**
 
 ---
 
-## Sets by Series
+## Sets
 
 ### Base (6 sets)
 
@@ -195,9 +178,9 @@ Trading Card Dex (TCD) is a free card database and collection app for 17+ tradin
 | [Sandstorm](https://pokemon.tradingcarddex.com/sets/sandstorm-card-list) | 100 | [`EX/Pokemon-Sandstorm.csv`](EX/Pokemon-Sandstorm.csv) |
 | [Dragon](https://pokemon.tradingcarddex.com/sets/dragon-card-list) | 100 | [`EX/Pokemon-Dragon.csv`](EX/Pokemon-Dragon.csv) |
 | [Team Magma vs Team Aqua](https://pokemon.tradingcarddex.com/sets/team-magma-vs-team-aqua-card-list) | 97 | [`EX/Pokemon-Team-Magma-vs-Team-Aqua.csv`](EX/Pokemon-Team-Magma-vs-Team-Aqua.csv) |
-| [Hidden Legends](https://pokemon.tradingcarddex.com/sets/hidden-legends-card-list) | 102 | [`EX/Pokemon-Hidden-Legends.csv`](EX/Pokemon-Hidden-Legends.csv) |
 | [EX Trainer Kit Latias](https://pokemon.tradingcarddex.com/sets/ex-trainer-kit-latias-card-list) | 10 | [`EX/Pokemon-EX-Trainer-Kit-Latias.csv`](EX/Pokemon-EX-Trainer-Kit-Latias.csv) |
 | [EX Trainer Kit Latios](https://pokemon.tradingcarddex.com/sets/ex-trainer-kit-latios-card-list) | 10 | [`EX/Pokemon-EX-Trainer-Kit-Latios.csv`](EX/Pokemon-EX-Trainer-Kit-Latios.csv) |
+| [Hidden Legends](https://pokemon.tradingcarddex.com/sets/hidden-legends-card-list) | 102 | [`EX/Pokemon-Hidden-Legends.csv`](EX/Pokemon-Hidden-Legends.csv) |
 | [FireRed & LeafGreen](https://pokemon.tradingcarddex.com/sets/firered-and-leafgreen-card-list) | 116 | [`EX/Pokemon-FireRed-and-LeafGreen.csv`](EX/Pokemon-FireRed-and-LeafGreen.csv) |
 | [Team Rocket Returns](https://pokemon.tradingcarddex.com/sets/team-rocket-returns-card-list) | 111 | [`EX/Pokemon-Team-Rocket-Returns.csv`](EX/Pokemon-Team-Rocket-Returns.csv) |
 | [Deoxys](https://pokemon.tradingcarddex.com/sets/deoxys-card-list) | 108 | [`EX/Pokemon-Deoxys.csv`](EX/Pokemon-Deoxys.csv) |
@@ -205,8 +188,8 @@ Trading Card Dex (TCD) is a free card database and collection app for 17+ tradin
 | [Unseen Forces](https://pokemon.tradingcarddex.com/sets/unseen-forces-card-list) | 145 | [`EX/Pokemon-Unseen-Forces.csv`](EX/Pokemon-Unseen-Forces.csv) |
 | [Delta Species](https://pokemon.tradingcarddex.com/sets/delta-species-card-list) | 114 | [`EX/Pokemon-Delta-Species.csv`](EX/Pokemon-Delta-Species.csv) |
 | [Legend Maker](https://pokemon.tradingcarddex.com/sets/legend-maker-card-list) | 93 | [`EX/Pokemon-Legend-Maker.csv`](EX/Pokemon-Legend-Maker.csv) |
-| [EX Trainer Kit 2 Plusle](https://pokemon.tradingcarddex.com/sets/ex-trainer-kit-2-plusle-card-list) | 12 | [`EX/Pokemon-EX-Trainer-Kit-2-Plusle.csv`](EX/Pokemon-EX-Trainer-Kit-2-Plusle.csv) |
 | [EX Trainer Kit 2 Minun](https://pokemon.tradingcarddex.com/sets/ex-trainer-kit-2-minun-card-list) | 12 | [`EX/Pokemon-EX-Trainer-Kit-2-Minun.csv`](EX/Pokemon-EX-Trainer-Kit-2-Minun.csv) |
+| [EX Trainer Kit 2 Plusle](https://pokemon.tradingcarddex.com/sets/ex-trainer-kit-2-plusle-card-list) | 12 | [`EX/Pokemon-EX-Trainer-Kit-2-Plusle.csv`](EX/Pokemon-EX-Trainer-Kit-2-Plusle.csv) |
 | [Holon Phantoms](https://pokemon.tradingcarddex.com/sets/holon-phantoms-card-list) | 111 | [`EX/Pokemon-Holon-Phantoms.csv`](EX/Pokemon-Holon-Phantoms.csv) |
 | [Crystal Guardians](https://pokemon.tradingcarddex.com/sets/crystal-guardians-card-list) | 100 | [`EX/Pokemon-Crystal-Guardians.csv`](EX/Pokemon-Crystal-Guardians.csv) |
 | [Dragon Frontiers](https://pokemon.tradingcarddex.com/sets/dragon-frontiers-card-list) | 101 | [`EX/Pokemon-Dragon-Frontiers.csv`](EX/Pokemon-Dragon-Frontiers.csv) |
@@ -260,9 +243,9 @@ Trading Card Dex (TCD) is a free card database and collection app for 17+ tradin
 |---|---:|---|
 | [HeartGold & SoulSilver](https://pokemon.tradingcarddex.com/sets/heartgold-and-soulsilver-card-list) | 124 | [`HeartGold & SoulSilver/Pokemon-HeartGold-and-SoulSilver.csv`](HeartGold%20%26%20SoulSilver/Pokemon-HeartGold-and-SoulSilver.csv) |
 | [HGSS Black Star Promos](https://pokemon.tradingcarddex.com/sets/hgss-black-star-promos-card-list) | 25 | [`HeartGold & SoulSilver/Pokemon-HGSS-Black-Star-Promos.csv`](HeartGold%20%26%20SoulSilver/Pokemon-HGSS-Black-Star-Promos.csv) |
-| [HS—Unleashed](https://pokemon.tradingcarddex.com/sets/hs—unleashed-card-list) | 96 | [`HeartGold & SoulSilver/Pokemon-HSUnleashed.csv`](HeartGold%20%26%20SoulSilver/Pokemon-HSUnleashed.csv) |
-| [HS—Undaunted](https://pokemon.tradingcarddex.com/sets/hs—undaunted-card-list) | 91 | [`HeartGold & SoulSilver/Pokemon-HSUndaunted.csv`](HeartGold%20%26%20SoulSilver/Pokemon-HSUndaunted.csv) |
-| [HS—Triumphant](https://pokemon.tradingcarddex.com/sets/hs—triumphant-card-list) | 103 | [`HeartGold & SoulSilver/Pokemon-HSTriumphant.csv`](HeartGold%20%26%20SoulSilver/Pokemon-HSTriumphant.csv) |
+| [HS-Unleashed](https://pokemon.tradingcarddex.com/sets/hs-unleashed-card-list) | 96 | [`HeartGold & SoulSilver/Pokemon-HSUnleashed.csv`](HeartGold%20%26%20SoulSilver/Pokemon-HSUnleashed.csv) |
+| [HS-Undaunted](https://pokemon.tradingcarddex.com/sets/hs-undaunted-card-list) | 91 | [`HeartGold & SoulSilver/Pokemon-HSUndaunted.csv`](HeartGold%20%26%20SoulSilver/Pokemon-HSUndaunted.csv) |
+| [HS-Triumphant](https://pokemon.tradingcarddex.com/sets/hs-triumphant-card-list) | 103 | [`HeartGold & SoulSilver/Pokemon-HSTriumphant.csv`](HeartGold%20%26%20SoulSilver/Pokemon-HSTriumphant.csv) |
 | [Call of Legends](https://pokemon.tradingcarddex.com/sets/call-of-legends-card-list) | 106 | [`HeartGold & SoulSilver/Pokemon-Call-of-Legends.csv`](HeartGold%20%26%20SoulSilver/Pokemon-Call-of-Legends.csv) |
 
 ### Black & White (13 sets)
@@ -308,8 +291,8 @@ Trading Card Dex (TCD) is a free card database and collection app for 17+ tradin
 
 | Set Name | Cards | CSV File |
 |---|---:|---|
-| [Sun & Moon](https://pokemon.tradingcarddex.com/sets/sun-and-moon-card-list) | 173 | [`Sun & Moon/Pokemon-Sun-and-Moon.csv`](Sun%20%26%20Moon/Pokemon-Sun-and-Moon.csv) |
 | [SM Black Star Promos](https://pokemon.tradingcarddex.com/sets/sm-black-star-promos-card-list) | 251 | [`Sun & Moon/Pokemon-SM-Black-Star-Promos.csv`](Sun%20%26%20Moon/Pokemon-SM-Black-Star-Promos.csv) |
+| [Sun & Moon](https://pokemon.tradingcarddex.com/sets/sun-and-moon-card-list) | 173 | [`Sun & Moon/Pokemon-Sun-and-Moon.csv`](Sun%20%26%20Moon/Pokemon-Sun-and-Moon.csv) |
 | [Guardians Rising](https://pokemon.tradingcarddex.com/sets/guardians-rising-card-list) | 180 | [`Sun & Moon/Pokemon-Guardians-Rising.csv`](Sun%20%26%20Moon/Pokemon-Guardians-Rising.csv) |
 | [Burning Shadows](https://pokemon.tradingcarddex.com/sets/burning-shadows-card-list) | 177 | [`Sun & Moon/Pokemon-Burning-Shadows.csv`](Sun%20%26%20Moon/Pokemon-Burning-Shadows.csv) |
 | [Shining Legends](https://pokemon.tradingcarddex.com/sets/shining-legends-card-list) | 81 | [`Sun & Moon/Pokemon-Shining-Legends.csv`](Sun%20%26%20Moon/Pokemon-Shining-Legends.csv) |
@@ -377,8 +360,8 @@ Trading Card Dex (TCD) is a free card database and collection app for 17+ tradin
 | [Prismatic Evolutions](https://pokemon.tradingcarddex.com/sets/prismatic-evolutions-card-list) | 180 | [`Scarlet & Violet/Pokemon-Prismatic-Evolutions.csv`](Scarlet%20%26%20Violet/Pokemon-Prismatic-Evolutions.csv) |
 | [Journey Together](https://pokemon.tradingcarddex.com/sets/journey-together-card-list) | 190 | [`Scarlet & Violet/Pokemon-Journey-Together.csv`](Scarlet%20%26%20Violet/Pokemon-Journey-Together.csv) |
 | [Destined Rivals](https://pokemon.tradingcarddex.com/sets/destined-rivals-card-list) | 244 | [`Scarlet & Violet/Pokemon-Destined-Rivals.csv`](Scarlet%20%26%20Violet/Pokemon-Destined-Rivals.csv) |
-| [White Flare](https://pokemon.tradingcarddex.com/sets/white-flare-card-list) | 173 | [`Scarlet & Violet/Pokemon-White-Flare.csv`](Scarlet%20%26%20Violet/Pokemon-White-Flare.csv) |
 | [Black Bolt](https://pokemon.tradingcarddex.com/sets/black-bolt-card-list) | 172 | [`Scarlet & Violet/Pokemon-Black-Bolt.csv`](Scarlet%20%26%20Violet/Pokemon-Black-Bolt.csv) |
+| [White Flare](https://pokemon.tradingcarddex.com/sets/white-flare-card-list) | 173 | [`Scarlet & Violet/Pokemon-White-Flare.csv`](Scarlet%20%26%20Violet/Pokemon-White-Flare.csv) |
 
 ### Mega Evolution (8 sets)
 
