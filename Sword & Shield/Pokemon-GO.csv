@@ -1,89 +1,89 @@
-Name,Number,Rarity
-Bulbasaur,1/78,Common
-Ivysaur,2/78,Uncommon
-Venusaur,3/78,Rare Holo
-Radiant Venusaur,4/78,Radiant Rare
-Alolan Exeggutor V,5/78,Rare Holo V
-Spinarak,6/78,Common
-Ariados,7/78,Uncommon
-Charmander,8/78,Common
-Charmeleon,9/78,Uncommon
-Charizard,10/78,Rare Holo
-Radiant Charizard,11/78,Radiant Rare
-Moltres,12/78,Rare Holo
-Numel,13/78,Common
-Camerupt,14/78,Uncommon
-Squirtle,15/78,Common
-Wartortle,16/78,Uncommon
-Blastoise,17/78,Rare Holo
-Radiant Blastoise,18/78,Radiant Rare
-Slowpoke,19/78,Common
-Slowbro,20/78,Uncommon
-Magikarp,21/78,Common
-Gyarados,22/78,Rare Holo
-Lapras,23/78,Rare Holo
-Articuno,24/78,Rare Holo
-Wimpod,25/78,Common
-Golisopod,26/78,Rare Holo
-Pikachu,27/78,Common
-Pikachu,28/78,Rare Holo
-Zapdos,29/78,Rare Holo
-Mewtwo V,30/78,Rare Holo V
-Mewtwo VSTAR,31/78,Rare Holo VSTAR
-Natu,32/78,Common
-Xatu,33/78,Uncommon
-Lunatone,34/78,Uncommon
-Sylveon,35/78,Rare Holo
-Onix,36/78,Common
-Larvitar,37/78,Common
-Pupitar,38/78,Uncommon
-Solrock,39/78,Uncommon
-Conkeldurr V,40/78,Rare Holo V
-Alolan Rattata,41/78,Common
-Alolan Raticate,42/78,Common
-Tyranitar,43/78,Rare Holo
-Steelix,44/78,Uncommon
-Meltan,45/78,Common
-Melmetal,46/78,Rare Holo
-Melmetal V,47/78,Rare Holo V
-Melmetal VMAX,48/78,Rare Holo VMAX
-Dragonite V,49/78,Rare Holo V
-Dragonite VSTAR,50/78,Rare Holo VSTAR
-Chansey,51/78,Uncommon
-Blissey,52/78,Rare Holo
-Ditto,53/78,Rare Holo
-Eevee,54/78,Common
-Snorlax,55/78,Rare Holo
-Aipom,56/78,Common
-Ambipom,57/78,Common
-Slaking V,58/78,Rare Holo V
-Bidoof,59/78,Common
-Bibarel,60/78,Common
-Pidove,61/78,Common
-Tranquill,62/78,Common
-Unfezant,63/78,Uncommon
-Blanche,64/78,Uncommon
-Candela,65/78,Uncommon
-Egg Incubator,66/78,Uncommon
-Lure Module,67/78,Uncommon
-PokéStop,68/78,Uncommon
-Rare Candy,69/78,Uncommon
-Spark,70/78,Uncommon
-Alolan Exeggutor V,71/78,Rare Ultra
-Mewtwo V,72/78,Rare Ultra
-Conkeldurr V,73/78,Rare Ultra
-Conkeldurr V,74/78,Rare Ultra
-Melmetal V,75/78,Rare Ultra
-Dragonite V,76/78,Rare Ultra
-Slaking V,77/78,Rare Ultra
-Professor's Research,78/78,Rare Ultra
-Mewtwo VSTAR,79/78,Rare Rainbow
-Melmetal VMAX,80/78,Rare Rainbow
-Dragonite VSTAR,81/78,Rare Rainbow
-Blanche,82/78,Rare Rainbow
-Candela,83/78,Rare Rainbow
-Professor's Research,84/78,Rare Rainbow
-Spark,85/78,Rare Rainbow
-Mewtwo VSTAR,86/78,Rare Secret
-Egg Incubator,87/78,Rare Secret
-Lure Module,88/78,Rare Secret
+Name,Number,Rarity,URL
+Bulbasaur,1/78,Common,https://pokemon.tradingcarddex.com/database/Bulbasaur-1-78-Pokmon-GO-details
+Ivysaur,2/78,Uncommon,https://pokemon.tradingcarddex.com/database/Ivysaur-2-78-Pokmon-GO-details
+Venusaur,3/78,Rare Holo,https://pokemon.tradingcarddex.com/database/Venusaur-3-78-Pokmon-GO-details
+Radiant Venusaur,4/78,Radiant Rare,https://pokemon.tradingcarddex.com/database/Radiant-Venusaur-4-78-Pokmon-GO-details
+Alolan Exeggutor V,5/78,Rare Holo V,https://pokemon.tradingcarddex.com/database/Alolan-Exeggutor-V-5-78-Pokmon-GO-details
+Spinarak,6/78,Common,https://pokemon.tradingcarddex.com/database/Spinarak-6-78-Pokmon-GO-details
+Ariados,7/78,Uncommon,https://pokemon.tradingcarddex.com/database/Ariados-7-78-Pokmon-GO-details
+Charmander,8/78,Common,https://pokemon.tradingcarddex.com/database/Charmander-8-78-Pokmon-GO-details
+Charmeleon,9/78,Uncommon,https://pokemon.tradingcarddex.com/database/Charmeleon-9-78-Pokmon-GO-details
+Charizard,10/78,Rare Holo,https://pokemon.tradingcarddex.com/database/Charizard-10-78-Pokmon-GO-details
+Radiant Charizard,11/78,Radiant Rare,https://pokemon.tradingcarddex.com/database/Radiant-Charizard-11-78-Pokmon-GO-details
+Moltres,12/78,Rare Holo,https://pokemon.tradingcarddex.com/database/Moltres-12-78-Pokmon-GO-details
+Numel,13/78,Common,https://pokemon.tradingcarddex.com/database/Numel-13-78-Pokmon-GO-details
+Camerupt,14/78,Uncommon,https://pokemon.tradingcarddex.com/database/Camerupt-14-78-Pokmon-GO-details
+Squirtle,15/78,Common,https://pokemon.tradingcarddex.com/database/Squirtle-15-78-Pokmon-GO-details
+Wartortle,16/78,Uncommon,https://pokemon.tradingcarddex.com/database/Wartortle-16-78-Pokmon-GO-details
+Blastoise,17/78,Rare Holo,https://pokemon.tradingcarddex.com/database/Blastoise-17-78-Pokmon-GO-details
+Radiant Blastoise,18/78,Radiant Rare,https://pokemon.tradingcarddex.com/database/Radiant-Blastoise-18-78-Pokmon-GO-details
+Slowpoke,19/78,Common,https://pokemon.tradingcarddex.com/database/Slowpoke-19-78-Pokmon-GO-details
+Slowbro,20/78,Uncommon,https://pokemon.tradingcarddex.com/database/Slowbro-20-78-Pokmon-GO-details
+Magikarp,21/78,Common,https://pokemon.tradingcarddex.com/database/Magikarp-21-78-Pokmon-GO-details
+Gyarados,22/78,Rare Holo,https://pokemon.tradingcarddex.com/database/Gyarados-22-78-Pokmon-GO-details
+Lapras,23/78,Rare Holo,https://pokemon.tradingcarddex.com/database/Lapras-23-78-Pokmon-GO-details
+Articuno,24/78,Rare Holo,https://pokemon.tradingcarddex.com/database/Articuno-24-78-Pokmon-GO-details
+Wimpod,25/78,Common,https://pokemon.tradingcarddex.com/database/Wimpod-25-78-Pokmon-GO-details
+Golisopod,26/78,Rare Holo,https://pokemon.tradingcarddex.com/database/Golisopod-26-78-Pokmon-GO-details
+Pikachu,27/78,Common,https://pokemon.tradingcarddex.com/database/Pikachu-27-78-Pokmon-GO-details
+Pikachu,28/78,Rare Holo,https://pokemon.tradingcarddex.com/database/Pikachu-28-78-Pokmon-GO-details
+Zapdos,29/78,Rare Holo,https://pokemon.tradingcarddex.com/database/Zapdos-29-78-Pokmon-GO-details
+Mewtwo V,30/78,Rare Holo V,https://pokemon.tradingcarddex.com/database/Mewtwo-V-30-78-Pokmon-GO-details
+Mewtwo VSTAR,31/78,Rare Holo VSTAR,https://pokemon.tradingcarddex.com/database/Mewtwo-VSTAR-31-78-Pokmon-GO-details
+Natu,32/78,Common,https://pokemon.tradingcarddex.com/database/Natu-32-78-Pokmon-GO-details
+Xatu,33/78,Uncommon,https://pokemon.tradingcarddex.com/database/Xatu-33-78-Pokmon-GO-details
+Lunatone,34/78,Uncommon,https://pokemon.tradingcarddex.com/database/Lunatone-34-78-Pokmon-GO-details
+Sylveon,35/78,Rare Holo,https://pokemon.tradingcarddex.com/database/Sylveon-35-78-Pokmon-GO-details
+Onix,36/78,Common,https://pokemon.tradingcarddex.com/database/Onix-36-78-Pokmon-GO-details
+Larvitar,37/78,Common,https://pokemon.tradingcarddex.com/database/Larvitar-37-78-Pokmon-GO-details
+Pupitar,38/78,Uncommon,https://pokemon.tradingcarddex.com/database/Pupitar-38-78-Pokmon-GO-details
+Solrock,39/78,Uncommon,https://pokemon.tradingcarddex.com/database/Solrock-39-78-Pokmon-GO-details
+Conkeldurr V,40/78,Rare Holo V,https://pokemon.tradingcarddex.com/database/Conkeldurr-V-40-78-Pokmon-GO-details
+Alolan Rattata,41/78,Common,https://pokemon.tradingcarddex.com/database/Alolan-Rattata-41-78-Pokmon-GO-details
+Alolan Raticate,42/78,Common,https://pokemon.tradingcarddex.com/database/Alolan-Raticate-42-78-Pokmon-GO-details
+Tyranitar,43/78,Rare Holo,https://pokemon.tradingcarddex.com/database/Tyranitar-43-78-Pokmon-GO-details
+Steelix,44/78,Uncommon,https://pokemon.tradingcarddex.com/database/Steelix-44-78-Pokmon-GO-details
+Meltan,45/78,Common,https://pokemon.tradingcarddex.com/database/Meltan-45-78-Pokmon-GO-details
+Melmetal,46/78,Rare Holo,https://pokemon.tradingcarddex.com/database/Melmetal-46-78-Pokmon-GO-details
+Melmetal V,47/78,Rare Holo V,https://pokemon.tradingcarddex.com/database/Melmetal-V-47-78-Pokmon-GO-details
+Melmetal VMAX,48/78,Rare Holo VMAX,https://pokemon.tradingcarddex.com/database/Melmetal-VMAX-48-78-Pokmon-GO-details
+Dragonite V,49/78,Rare Holo V,https://pokemon.tradingcarddex.com/database/Dragonite-V-49-78-Pokmon-GO-details
+Dragonite VSTAR,50/78,Rare Holo VSTAR,https://pokemon.tradingcarddex.com/database/Dragonite-VSTAR-50-78-Pokmon-GO-details
+Chansey,51/78,Uncommon,https://pokemon.tradingcarddex.com/database/Chansey-51-78-Pokmon-GO-details
+Blissey,52/78,Rare Holo,https://pokemon.tradingcarddex.com/database/Blissey-52-78-Pokmon-GO-details
+Ditto,53/78,Rare Holo,https://pokemon.tradingcarddex.com/database/Ditto-53-78-Pokmon-GO-details
+Eevee,54/78,Common,https://pokemon.tradingcarddex.com/database/Eevee-54-78-Pokmon-GO-details
+Snorlax,55/78,Rare Holo,https://pokemon.tradingcarddex.com/database/Snorlax-55-78-Pokmon-GO-details
+Aipom,56/78,Common,https://pokemon.tradingcarddex.com/database/Aipom-56-78-Pokmon-GO-details
+Ambipom,57/78,Common,https://pokemon.tradingcarddex.com/database/Ambipom-57-78-Pokmon-GO-details
+Slaking V,58/78,Rare Holo V,https://pokemon.tradingcarddex.com/database/Slaking-V-58-78-Pokmon-GO-details
+Bidoof,59/78,Common,https://pokemon.tradingcarddex.com/database/Bidoof-59-78-Pokmon-GO-details
+Bibarel,60/78,Common,https://pokemon.tradingcarddex.com/database/Bibarel-60-78-Pokmon-GO-details
+Pidove,61/78,Common,https://pokemon.tradingcarddex.com/database/Pidove-61-78-Pokmon-GO-details
+Tranquill,62/78,Common,https://pokemon.tradingcarddex.com/database/Tranquill-62-78-Pokmon-GO-details
+Unfezant,63/78,Uncommon,https://pokemon.tradingcarddex.com/database/Unfezant-63-78-Pokmon-GO-details
+Blanche,64/78,Uncommon,https://pokemon.tradingcarddex.com/database/Blanche-64-78-Pokmon-GO-details
+Candela,65/78,Uncommon,https://pokemon.tradingcarddex.com/database/Candela-65-78-Pokmon-GO-details
+Egg Incubator,66/78,Uncommon,https://pokemon.tradingcarddex.com/database/Egg-Incubator-66-78-Pokmon-GO-details
+Lure Module,67/78,Uncommon,https://pokemon.tradingcarddex.com/database/Lure-Module-67-78-Pokmon-GO-details
+PokéStop,68/78,Uncommon,https://pokemon.tradingcarddex.com/database/PokStop-68-78-Pokmon-GO-details
+Rare Candy,69/78,Uncommon,https://pokemon.tradingcarddex.com/database/Rare-Candy-69-78-Pokmon-GO-details
+Spark,70/78,Uncommon,https://pokemon.tradingcarddex.com/database/Spark-70-78-Pokmon-GO-details
+Alolan Exeggutor V,71/78,Rare Ultra,https://pokemon.tradingcarddex.com/database/Alolan-Exeggutor-V-71-78-Pokmon-GO-details
+Mewtwo V,72/78,Rare Ultra,https://pokemon.tradingcarddex.com/database/Mewtwo-V-72-78-Pokmon-GO-details
+Conkeldurr V,73/78,Rare Ultra,https://pokemon.tradingcarddex.com/database/Conkeldurr-V-73-78-Pokmon-GO-details
+Conkeldurr V,74/78,Rare Ultra,https://pokemon.tradingcarddex.com/database/Conkeldurr-V-74-78-Pokmon-GO-details
+Melmetal V,75/78,Rare Ultra,https://pokemon.tradingcarddex.com/database/Melmetal-V-75-78-Pokmon-GO-details
+Dragonite V,76/78,Rare Ultra,https://pokemon.tradingcarddex.com/database/Dragonite-V-76-78-Pokmon-GO-details
+Slaking V,77/78,Rare Ultra,https://pokemon.tradingcarddex.com/database/Slaking-V-77-78-Pokmon-GO-details
+Professor's Research,78/78,Rare Ultra,https://pokemon.tradingcarddex.com/database/Professors-Research-78-78-Pokmon-GO-details
+Mewtwo VSTAR,79/78,Rare Rainbow,https://pokemon.tradingcarddex.com/database/Mewtwo-VSTAR-79-78-Pokmon-GO-details
+Melmetal VMAX,80/78,Rare Rainbow,https://pokemon.tradingcarddex.com/database/Melmetal-VMAX-80-78-Pokmon-GO-details
+Dragonite VSTAR,81/78,Rare Rainbow,https://pokemon.tradingcarddex.com/database/Dragonite-VSTAR-81-78-Pokmon-GO-details
+Blanche,82/78,Rare Rainbow,https://pokemon.tradingcarddex.com/database/Blanche-82-78-Pokmon-GO-details
+Candela,83/78,Rare Rainbow,https://pokemon.tradingcarddex.com/database/Candela-83-78-Pokmon-GO-details
+Professor's Research,84/78,Rare Rainbow,https://pokemon.tradingcarddex.com/database/Professors-Research-84-78-Pokmon-GO-details
+Spark,85/78,Rare Rainbow,https://pokemon.tradingcarddex.com/database/Spark-85-78-Pokmon-GO-details
+Mewtwo VSTAR,86/78,Rare Secret,https://pokemon.tradingcarddex.com/database/Mewtwo-VSTAR-86-78-Pokmon-GO-details
+Egg Incubator,87/78,Rare Secret,https://pokemon.tradingcarddex.com/database/Egg-Incubator-87-78-Pokmon-GO-details
+Lure Module,88/78,Rare Secret,https://pokemon.tradingcarddex.com/database/Lure-Module-88-78-Pokmon-GO-details

@@ -1,107 +1,107 @@
-Name,Number,Rarity
-Dusknoir,1/100,Rare Holo
-Drifloon,SH1/100,Rare
-Empoleon,2/100,Rare Holo
-Duskull,SH2/100,Rare
-Infernape,3/100,Rare Holo
-Voltorb,SH3/100,Rare
-Lumineon,4/100,Rare Holo
-Magnezone,5/100,Rare Holo
-Magnezone,6/100,Rare Holo
-Mismagius,7/100,Rare Holo
-Raichu,8/100,Rare Holo
-Regigigas,9/100,Rare Holo
-Sceptile,10/100,Rare Holo
-Torterra,11/100,Rare Holo
-Abomasnow,12/100,Rare
-Bronzong,13/100,Rare
-Cherrim,14/100,Rare
-Drapion,15/100,Rare
-Drifblim,16/100,Rare
-Dusknoir,17/100,Rare
-Gengar,18/100,Rare
-Gyarados,19/100,Rare
-Machamp,20/100,Rare
-Mamoswine,21/100,Rare
-Rapidash,22/100,Rare
-Roserade,23/100,Rare
-Salamence,24/100,Rare
-Scizor,25/100,Rare
-Skuntank,26/100,Rare
-Staraptor,27/100,Rare
-Steelix,28/100,Rare
-Tangrowth,29/100,Rare
-Tyranitar,30/100,Rare
-Vespiquen,31/100,Rare
-Bibarel,32/100,Uncommon
-Budew,33/100,Uncommon
-Dusclops,34/100,Uncommon
-Dusclops,35/100,Uncommon
-Electrode,36/100,Uncommon
-Electrode,37/100,Uncommon
-Farfetch'd,38/100,Uncommon
-Grovyle,39/100,Uncommon
-Haunter,40/100,Uncommon
-Machoke,41/100,Uncommon
-Magneton,42/100,Uncommon
-Magneton,43/100,Uncommon
-Miltank,44/100,Uncommon
-Pichu,45/100,Uncommon
-Piloswine,46/100,Uncommon
-Pupitar,47/100,Uncommon
-Sableye,48/100,Uncommon
-Scyther,49/100,Uncommon
-Shelgon,50/100,Uncommon
-Skarmory,51/100,Uncommon
-Staravia,52/100,Uncommon
-Bagon,53/100,Common
-Bidoof,54/100,Common
-Bronzor,55/100,Common
-Cherubi,56/100,Common
-Combee,57/100,Common
-Drifloon,58/100,Common
-Duskull,59/100,Common
-Duskull,60/100,Common
-Finneon,61/100,Common
-Gastly,62/100,Common
-Larvitar,63/100,Common
-Machop,64/100,Common
-Magikarp,65/100,Common
-Magnemite,66/100,Common
-Magnemite,67/100,Common
-Misdreavus,68/100,Common
-Onix,69/100,Common
-Pikachu,70/100,Common
-Ponyta,71/100,Common
-Roselia,72/100,Common
-Skorupi,73/100,Common
-Snover,74/100,Common
-Starly,75/100,Common
-Stunky,76/100,Common
-Swinub,77/100,Common
-Tangela,78/100,Common
-Treecko,79/100,Common
-Voltorb,80/100,Common
-Voltorb,81/100,Common
-Conductive Quarry,82/100,Uncommon
-Energy Link,83/100,Uncommon
-Energy Switch,84/100,Uncommon
-Great Ball,85/100,Uncommon
-Luxury Ball,86/100,Uncommon
-Marley's Request,87/100,Uncommon
-Poké Blower +,88/100,Uncommon
-Poké Drawer +,89/100,Uncommon
-Poké Healer +,90/100,Uncommon
-Premier Ball,91/100,Uncommon
-Potion,92/100,Common
-Switch,93/100,Common
-Cyclone Energy,94/100,Uncommon
-Warp Energy,95/100,Uncommon
-Dusknoir LV.X,96/100,Rare Holo LV.X
-Heatran LV.X,97/100,Rare Holo LV.X
-Machamp LV.X,98/100,Rare Holo LV.X
-Raichu LV.X,99/100,Rare Holo LV.X
-Regigigas LV.X,100/100,Rare Holo LV.X
-Charmander,101/100,Rare Secret
-Charmeleon,102/100,Rare Secret
-Charizard,103/100,Rare Secret
+Name,Number,Rarity,URL
+Dusknoir,1/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Dusknoir-1-100-Stormfront-details
+Drifloon,SH1/100,Rare,https://pokemon.tradingcarddex.com/database/Drifloon-SH1-100-Stormfront-details
+Empoleon,2/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Empoleon-2-100-Stormfront-details
+Duskull,SH2/100,Rare,https://pokemon.tradingcarddex.com/database/Duskull-SH2-100-Stormfront-details
+Infernape,3/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Infernape-3-100-Stormfront-details
+Voltorb,SH3/100,Rare,https://pokemon.tradingcarddex.com/database/Voltorb-SH3-100-Stormfront-details
+Lumineon,4/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Lumineon-4-100-Stormfront-details
+Magnezone,5/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Magnezone-5-100-Stormfront-details
+Magnezone,6/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Magnezone-6-100-Stormfront-details
+Mismagius,7/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Mismagius-7-100-Stormfront-details
+Raichu,8/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Raichu-8-100-Stormfront-details
+Regigigas,9/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Regigigas-9-100-Stormfront-details
+Sceptile,10/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Sceptile-10-100-Stormfront-details
+Torterra,11/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Torterra-11-100-Stormfront-details
+Abomasnow,12/100,Rare,https://pokemon.tradingcarddex.com/database/Abomasnow-12-100-Stormfront-details
+Bronzong,13/100,Rare,https://pokemon.tradingcarddex.com/database/Bronzong-13-100-Stormfront-details
+Cherrim,14/100,Rare,https://pokemon.tradingcarddex.com/database/Cherrim-14-100-Stormfront-details
+Drapion,15/100,Rare,https://pokemon.tradingcarddex.com/database/Drapion-15-100-Stormfront-details
+Drifblim,16/100,Rare,https://pokemon.tradingcarddex.com/database/Drifblim-16-100-Stormfront-details
+Dusknoir,17/100,Rare,https://pokemon.tradingcarddex.com/database/Dusknoir-17-100-Stormfront-details
+Gengar,18/100,Rare,https://pokemon.tradingcarddex.com/database/Gengar-18-100-Stormfront-details
+Gyarados,19/100,Rare,https://pokemon.tradingcarddex.com/database/Gyarados-19-100-Stormfront-details
+Machamp,20/100,Rare,https://pokemon.tradingcarddex.com/database/Machamp-20-100-Stormfront-details
+Mamoswine,21/100,Rare,https://pokemon.tradingcarddex.com/database/Mamoswine-21-100-Stormfront-details
+Rapidash,22/100,Rare,https://pokemon.tradingcarddex.com/database/Rapidash-22-100-Stormfront-details
+Roserade,23/100,Rare,https://pokemon.tradingcarddex.com/database/Roserade-23-100-Stormfront-details
+Salamence,24/100,Rare,https://pokemon.tradingcarddex.com/database/Salamence-24-100-Stormfront-details
+Scizor,25/100,Rare,https://pokemon.tradingcarddex.com/database/Scizor-25-100-Stormfront-details
+Skuntank,26/100,Rare,https://pokemon.tradingcarddex.com/database/Skuntank-26-100-Stormfront-details
+Staraptor,27/100,Rare,https://pokemon.tradingcarddex.com/database/Staraptor-27-100-Stormfront-details
+Steelix,28/100,Rare,https://pokemon.tradingcarddex.com/database/Steelix-28-100-Stormfront-details
+Tangrowth,29/100,Rare,https://pokemon.tradingcarddex.com/database/Tangrowth-29-100-Stormfront-details
+Tyranitar,30/100,Rare,https://pokemon.tradingcarddex.com/database/Tyranitar-30-100-Stormfront-details
+Vespiquen,31/100,Rare,https://pokemon.tradingcarddex.com/database/Vespiquen-31-100-Stormfront-details
+Bibarel,32/100,Uncommon,https://pokemon.tradingcarddex.com/database/Bibarel-32-100-Stormfront-details
+Budew,33/100,Uncommon,https://pokemon.tradingcarddex.com/database/Budew-33-100-Stormfront-details
+Dusclops,34/100,Uncommon,https://pokemon.tradingcarddex.com/database/Dusclops-34-100-Stormfront-details
+Dusclops,35/100,Uncommon,https://pokemon.tradingcarddex.com/database/Dusclops-35-100-Stormfront-details
+Electrode,36/100,Uncommon,https://pokemon.tradingcarddex.com/database/Electrode-36-100-Stormfront-details
+Electrode,37/100,Uncommon,https://pokemon.tradingcarddex.com/database/Electrode-37-100-Stormfront-details
+Farfetch'd,38/100,Uncommon,https://pokemon.tradingcarddex.com/database/Farfetchd-38-100-Stormfront-details
+Grovyle,39/100,Uncommon,https://pokemon.tradingcarddex.com/database/Grovyle-39-100-Stormfront-details
+Haunter,40/100,Uncommon,https://pokemon.tradingcarddex.com/database/Haunter-40-100-Stormfront-details
+Machoke,41/100,Uncommon,https://pokemon.tradingcarddex.com/database/Machoke-41-100-Stormfront-details
+Magneton,42/100,Uncommon,https://pokemon.tradingcarddex.com/database/Magneton-42-100-Stormfront-details
+Magneton,43/100,Uncommon,https://pokemon.tradingcarddex.com/database/Magneton-43-100-Stormfront-details
+Miltank,44/100,Uncommon,https://pokemon.tradingcarddex.com/database/Miltank-44-100-Stormfront-details
+Pichu,45/100,Uncommon,https://pokemon.tradingcarddex.com/database/Pichu-45-100-Stormfront-details
+Piloswine,46/100,Uncommon,https://pokemon.tradingcarddex.com/database/Piloswine-46-100-Stormfront-details
+Pupitar,47/100,Uncommon,https://pokemon.tradingcarddex.com/database/Pupitar-47-100-Stormfront-details
+Sableye,48/100,Uncommon,https://pokemon.tradingcarddex.com/database/Sableye-48-100-Stormfront-details
+Scyther,49/100,Uncommon,https://pokemon.tradingcarddex.com/database/Scyther-49-100-Stormfront-details
+Shelgon,50/100,Uncommon,https://pokemon.tradingcarddex.com/database/Shelgon-50-100-Stormfront-details
+Skarmory,51/100,Uncommon,https://pokemon.tradingcarddex.com/database/Skarmory-51-100-Stormfront-details
+Staravia,52/100,Uncommon,https://pokemon.tradingcarddex.com/database/Staravia-52-100-Stormfront-details
+Bagon,53/100,Common,https://pokemon.tradingcarddex.com/database/Bagon-53-100-Stormfront-details
+Bidoof,54/100,Common,https://pokemon.tradingcarddex.com/database/Bidoof-54-100-Stormfront-details
+Bronzor,55/100,Common,https://pokemon.tradingcarddex.com/database/Bronzor-55-100-Stormfront-details
+Cherubi,56/100,Common,https://pokemon.tradingcarddex.com/database/Cherubi-56-100-Stormfront-details
+Combee,57/100,Common,https://pokemon.tradingcarddex.com/database/Combee-57-100-Stormfront-details
+Drifloon,58/100,Common,https://pokemon.tradingcarddex.com/database/Drifloon-58-100-Stormfront-details
+Duskull,59/100,Common,https://pokemon.tradingcarddex.com/database/Duskull-59-100-Stormfront-details
+Duskull,60/100,Common,https://pokemon.tradingcarddex.com/database/Duskull-60-100-Stormfront-details
+Finneon,61/100,Common,https://pokemon.tradingcarddex.com/database/Finneon-61-100-Stormfront-details
+Gastly,62/100,Common,https://pokemon.tradingcarddex.com/database/Gastly-62-100-Stormfront-details
+Larvitar,63/100,Common,https://pokemon.tradingcarddex.com/database/Larvitar-63-100-Stormfront-details
+Machop,64/100,Common,https://pokemon.tradingcarddex.com/database/Machop-64-100-Stormfront-details
+Magikarp,65/100,Common,https://pokemon.tradingcarddex.com/database/Magikarp-65-100-Stormfront-details
+Magnemite,66/100,Common,https://pokemon.tradingcarddex.com/database/Magnemite-66-100-Stormfront-details
+Magnemite,67/100,Common,https://pokemon.tradingcarddex.com/database/Magnemite-67-100-Stormfront-details
+Misdreavus,68/100,Common,https://pokemon.tradingcarddex.com/database/Misdreavus-68-100-Stormfront-details
+Onix,69/100,Common,https://pokemon.tradingcarddex.com/database/Onix-69-100-Stormfront-details
+Pikachu,70/100,Common,https://pokemon.tradingcarddex.com/database/Pikachu-70-100-Stormfront-details
+Ponyta,71/100,Common,https://pokemon.tradingcarddex.com/database/Ponyta-71-100-Stormfront-details
+Roselia,72/100,Common,https://pokemon.tradingcarddex.com/database/Roselia-72-100-Stormfront-details
+Skorupi,73/100,Common,https://pokemon.tradingcarddex.com/database/Skorupi-73-100-Stormfront-details
+Snover,74/100,Common,https://pokemon.tradingcarddex.com/database/Snover-74-100-Stormfront-details
+Starly,75/100,Common,https://pokemon.tradingcarddex.com/database/Starly-75-100-Stormfront-details
+Stunky,76/100,Common,https://pokemon.tradingcarddex.com/database/Stunky-76-100-Stormfront-details
+Swinub,77/100,Common,https://pokemon.tradingcarddex.com/database/Swinub-77-100-Stormfront-details
+Tangela,78/100,Common,https://pokemon.tradingcarddex.com/database/Tangela-78-100-Stormfront-details
+Treecko,79/100,Common,https://pokemon.tradingcarddex.com/database/Treecko-79-100-Stormfront-details
+Voltorb,80/100,Common,https://pokemon.tradingcarddex.com/database/Voltorb-80-100-Stormfront-details
+Voltorb,81/100,Common,https://pokemon.tradingcarddex.com/database/Voltorb-81-100-Stormfront-details
+Conductive Quarry,82/100,Uncommon,https://pokemon.tradingcarddex.com/database/Conductive-Quarry-82-100-Stormfront-details
+Energy Link,83/100,Uncommon,https://pokemon.tradingcarddex.com/database/Energy-Link-83-100-Stormfront-details
+Energy Switch,84/100,Uncommon,https://pokemon.tradingcarddex.com/database/Energy-Switch-84-100-Stormfront-details
+Great Ball,85/100,Uncommon,https://pokemon.tradingcarddex.com/database/Great-Ball-85-100-Stormfront-details
+Luxury Ball,86/100,Uncommon,https://pokemon.tradingcarddex.com/database/Luxury-Ball-86-100-Stormfront-details
+Marley's Request,87/100,Uncommon,https://pokemon.tradingcarddex.com/database/Marleys-Request-87-100-Stormfront-details
+Poké Blower +,88/100,Uncommon,https://pokemon.tradingcarddex.com/database/Pok-Blower-88-100-Stormfront-details
+Poké Drawer +,89/100,Uncommon,https://pokemon.tradingcarddex.com/database/Pok-Drawer-89-100-Stormfront-details
+Poké Healer +,90/100,Uncommon,https://pokemon.tradingcarddex.com/database/Pok-Healer-90-100-Stormfront-details
+Premier Ball,91/100,Uncommon,https://pokemon.tradingcarddex.com/database/Premier-Ball-91-100-Stormfront-details
+Potion,92/100,Common,https://pokemon.tradingcarddex.com/database/Potion-92-100-Stormfront-details
+Switch,93/100,Common,https://pokemon.tradingcarddex.com/database/Switch-93-100-Stormfront-details
+Cyclone Energy,94/100,Uncommon,https://pokemon.tradingcarddex.com/database/Cyclone-Energy-94-100-Stormfront-details
+Warp Energy,95/100,Uncommon,https://pokemon.tradingcarddex.com/database/Warp-Energy-95-100-Stormfront-details
+Dusknoir LV.X,96/100,Rare Holo LV.X,https://pokemon.tradingcarddex.com/database/Dusknoir-LVX-96-100-Stormfront-details
+Heatran LV.X,97/100,Rare Holo LV.X,https://pokemon.tradingcarddex.com/database/Heatran-LVX-97-100-Stormfront-details
+Machamp LV.X,98/100,Rare Holo LV.X,https://pokemon.tradingcarddex.com/database/Machamp-LVX-98-100-Stormfront-details
+Raichu LV.X,99/100,Rare Holo LV.X,https://pokemon.tradingcarddex.com/database/Raichu-LVX-99-100-Stormfront-details
+Regigigas LV.X,100/100,Rare Holo LV.X,https://pokemon.tradingcarddex.com/database/Regigigas-LVX-100-100-Stormfront-details
+Charmander,101/100,Rare Secret,https://pokemon.tradingcarddex.com/database/Charmander-101-100-Stormfront-details
+Charmeleon,102/100,Rare Secret,https://pokemon.tradingcarddex.com/database/Charmeleon-102-100-Stormfront-details
+Charizard,103/100,Rare Secret,https://pokemon.tradingcarddex.com/database/Charizard-103-100-Stormfront-details

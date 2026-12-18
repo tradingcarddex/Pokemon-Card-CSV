@@ -1,65 +1,65 @@
-Name,Number,Rarity
-Clefable,1/64,Rare Holo
-Electrode,2/64,Rare Holo
-Flareon,3/64,Rare Holo
-Jolteon,4/64,Rare Holo
-Kangaskhan,5/64,Rare Holo
-Mr. Mime,6/64,Rare Holo
-Nidoqueen,7/64,Rare Holo
-Pidgeot,8/64,Rare Holo
-Pinsir,9/64,Rare Holo
-Scyther,10/64,Rare Holo
-Snorlax,11/64,Rare Holo
-Vaporeon,12/64,Rare Holo
-Venomoth,13/64,Rare Holo
-Victreebel,14/64,Rare Holo
-Vileplume,15/64,Rare Holo
-Wigglytuff,16/64,Rare Holo
-Clefable,17/64,Rare
-Electrode,18/64,Rare
-Flareon,19/64,Rare
-Jolteon,20/64,Rare
-Kangaskhan,21/64,Rare
-Mr. Mime,22/64,Rare
-Nidoqueen,23/64,Rare
-Pidgeot,24/64,Rare
-Pinsir,25/64,Rare
-Scyther,26/64,Rare
-Snorlax,27/64,Rare
-Vaporeon,28/64,Rare
-Venomoth,29/64,Rare
-Victreebel,30/64,Rare
-Vileplume,31/64,Rare
-Wigglytuff,32/64,Rare
-Butterfree,33/64,Uncommon
-Dodrio,34/64,Uncommon
-Exeggutor,35/64,Uncommon
-Fearow,36/64,Uncommon
-Gloom,37/64,Uncommon
-Lickitung,38/64,Uncommon
-Marowak,39/64,Uncommon
-Nidorina,40/64,Uncommon
-Parasect,41/64,Uncommon
-Persian,42/64,Uncommon
-Primeape,43/64,Uncommon
-Rapidash,44/64,Uncommon
-Rhydon,45/64,Uncommon
-Seaking,46/64,Uncommon
-Tauros,47/64,Uncommon
-Weepinbell,48/64,Uncommon
-Bellsprout,49/64,Common
-Cubone,50/64,Common
-Eevee,51/64,Common
-Exeggcute,52/64,Common
-Goldeen,53/64,Common
-Jigglypuff,54/64,Common
-Mankey,55/64,Common
-Meowth,56/64,Common
-Nidoran ♀,57/64,Common
-Oddish,58/64,Common
-Paras,59/64,Common
-Pikachu,60/64,Common
-Rhyhorn,61/64,Common
-Spearow,62/64,Common
-Venonat,63/64,Common
-Poké Ball,64/64,Common
+Name,Number,Rarity,URL
+Clefable,1/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Clefable-1-64-Jungle-details
+Electrode,2/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Electrode-2-64-Jungle-details
+Flareon,3/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Flareon-3-64-Jungle-details
+Jolteon,4/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Jolteon-4-64-Jungle-details
+Kangaskhan,5/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Kangaskhan-5-64-Jungle-details
+Mr. Mime,6/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Mr-Mime-6-64-Jungle-details
+Nidoqueen,7/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Nidoqueen-7-64-Jungle-details
+Pidgeot,8/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Pidgeot-8-64-Jungle-details
+Pinsir,9/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Pinsir-9-64-Jungle-details
+Scyther,10/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Scyther-10-64-Jungle-details
+Snorlax,11/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Snorlax-11-64-Jungle-details
+Vaporeon,12/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Vaporeon-12-64-Jungle-details
+Venomoth,13/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Venomoth-13-64-Jungle-details
+Victreebel,14/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Victreebel-14-64-Jungle-details
+Vileplume,15/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Vileplume-15-64-Jungle-details
+Wigglytuff,16/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Wigglytuff-16-64-Jungle-details
+Clefable,17/64,Rare,https://pokemon.tradingcarddex.com/database/Clefable-17-64-Jungle-details
+Electrode,18/64,Rare,https://pokemon.tradingcarddex.com/database/Electrode-18-64-Jungle-details
+Flareon,19/64,Rare,https://pokemon.tradingcarddex.com/database/Flareon-19-64-Jungle-details
+Jolteon,20/64,Rare,https://pokemon.tradingcarddex.com/database/Jolteon-20-64-Jungle-details
+Kangaskhan,21/64,Rare,https://pokemon.tradingcarddex.com/database/Kangaskhan-21-64-Jungle-details
+Mr. Mime,22/64,Rare,https://pokemon.tradingcarddex.com/database/Mr-Mime-22-64-Jungle-details
+Nidoqueen,23/64,Rare,https://pokemon.tradingcarddex.com/database/Nidoqueen-23-64-Jungle-details
+Pidgeot,24/64,Rare,https://pokemon.tradingcarddex.com/database/Pidgeot-24-64-Jungle-details
+Pinsir,25/64,Rare,https://pokemon.tradingcarddex.com/database/Pinsir-25-64-Jungle-details
+Scyther,26/64,Rare,https://pokemon.tradingcarddex.com/database/Scyther-26-64-Jungle-details
+Snorlax,27/64,Rare,https://pokemon.tradingcarddex.com/database/Snorlax-27-64-Jungle-details
+Vaporeon,28/64,Rare,https://pokemon.tradingcarddex.com/database/Vaporeon-28-64-Jungle-details
+Venomoth,29/64,Rare,https://pokemon.tradingcarddex.com/database/Venomoth-29-64-Jungle-details
+Victreebel,30/64,Rare,https://pokemon.tradingcarddex.com/database/Victreebel-30-64-Jungle-details
+Vileplume,31/64,Rare,https://pokemon.tradingcarddex.com/database/Vileplume-31-64-Jungle-details
+Wigglytuff,32/64,Rare,https://pokemon.tradingcarddex.com/database/Wigglytuff-32-64-Jungle-details
+Butterfree,33/64,Uncommon,https://pokemon.tradingcarddex.com/database/Butterfree-33-64-Jungle-details
+Dodrio,34/64,Uncommon,https://pokemon.tradingcarddex.com/database/Dodrio-34-64-Jungle-details
+Exeggutor,35/64,Uncommon,https://pokemon.tradingcarddex.com/database/Exeggutor-35-64-Jungle-details
+Fearow,36/64,Uncommon,https://pokemon.tradingcarddex.com/database/Fearow-36-64-Jungle-details
+Gloom,37/64,Uncommon,https://pokemon.tradingcarddex.com/database/Gloom-37-64-Jungle-details
+Lickitung,38/64,Uncommon,https://pokemon.tradingcarddex.com/database/Lickitung-38-64-Jungle-details
+Marowak,39/64,Uncommon,https://pokemon.tradingcarddex.com/database/Marowak-39-64-Jungle-details
+Nidorina,40/64,Uncommon,https://pokemon.tradingcarddex.com/database/Nidorina-40-64-Jungle-details
+Parasect,41/64,Uncommon,https://pokemon.tradingcarddex.com/database/Parasect-41-64-Jungle-details
+Persian,42/64,Uncommon,https://pokemon.tradingcarddex.com/database/Persian-42-64-Jungle-details
+Primeape,43/64,Uncommon,https://pokemon.tradingcarddex.com/database/Primeape-43-64-Jungle-details
+Rapidash,44/64,Uncommon,https://pokemon.tradingcarddex.com/database/Rapidash-44-64-Jungle-details
+Rhydon,45/64,Uncommon,https://pokemon.tradingcarddex.com/database/Rhydon-45-64-Jungle-details
+Seaking,46/64,Uncommon,https://pokemon.tradingcarddex.com/database/Seaking-46-64-Jungle-details
+Tauros,47/64,Uncommon,https://pokemon.tradingcarddex.com/database/Tauros-47-64-Jungle-details
+Weepinbell,48/64,Uncommon,https://pokemon.tradingcarddex.com/database/Weepinbell-48-64-Jungle-details
+Bellsprout,49/64,Common,https://pokemon.tradingcarddex.com/database/Bellsprout-49-64-Jungle-details
+Cubone,50/64,Common,https://pokemon.tradingcarddex.com/database/Cubone-50-64-Jungle-details
+Eevee,51/64,Common,https://pokemon.tradingcarddex.com/database/Eevee-51-64-Jungle-details
+Exeggcute,52/64,Common,https://pokemon.tradingcarddex.com/database/Exeggcute-52-64-Jungle-details
+Goldeen,53/64,Common,https://pokemon.tradingcarddex.com/database/Goldeen-53-64-Jungle-details
+Jigglypuff,54/64,Common,https://pokemon.tradingcarddex.com/database/Jigglypuff-54-64-Jungle-details
+Mankey,55/64,Common,https://pokemon.tradingcarddex.com/database/Mankey-55-64-Jungle-details
+Meowth,56/64,Common,https://pokemon.tradingcarddex.com/database/Meowth-56-64-Jungle-details
+Nidoran ♀,57/64,Common,https://pokemon.tradingcarddex.com/database/Nidoran-57-64-Jungle-details
+Oddish,58/64,Common,https://pokemon.tradingcarddex.com/database/Oddish-58-64-Jungle-details
+Paras,59/64,Common,https://pokemon.tradingcarddex.com/database/Paras-59-64-Jungle-details
+Pikachu,60/64,Common,https://pokemon.tradingcarddex.com/database/Pikachu-60-64-Jungle-details
+Rhyhorn,61/64,Common,https://pokemon.tradingcarddex.com/database/Rhyhorn-61-64-Jungle-details
+Spearow,62/64,Common,https://pokemon.tradingcarddex.com/database/Spearow-62-64-Jungle-details
+Venonat,63/64,Common,https://pokemon.tradingcarddex.com/database/Venonat-63-64-Jungle-details
+Poké Ball,64/64,Common,https://pokemon.tradingcarddex.com/database/Pok-Ball-64-64-Jungle-details

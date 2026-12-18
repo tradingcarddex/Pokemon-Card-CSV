@@ -1,125 +1,125 @@
-Name,Number,Rarity
-Arcanine,1/123,Rare Holo
-Azumarill,2/123,Rare Holo
-Clefable,3/123,Rare Holo
-Gyarados,4/123,Rare Holo
-Hitmontop,5/123,Rare Holo
-Jumpluff,6/123,Rare Holo
-Ninetales,7/123,Rare Holo
-Noctowl,8/123,Rare Holo
-Quagsire,9/123,Rare Holo
-Raichu,10/123,Rare Holo
-Shuckle,11/123,Rare Holo
-Slowking,12/123,Rare Holo
-Wobbuffet,13/123,Rare Holo
-Ampharos,14/123,Rare
-Ariados,15/123,Rare
-Butterfree,16/123,Rare
-Cleffa,17/123,Rare
-Exeggutor,18/123,Rare
-Farfetch'd,19/123,Rare
-Feraligatr,20/123,Rare
-Furret,21/123,Rare
-Granbull,22/123,Rare
-Hypno,23/123,Rare
-Lapras,24/123,Rare
-Ledian,25/123,Rare
-Meganium,26/123,Rare
-Persian,27/123,Rare
-Pichu,28/123,Rare
-Sandslash,29/123,Rare
-Smoochum,30/123,Rare
-Sunflora,31/123,Rare
-Typhlosion,32/123,Rare
-Tyrogue,33/123,Rare
-Weezing,34/123,Rare
-Bayleef,35/123,Uncommon
-Blissey,36/123,Uncommon
-Corsola,37/123,Uncommon
-Croconaw,38/123,Uncommon
-Delibird,39/123,Uncommon
-Donphan,40/123,Uncommon
-Dunsparce,41/123,Uncommon
-Flaaffy,42/123,Uncommon
-Heracross,43/123,Uncommon
-Igglybuff,44/123,Uncommon
-Mantine,45/123,Uncommon
-Metapod,46/123,Uncommon
-Miltank,47/123,Uncommon
-Parasect,48/123,Uncommon
-Quilava,49/123,Uncommon
-Qwilfish,50/123,Uncommon
-Skiploom,51/123,Uncommon
-Slowbro,52/123,Uncommon
-Starmie,53/123,Uncommon
-Unown,54/123,Uncommon
-Unown,55/123,Uncommon
-Wigglytuff,56/123,Uncommon
-Caterpie,57/123,Common
-Chansey,58/123,Common
-Chikorita,59/123,Common
-Clefairy,60/123,Common
-Cyndaquil,61/123,Common
-Drowzee,62/123,Common
-Exeggcute,63/123,Common
-Girafarig,64/123,Common
-Growlithe,65/123,Common
-Hoothoot,66/123,Common
-Hoppip,67/123,Common
-Jigglypuff,68/123,Common
-Jynx,69/123,Common
-Koffing,70/123,Common
-Ledyba,71/123,Common
-Magikarp,72/123,Common
-Mareep,73/123,Common
-Marill,74/123,Common
-Meowth,75/123,Common
-Paras,76/123,Common
-Phanpy,77/123,Common
-Pikachu,78/123,Common
-Sandshrew,79/123,Common
-Sentret,80/123,Common
-Slowpoke,81/123,Common
-Snubbull,82/123,Common
-Spinarak,83/123,Common
-Staryu,84/123,Common
-Sunkern,85/123,Common
-Totodile,86/123,Common
-Vulpix,87/123,Common
-Wooper,88/123,Common
-Bill,89/123,Uncommon
-Copycat,90/123,Uncommon
-Energy Switch,91/123,Uncommon
-Fisherman,92/123,Uncommon
-Full Heal,93/123,Uncommon
-Moomoo Milk,94/123,Uncommon
-Poké Ball,95/123,Uncommon
-Pokégear 3.0,96/123,Uncommon
-Pokémon Collector,97/123,Uncommon
-Pokémon Communication,98/123,Uncommon
-Pokémon Reversal,99/123,Uncommon
-Professor Elm's Training Method,100/123,Uncommon
-Professor Oak's New Theory,101/123,Uncommon
-Switch,102/123,Uncommon
-Double Colorless Energy,103/123,Uncommon
-Rainbow Energy,104/123,Uncommon
-Ampharos,105/123,Rare Prime
-Blissey,106/123,Rare Prime
-Donphan,107/123,Rare Prime
-Feraligatr,108/123,Rare Prime
-Meganium,109/123,Rare Prime
-Typhlosion,110/123,Rare Prime
-Ho-Oh LEGEND,111/123,LEGEND
-Ho-Oh LEGEND,112/123,LEGEND
-Lugia LEGEND,113/123,LEGEND
-Lugia LEGEND,114/123,LEGEND
-Grass Energy,115/123,Common
-Fire Energy,116/123,Common
-Water Energy,117/123,Common
-Lightning Energy,118/123,Common
-Psychic Energy,119/123,Common
-Fighting Energy,120/123,Common
-Darkness Energy,121/123,Common
-Metal Energy,122/123,Common
-Gyarados,123/123,Rare Holo
-Alph Lithograph,ONE/123,Rare Secret
+Name,Number,Rarity,URL
+Arcanine,1/123,Rare Holo,https://pokemon.tradingcarddex.com/database/Arcanine-1-123-HeartGold-SoulSilver-details
+Azumarill,2/123,Rare Holo,https://pokemon.tradingcarddex.com/database/Azumarill-2-123-HeartGold-SoulSilver-details
+Clefable,3/123,Rare Holo,https://pokemon.tradingcarddex.com/database/Clefable-3-123-HeartGold-SoulSilver-details
+Gyarados,4/123,Rare Holo,https://pokemon.tradingcarddex.com/database/Gyarados-4-123-HeartGold-SoulSilver-details
+Hitmontop,5/123,Rare Holo,https://pokemon.tradingcarddex.com/database/Hitmontop-5-123-HeartGold-SoulSilver-details
+Jumpluff,6/123,Rare Holo,https://pokemon.tradingcarddex.com/database/Jumpluff-6-123-HeartGold-SoulSilver-details
+Ninetales,7/123,Rare Holo,https://pokemon.tradingcarddex.com/database/Ninetales-7-123-HeartGold-SoulSilver-details
+Noctowl,8/123,Rare Holo,https://pokemon.tradingcarddex.com/database/Noctowl-8-123-HeartGold-SoulSilver-details
+Quagsire,9/123,Rare Holo,https://pokemon.tradingcarddex.com/database/Quagsire-9-123-HeartGold-SoulSilver-details
+Raichu,10/123,Rare Holo,https://pokemon.tradingcarddex.com/database/Raichu-10-123-HeartGold-SoulSilver-details
+Shuckle,11/123,Rare Holo,https://pokemon.tradingcarddex.com/database/Shuckle-11-123-HeartGold-SoulSilver-details
+Slowking,12/123,Rare Holo,https://pokemon.tradingcarddex.com/database/Slowking-12-123-HeartGold-SoulSilver-details
+Wobbuffet,13/123,Rare Holo,https://pokemon.tradingcarddex.com/database/Wobbuffet-13-123-HeartGold-SoulSilver-details
+Ampharos,14/123,Rare,https://pokemon.tradingcarddex.com/database/Ampharos-14-123-HeartGold-SoulSilver-details
+Ariados,15/123,Rare,https://pokemon.tradingcarddex.com/database/Ariados-15-123-HeartGold-SoulSilver-details
+Butterfree,16/123,Rare,https://pokemon.tradingcarddex.com/database/Butterfree-16-123-HeartGold-SoulSilver-details
+Cleffa,17/123,Rare,https://pokemon.tradingcarddex.com/database/Cleffa-17-123-HeartGold-SoulSilver-details
+Exeggutor,18/123,Rare,https://pokemon.tradingcarddex.com/database/Exeggutor-18-123-HeartGold-SoulSilver-details
+Farfetch'd,19/123,Rare,https://pokemon.tradingcarddex.com/database/Farfetchd-19-123-HeartGold-SoulSilver-details
+Feraligatr,20/123,Rare,https://pokemon.tradingcarddex.com/database/Feraligatr-20-123-HeartGold-SoulSilver-details
+Furret,21/123,Rare,https://pokemon.tradingcarddex.com/database/Furret-21-123-HeartGold-SoulSilver-details
+Granbull,22/123,Rare,https://pokemon.tradingcarddex.com/database/Granbull-22-123-HeartGold-SoulSilver-details
+Hypno,23/123,Rare,https://pokemon.tradingcarddex.com/database/Hypno-23-123-HeartGold-SoulSilver-details
+Lapras,24/123,Rare,https://pokemon.tradingcarddex.com/database/Lapras-24-123-HeartGold-SoulSilver-details
+Ledian,25/123,Rare,https://pokemon.tradingcarddex.com/database/Ledian-25-123-HeartGold-SoulSilver-details
+Meganium,26/123,Rare,https://pokemon.tradingcarddex.com/database/Meganium-26-123-HeartGold-SoulSilver-details
+Persian,27/123,Rare,https://pokemon.tradingcarddex.com/database/Persian-27-123-HeartGold-SoulSilver-details
+Pichu,28/123,Rare,https://pokemon.tradingcarddex.com/database/Pichu-28-123-HeartGold-SoulSilver-details
+Sandslash,29/123,Rare,https://pokemon.tradingcarddex.com/database/Sandslash-29-123-HeartGold-SoulSilver-details
+Smoochum,30/123,Rare,https://pokemon.tradingcarddex.com/database/Smoochum-30-123-HeartGold-SoulSilver-details
+Sunflora,31/123,Rare,https://pokemon.tradingcarddex.com/database/Sunflora-31-123-HeartGold-SoulSilver-details
+Typhlosion,32/123,Rare,https://pokemon.tradingcarddex.com/database/Typhlosion-32-123-HeartGold-SoulSilver-details
+Tyrogue,33/123,Rare,https://pokemon.tradingcarddex.com/database/Tyrogue-33-123-HeartGold-SoulSilver-details
+Weezing,34/123,Rare,https://pokemon.tradingcarddex.com/database/Weezing-34-123-HeartGold-SoulSilver-details
+Bayleef,35/123,Uncommon,https://pokemon.tradingcarddex.com/database/Bayleef-35-123-HeartGold-SoulSilver-details
+Blissey,36/123,Uncommon,https://pokemon.tradingcarddex.com/database/Blissey-36-123-HeartGold-SoulSilver-details
+Corsola,37/123,Uncommon,https://pokemon.tradingcarddex.com/database/Corsola-37-123-HeartGold-SoulSilver-details
+Croconaw,38/123,Uncommon,https://pokemon.tradingcarddex.com/database/Croconaw-38-123-HeartGold-SoulSilver-details
+Delibird,39/123,Uncommon,https://pokemon.tradingcarddex.com/database/Delibird-39-123-HeartGold-SoulSilver-details
+Donphan,40/123,Uncommon,https://pokemon.tradingcarddex.com/database/Donphan-40-123-HeartGold-SoulSilver-details
+Dunsparce,41/123,Uncommon,https://pokemon.tradingcarddex.com/database/Dunsparce-41-123-HeartGold-SoulSilver-details
+Flaaffy,42/123,Uncommon,https://pokemon.tradingcarddex.com/database/Flaaffy-42-123-HeartGold-SoulSilver-details
+Heracross,43/123,Uncommon,https://pokemon.tradingcarddex.com/database/Heracross-43-123-HeartGold-SoulSilver-details
+Igglybuff,44/123,Uncommon,https://pokemon.tradingcarddex.com/database/Igglybuff-44-123-HeartGold-SoulSilver-details
+Mantine,45/123,Uncommon,https://pokemon.tradingcarddex.com/database/Mantine-45-123-HeartGold-SoulSilver-details
+Metapod,46/123,Uncommon,https://pokemon.tradingcarddex.com/database/Metapod-46-123-HeartGold-SoulSilver-details
+Miltank,47/123,Uncommon,https://pokemon.tradingcarddex.com/database/Miltank-47-123-HeartGold-SoulSilver-details
+Parasect,48/123,Uncommon,https://pokemon.tradingcarddex.com/database/Parasect-48-123-HeartGold-SoulSilver-details
+Quilava,49/123,Uncommon,https://pokemon.tradingcarddex.com/database/Quilava-49-123-HeartGold-SoulSilver-details
+Qwilfish,50/123,Uncommon,https://pokemon.tradingcarddex.com/database/Qwilfish-50-123-HeartGold-SoulSilver-details
+Skiploom,51/123,Uncommon,https://pokemon.tradingcarddex.com/database/Skiploom-51-123-HeartGold-SoulSilver-details
+Slowbro,52/123,Uncommon,https://pokemon.tradingcarddex.com/database/Slowbro-52-123-HeartGold-SoulSilver-details
+Starmie,53/123,Uncommon,https://pokemon.tradingcarddex.com/database/Starmie-53-123-HeartGold-SoulSilver-details
+Unown,54/123,Uncommon,https://pokemon.tradingcarddex.com/database/Unown-54-123-HeartGold-SoulSilver-details
+Unown,55/123,Uncommon,https://pokemon.tradingcarddex.com/database/Unown-55-123-HeartGold-SoulSilver-details
+Wigglytuff,56/123,Uncommon,https://pokemon.tradingcarddex.com/database/Wigglytuff-56-123-HeartGold-SoulSilver-details
+Caterpie,57/123,Common,https://pokemon.tradingcarddex.com/database/Caterpie-57-123-HeartGold-SoulSilver-details
+Chansey,58/123,Common,https://pokemon.tradingcarddex.com/database/Chansey-58-123-HeartGold-SoulSilver-details
+Chikorita,59/123,Common,https://pokemon.tradingcarddex.com/database/Chikorita-59-123-HeartGold-SoulSilver-details
+Clefairy,60/123,Common,https://pokemon.tradingcarddex.com/database/Clefairy-60-123-HeartGold-SoulSilver-details
+Cyndaquil,61/123,Common,https://pokemon.tradingcarddex.com/database/Cyndaquil-61-123-HeartGold-SoulSilver-details
+Drowzee,62/123,Common,https://pokemon.tradingcarddex.com/database/Drowzee-62-123-HeartGold-SoulSilver-details
+Exeggcute,63/123,Common,https://pokemon.tradingcarddex.com/database/Exeggcute-63-123-HeartGold-SoulSilver-details
+Girafarig,64/123,Common,https://pokemon.tradingcarddex.com/database/Girafarig-64-123-HeartGold-SoulSilver-details
+Growlithe,65/123,Common,https://pokemon.tradingcarddex.com/database/Growlithe-65-123-HeartGold-SoulSilver-details
+Hoothoot,66/123,Common,https://pokemon.tradingcarddex.com/database/Hoothoot-66-123-HeartGold-SoulSilver-details
+Hoppip,67/123,Common,https://pokemon.tradingcarddex.com/database/Hoppip-67-123-HeartGold-SoulSilver-details
+Jigglypuff,68/123,Common,https://pokemon.tradingcarddex.com/database/Jigglypuff-68-123-HeartGold-SoulSilver-details
+Jynx,69/123,Common,https://pokemon.tradingcarddex.com/database/Jynx-69-123-HeartGold-SoulSilver-details
+Koffing,70/123,Common,https://pokemon.tradingcarddex.com/database/Koffing-70-123-HeartGold-SoulSilver-details
+Ledyba,71/123,Common,https://pokemon.tradingcarddex.com/database/Ledyba-71-123-HeartGold-SoulSilver-details
+Magikarp,72/123,Common,https://pokemon.tradingcarddex.com/database/Magikarp-72-123-HeartGold-SoulSilver-details
+Mareep,73/123,Common,https://pokemon.tradingcarddex.com/database/Mareep-73-123-HeartGold-SoulSilver-details
+Marill,74/123,Common,https://pokemon.tradingcarddex.com/database/Marill-74-123-HeartGold-SoulSilver-details
+Meowth,75/123,Common,https://pokemon.tradingcarddex.com/database/Meowth-75-123-HeartGold-SoulSilver-details
+Paras,76/123,Common,https://pokemon.tradingcarddex.com/database/Paras-76-123-HeartGold-SoulSilver-details
+Phanpy,77/123,Common,https://pokemon.tradingcarddex.com/database/Phanpy-77-123-HeartGold-SoulSilver-details
+Pikachu,78/123,Common,https://pokemon.tradingcarddex.com/database/Pikachu-78-123-HeartGold-SoulSilver-details
+Sandshrew,79/123,Common,https://pokemon.tradingcarddex.com/database/Sandshrew-79-123-HeartGold-SoulSilver-details
+Sentret,80/123,Common,https://pokemon.tradingcarddex.com/database/Sentret-80-123-HeartGold-SoulSilver-details
+Slowpoke,81/123,Common,https://pokemon.tradingcarddex.com/database/Slowpoke-81-123-HeartGold-SoulSilver-details
+Snubbull,82/123,Common,https://pokemon.tradingcarddex.com/database/Snubbull-82-123-HeartGold-SoulSilver-details
+Spinarak,83/123,Common,https://pokemon.tradingcarddex.com/database/Spinarak-83-123-HeartGold-SoulSilver-details
+Staryu,84/123,Common,https://pokemon.tradingcarddex.com/database/Staryu-84-123-HeartGold-SoulSilver-details
+Sunkern,85/123,Common,https://pokemon.tradingcarddex.com/database/Sunkern-85-123-HeartGold-SoulSilver-details
+Totodile,86/123,Common,https://pokemon.tradingcarddex.com/database/Totodile-86-123-HeartGold-SoulSilver-details
+Vulpix,87/123,Common,https://pokemon.tradingcarddex.com/database/Vulpix-87-123-HeartGold-SoulSilver-details
+Wooper,88/123,Common,https://pokemon.tradingcarddex.com/database/Wooper-88-123-HeartGold-SoulSilver-details
+Bill,89/123,Uncommon,https://pokemon.tradingcarddex.com/database/Bill-89-123-HeartGold-SoulSilver-details
+Copycat,90/123,Uncommon,https://pokemon.tradingcarddex.com/database/Copycat-90-123-HeartGold-SoulSilver-details
+Energy Switch,91/123,Uncommon,https://pokemon.tradingcarddex.com/database/Energy-Switch-91-123-HeartGold-SoulSilver-details
+Fisherman,92/123,Uncommon,https://pokemon.tradingcarddex.com/database/Fisherman-92-123-HeartGold-SoulSilver-details
+Full Heal,93/123,Uncommon,https://pokemon.tradingcarddex.com/database/Full-Heal-93-123-HeartGold-SoulSilver-details
+Moomoo Milk,94/123,Uncommon,https://pokemon.tradingcarddex.com/database/Moomoo-Milk-94-123-HeartGold-SoulSilver-details
+Poké Ball,95/123,Uncommon,https://pokemon.tradingcarddex.com/database/Pok-Ball-95-123-HeartGold-SoulSilver-details
+Pokégear 3.0,96/123,Uncommon,https://pokemon.tradingcarddex.com/database/Pokgear-30-96-123-HeartGold-SoulSilver-details
+Pokémon Collector,97/123,Uncommon,https://pokemon.tradingcarddex.com/database/Pokmon-Collector-97-123-HeartGold-SoulSilver-details
+Pokémon Communication,98/123,Uncommon,https://pokemon.tradingcarddex.com/database/Pokmon-Communication-98-123-HeartGold-SoulSilver-details
+Pokémon Reversal,99/123,Uncommon,https://pokemon.tradingcarddex.com/database/Pokmon-Reversal-99-123-HeartGold-SoulSilver-details
+Professor Elm's Training Method,100/123,Uncommon,https://pokemon.tradingcarddex.com/database/Professor-Elms-Training-Method-100-123-HeartGold-SoulSilver-details
+Professor Oak's New Theory,101/123,Uncommon,https://pokemon.tradingcarddex.com/database/Professor-Oaks-New-Theory-101-123-HeartGold-SoulSilver-details
+Switch,102/123,Uncommon,https://pokemon.tradingcarddex.com/database/Switch-102-123-HeartGold-SoulSilver-details
+Double Colorless Energy,103/123,Uncommon,https://pokemon.tradingcarddex.com/database/Double-Colorless-Energy-103-123-HeartGold-SoulSilver-details
+Rainbow Energy,104/123,Uncommon,https://pokemon.tradingcarddex.com/database/Rainbow-Energy-104-123-HeartGold-SoulSilver-details
+Ampharos,105/123,Rare Prime,https://pokemon.tradingcarddex.com/database/Ampharos-105-123-HeartGold-SoulSilver-details
+Blissey,106/123,Rare Prime,https://pokemon.tradingcarddex.com/database/Blissey-106-123-HeartGold-SoulSilver-details
+Donphan,107/123,Rare Prime,https://pokemon.tradingcarddex.com/database/Donphan-107-123-HeartGold-SoulSilver-details
+Feraligatr,108/123,Rare Prime,https://pokemon.tradingcarddex.com/database/Feraligatr-108-123-HeartGold-SoulSilver-details
+Meganium,109/123,Rare Prime,https://pokemon.tradingcarddex.com/database/Meganium-109-123-HeartGold-SoulSilver-details
+Typhlosion,110/123,Rare Prime,https://pokemon.tradingcarddex.com/database/Typhlosion-110-123-HeartGold-SoulSilver-details
+Ho-Oh LEGEND,111/123,LEGEND,https://pokemon.tradingcarddex.com/database/Ho-Oh-LEGEND-111-123-HeartGold-SoulSilver-details
+Ho-Oh LEGEND,112/123,LEGEND,https://pokemon.tradingcarddex.com/database/Ho-Oh-LEGEND-112-123-HeartGold-SoulSilver-details
+Lugia LEGEND,113/123,LEGEND,https://pokemon.tradingcarddex.com/database/Lugia-LEGEND-113-123-HeartGold-SoulSilver-details
+Lugia LEGEND,114/123,LEGEND,https://pokemon.tradingcarddex.com/database/Lugia-LEGEND-114-123-HeartGold-SoulSilver-details
+Grass Energy,115/123,Common,https://pokemon.tradingcarddex.com/database/Grass-Energy-115-123-HeartGold-SoulSilver-details
+Fire Energy,116/123,Common,https://pokemon.tradingcarddex.com/database/Fire-Energy-116-123-HeartGold-SoulSilver-details
+Water Energy,117/123,Common,https://pokemon.tradingcarddex.com/database/Water-Energy-117-123-HeartGold-SoulSilver-details
+Lightning Energy,118/123,Common,https://pokemon.tradingcarddex.com/database/Lightning-Energy-118-123-HeartGold-SoulSilver-details
+Psychic Energy,119/123,Common,https://pokemon.tradingcarddex.com/database/Psychic-Energy-119-123-HeartGold-SoulSilver-details
+Fighting Energy,120/123,Common,https://pokemon.tradingcarddex.com/database/Fighting-Energy-120-123-HeartGold-SoulSilver-details
+Darkness Energy,121/123,Common,https://pokemon.tradingcarddex.com/database/Darkness-Energy-121-123-HeartGold-SoulSilver-details
+Metal Energy,122/123,Common,https://pokemon.tradingcarddex.com/database/Metal-Energy-122-123-HeartGold-SoulSilver-details
+Gyarados,123/123,Rare Holo,https://pokemon.tradingcarddex.com/database/Gyarados-123-123-HeartGold-SoulSilver-details
+Alph Lithograph,ONE/123,Rare Secret,https://pokemon.tradingcarddex.com/database/Alph-Lithograph-ONE-123-HeartGold-SoulSilver-details

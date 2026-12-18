@@ -1,67 +1,67 @@
-Name,Number,Rarity
-Ampharos,1/64,Rare Holo
-Blissey,2/64,Rare Holo
-Celebi,3/64,Rare Holo
-Crobat,4/64,Rare Holo
-Delibird,5/64,Rare Holo
-Entei,6/64,Rare Holo
-Ho-oh,7/64,Rare Holo
-Houndoom,8/64,Rare Holo
-Jumpluff,9/64,Rare Holo
-Magneton,10/64,Rare Holo
-Misdreavus,11/64,Rare Holo
-Porygon2,12/64,Rare Holo
-Raikou,13/64,Rare Holo
-Suicune,14/64,Rare Holo
-Aerodactyl,15/64,Rare
-Celebi,16/64,Rare
-Entei,17/64,Rare
-Ho-oh,18/64,Rare
-Kingdra,19/64,Rare
-Lugia,20/64,Rare
-Raichu,21/64,Rare
-Raikou,22/64,Rare
-Skarmory,23/64,Rare
-Sneasel,24/64,Rare
-Starmie,25/64,Rare
-Sudowoodo,26/64,Rare
-Suicune,27/64,Rare
-Flaaffy,28/64,Uncommon
-Golbat,29/64,Uncommon
-Graveler,30/64,Uncommon
-Jynx,31/64,Uncommon
-Lanturn,32/64,Uncommon
-Magcargo,33/64,Uncommon
-Octillery,34/64,Uncommon
-Parasect,35/64,Uncommon
-Piloswine,36/64,Uncommon
-Seaking,37/64,Uncommon
-Stantler,38/64,Uncommon
-Unown [B],39/64,Uncommon
-Unown [Y],40/64,Uncommon
-Aipom,41/64,Common
-Chinchou,42/64,Common
-Farfetch'd,43/64,Common
-Geodude,44/64,Common
-Goldeen,45/64,Common
-Murkrow,46/64,Common
-Paras,47/64,Common
-Quagsire,48/64,Common
-Qwilfish,49/64,Common
-Remoraid,50/64,Common
-Shuckle,51/64,Common
-Skiploom,52/64,Common
-Slugma,53/64,Common
-Smoochum,54/64,Common
-Snubbull,55/64,Common
-Staryu,56/64,Common
-Swinub,57/64,Common
-Unown [K],58/64,Common
-Zubat,59/64,Common
-Balloon Berry,60/64,Uncommon
-Healing Field,61/64,Uncommon
-Pokémon Breeder Fields,62/64,Uncommon
-Rocket's Hideout,63/64,Uncommon
-Old Rod,64/64,Common
-Shining Gyarados,65/64,Rare Shining
-Shining Magikarp,66/64,Rare Shining
+Name,Number,Rarity,URL
+Ampharos,1/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Ampharos-1-64-Neo-Revelation-details
+Blissey,2/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Blissey-2-64-Neo-Revelation-details
+Celebi,3/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Celebi-3-64-Neo-Revelation-details
+Crobat,4/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Crobat-4-64-Neo-Revelation-details
+Delibird,5/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Delibird-5-64-Neo-Revelation-details
+Entei,6/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Entei-6-64-Neo-Revelation-details
+Ho-oh,7/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Ho-oh-7-64-Neo-Revelation-details
+Houndoom,8/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Houndoom-8-64-Neo-Revelation-details
+Jumpluff,9/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Jumpluff-9-64-Neo-Revelation-details
+Magneton,10/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Magneton-10-64-Neo-Revelation-details
+Misdreavus,11/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Misdreavus-11-64-Neo-Revelation-details
+Porygon2,12/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Porygon2-12-64-Neo-Revelation-details
+Raikou,13/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Raikou-13-64-Neo-Revelation-details
+Suicune,14/64,Rare Holo,https://pokemon.tradingcarddex.com/database/Suicune-14-64-Neo-Revelation-details
+Aerodactyl,15/64,Rare,https://pokemon.tradingcarddex.com/database/Aerodactyl-15-64-Neo-Revelation-details
+Celebi,16/64,Rare,https://pokemon.tradingcarddex.com/database/Celebi-16-64-Neo-Revelation-details
+Entei,17/64,Rare,https://pokemon.tradingcarddex.com/database/Entei-17-64-Neo-Revelation-details
+Ho-oh,18/64,Rare,https://pokemon.tradingcarddex.com/database/Ho-oh-18-64-Neo-Revelation-details
+Kingdra,19/64,Rare,https://pokemon.tradingcarddex.com/database/Kingdra-19-64-Neo-Revelation-details
+Lugia,20/64,Rare,https://pokemon.tradingcarddex.com/database/Lugia-20-64-Neo-Revelation-details
+Raichu,21/64,Rare,https://pokemon.tradingcarddex.com/database/Raichu-21-64-Neo-Revelation-details
+Raikou,22/64,Rare,https://pokemon.tradingcarddex.com/database/Raikou-22-64-Neo-Revelation-details
+Skarmory,23/64,Rare,https://pokemon.tradingcarddex.com/database/Skarmory-23-64-Neo-Revelation-details
+Sneasel,24/64,Rare,https://pokemon.tradingcarddex.com/database/Sneasel-24-64-Neo-Revelation-details
+Starmie,25/64,Rare,https://pokemon.tradingcarddex.com/database/Starmie-25-64-Neo-Revelation-details
+Sudowoodo,26/64,Rare,https://pokemon.tradingcarddex.com/database/Sudowoodo-26-64-Neo-Revelation-details
+Suicune,27/64,Rare,https://pokemon.tradingcarddex.com/database/Suicune-27-64-Neo-Revelation-details
+Flaaffy,28/64,Uncommon,https://pokemon.tradingcarddex.com/database/Flaaffy-28-64-Neo-Revelation-details
+Golbat,29/64,Uncommon,https://pokemon.tradingcarddex.com/database/Golbat-29-64-Neo-Revelation-details
+Graveler,30/64,Uncommon,https://pokemon.tradingcarddex.com/database/Graveler-30-64-Neo-Revelation-details
+Jynx,31/64,Uncommon,https://pokemon.tradingcarddex.com/database/Jynx-31-64-Neo-Revelation-details
+Lanturn,32/64,Uncommon,https://pokemon.tradingcarddex.com/database/Lanturn-32-64-Neo-Revelation-details
+Magcargo,33/64,Uncommon,https://pokemon.tradingcarddex.com/database/Magcargo-33-64-Neo-Revelation-details
+Octillery,34/64,Uncommon,https://pokemon.tradingcarddex.com/database/Octillery-34-64-Neo-Revelation-details
+Parasect,35/64,Uncommon,https://pokemon.tradingcarddex.com/database/Parasect-35-64-Neo-Revelation-details
+Piloswine,36/64,Uncommon,https://pokemon.tradingcarddex.com/database/Piloswine-36-64-Neo-Revelation-details
+Seaking,37/64,Uncommon,https://pokemon.tradingcarddex.com/database/Seaking-37-64-Neo-Revelation-details
+Stantler,38/64,Uncommon,https://pokemon.tradingcarddex.com/database/Stantler-38-64-Neo-Revelation-details
+Unown [B],39/64,Uncommon,https://pokemon.tradingcarddex.com/database/Unown-B-39-64-Neo-Revelation-details
+Unown [Y],40/64,Uncommon,https://pokemon.tradingcarddex.com/database/Unown-Y-40-64-Neo-Revelation-details
+Aipom,41/64,Common,https://pokemon.tradingcarddex.com/database/Aipom-41-64-Neo-Revelation-details
+Chinchou,42/64,Common,https://pokemon.tradingcarddex.com/database/Chinchou-42-64-Neo-Revelation-details
+Farfetch'd,43/64,Common,https://pokemon.tradingcarddex.com/database/Farfetchd-43-64-Neo-Revelation-details
+Geodude,44/64,Common,https://pokemon.tradingcarddex.com/database/Geodude-44-64-Neo-Revelation-details
+Goldeen,45/64,Common,https://pokemon.tradingcarddex.com/database/Goldeen-45-64-Neo-Revelation-details
+Murkrow,46/64,Common,https://pokemon.tradingcarddex.com/database/Murkrow-46-64-Neo-Revelation-details
+Paras,47/64,Common,https://pokemon.tradingcarddex.com/database/Paras-47-64-Neo-Revelation-details
+Quagsire,48/64,Common,https://pokemon.tradingcarddex.com/database/Quagsire-48-64-Neo-Revelation-details
+Qwilfish,49/64,Common,https://pokemon.tradingcarddex.com/database/Qwilfish-49-64-Neo-Revelation-details
+Remoraid,50/64,Common,https://pokemon.tradingcarddex.com/database/Remoraid-50-64-Neo-Revelation-details
+Shuckle,51/64,Common,https://pokemon.tradingcarddex.com/database/Shuckle-51-64-Neo-Revelation-details
+Skiploom,52/64,Common,https://pokemon.tradingcarddex.com/database/Skiploom-52-64-Neo-Revelation-details
+Slugma,53/64,Common,https://pokemon.tradingcarddex.com/database/Slugma-53-64-Neo-Revelation-details
+Smoochum,54/64,Common,https://pokemon.tradingcarddex.com/database/Smoochum-54-64-Neo-Revelation-details
+Snubbull,55/64,Common,https://pokemon.tradingcarddex.com/database/Snubbull-55-64-Neo-Revelation-details
+Staryu,56/64,Common,https://pokemon.tradingcarddex.com/database/Staryu-56-64-Neo-Revelation-details
+Swinub,57/64,Common,https://pokemon.tradingcarddex.com/database/Swinub-57-64-Neo-Revelation-details
+Unown [K],58/64,Common,https://pokemon.tradingcarddex.com/database/Unown-K-58-64-Neo-Revelation-details
+Zubat,59/64,Common,https://pokemon.tradingcarddex.com/database/Zubat-59-64-Neo-Revelation-details
+Balloon Berry,60/64,Uncommon,https://pokemon.tradingcarddex.com/database/Balloon-Berry-60-64-Neo-Revelation-details
+Healing Field,61/64,Uncommon,https://pokemon.tradingcarddex.com/database/Healing-Field-61-64-Neo-Revelation-details
+Pokémon Breeder Fields,62/64,Uncommon,https://pokemon.tradingcarddex.com/database/Pokmon-Breeder-Fields-62-64-Neo-Revelation-details
+Rocket's Hideout,63/64,Uncommon,https://pokemon.tradingcarddex.com/database/Rockets-Hideout-63-64-Neo-Revelation-details
+Old Rod,64/64,Common,https://pokemon.tradingcarddex.com/database/Old-Rod-64-64-Neo-Revelation-details
+Shining Gyarados,65/64,Rare Shining,https://pokemon.tradingcarddex.com/database/Shining-Gyarados-65-64-Neo-Revelation-details
+Shining Magikarp,66/64,Rare Shining,https://pokemon.tradingcarddex.com/database/Shining-Magikarp-66-64-Neo-Revelation-details

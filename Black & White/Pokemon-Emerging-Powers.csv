@@ -1,99 +1,99 @@
-Name,Number,Rarity
-Pansage,1/98,Common
-Simisage,2/98,Rare
-Sewaddle,3/98,Common
-Sewaddle,4/98,Common
-Swadloon,5/98,Uncommon
-Swadloon,6/98,Uncommon
-Leavanny,7/98,Rare
-Leavanny,8/98,Rare
-Cottonee,9/98,Common
-Cottonee,10/98,Common
-Whimsicott,11/98,Uncommon
-Whimsicott,12/98,Rare
-Petilil,13/98,Common
-Lilligant,14/98,Uncommon
-Deerling,15/98,Common
-Sawsbuck,16/98,Rare
-Virizion,17/98,Rare Holo
-Pansear,18/98,Common
-Simisear,19/98,Rare
-Darumaka,20/98,Common
-Darmanitan,21/98,Rare
-Panpour,22/98,Common
-Simipour,23/98,Rare
-Basculin,24/98,Common
-Basculin,25/98,Uncommon
-Ducklett,26/98,Common
-Swanna,27/98,Rare
-Cubchoo,28/98,Common
-Cubchoo,29/98,Common
-Beartic,30/98,Rare Holo
-Beartic,31/98,Rare
-Emolga,32/98,Common
-Joltik,33/98,Common
-Galvantula,34/98,Uncommon
-Thundurus,35/98,Rare Holo
-Woobat,36/98,Common
-Swoobat,37/98,Rare
-Venipede,38/98,Common
-Whirlipede,39/98,Uncommon
-Scolipede,40/98,Rare
-Sigilyph,41/98,Uncommon
-Sigilyph,42/98,Uncommon
-Gothita,43/98,Common
-Gothita,44/98,Common
-Gothorita,45/98,Uncommon
-Gothorita,46/98,Uncommon
-Gothitelle,47/98,Rare Holo
-Gothitelle,48/98,Rare
-Roggenrola,49/98,Common
-Roggenrola,50/98,Common
-Boldore,51/98,Uncommon
-Boldore,52/98,Uncommon
-Gigalith,53/98,Rare
-Drilbur,54/98,Uncommon
-Drilbur,55/98,Common
-Excadrill,56/98,Rare Holo
-Excadrill,57/98,Rare
-Throh,58/98,Uncommon
-Sawk,59/98,Uncommon
-Sandile,60/98,Common
-Krokorok,61/98,Uncommon
-Krookodile,62/98,Rare
-Terrakion,63/98,Rare Holo
-Purrloin,64/98,Common
-Liepard,65/98,Rare
-Zorua,66/98,Uncommon
-Zoroark,67/98,Rare Holo
-Vullaby,68/98,Common
-Mandibuzz,69/98,Rare
-Ferroseed,70/98,Common
-Ferroseed,71/98,Common
-Ferrothorn,72/98,Rare
-Ferrothorn,73/98,Uncommon
-Klink,74/98,Common
-Klang,75/98,Uncommon
-Klinklang,76/98,Rare
-Cobalion,77/98,Rare Holo
-Patrat,78/98,Common
-Watchog,79/98,Uncommon
-Pidove,80/98,Common
-Tranquill,81/98,Uncommon
-Unfezant,82/98,Rare
-Audino,83/98,Uncommon
-Minccino,84/98,Common
-Cinccino,85/98,Uncommon
-Rufflet,86/98,Common
-Rufflet,87/98,Common
-Braviary,88/98,Rare Holo
-Tornadus,89/98,Rare Holo
-Bianca,90/98,Uncommon
-Cheren,91/98,Uncommon
-Crushing Hammer,92/98,Uncommon
-Great Ball,93/98,Uncommon
-Max Potion,94/98,Uncommon
-Pokémon Catcher,95/98,Uncommon
-Recycle,96/98,Uncommon
-Thundurus,97/98,Rare Ultra
-Tornadus,98/98,Rare Ultra
+Name,Number,Rarity,URL
+Pansage,1/98,Common,https://pokemon.tradingcarddex.com/database/Pansage-1-98-Emerging-Powers-details
+Simisage,2/98,Rare,https://pokemon.tradingcarddex.com/database/Simisage-2-98-Emerging-Powers-details
+Sewaddle,3/98,Common,https://pokemon.tradingcarddex.com/database/Sewaddle-3-98-Emerging-Powers-details
+Sewaddle,4/98,Common,https://pokemon.tradingcarddex.com/database/Sewaddle-4-98-Emerging-Powers-details
+Swadloon,5/98,Uncommon,https://pokemon.tradingcarddex.com/database/Swadloon-5-98-Emerging-Powers-details
+Swadloon,6/98,Uncommon,https://pokemon.tradingcarddex.com/database/Swadloon-6-98-Emerging-Powers-details
+Leavanny,7/98,Rare,https://pokemon.tradingcarddex.com/database/Leavanny-7-98-Emerging-Powers-details
+Leavanny,8/98,Rare,https://pokemon.tradingcarddex.com/database/Leavanny-8-98-Emerging-Powers-details
+Cottonee,9/98,Common,https://pokemon.tradingcarddex.com/database/Cottonee-9-98-Emerging-Powers-details
+Cottonee,10/98,Common,https://pokemon.tradingcarddex.com/database/Cottonee-10-98-Emerging-Powers-details
+Whimsicott,11/98,Uncommon,https://pokemon.tradingcarddex.com/database/Whimsicott-11-98-Emerging-Powers-details
+Whimsicott,12/98,Rare,https://pokemon.tradingcarddex.com/database/Whimsicott-12-98-Emerging-Powers-details
+Petilil,13/98,Common,https://pokemon.tradingcarddex.com/database/Petilil-13-98-Emerging-Powers-details
+Lilligant,14/98,Uncommon,https://pokemon.tradingcarddex.com/database/Lilligant-14-98-Emerging-Powers-details
+Deerling,15/98,Common,https://pokemon.tradingcarddex.com/database/Deerling-15-98-Emerging-Powers-details
+Sawsbuck,16/98,Rare,https://pokemon.tradingcarddex.com/database/Sawsbuck-16-98-Emerging-Powers-details
+Virizion,17/98,Rare Holo,https://pokemon.tradingcarddex.com/database/Virizion-17-98-Emerging-Powers-details
+Pansear,18/98,Common,https://pokemon.tradingcarddex.com/database/Pansear-18-98-Emerging-Powers-details
+Simisear,19/98,Rare,https://pokemon.tradingcarddex.com/database/Simisear-19-98-Emerging-Powers-details
+Darumaka,20/98,Common,https://pokemon.tradingcarddex.com/database/Darumaka-20-98-Emerging-Powers-details
+Darmanitan,21/98,Rare,https://pokemon.tradingcarddex.com/database/Darmanitan-21-98-Emerging-Powers-details
+Panpour,22/98,Common,https://pokemon.tradingcarddex.com/database/Panpour-22-98-Emerging-Powers-details
+Simipour,23/98,Rare,https://pokemon.tradingcarddex.com/database/Simipour-23-98-Emerging-Powers-details
+Basculin,24/98,Common,https://pokemon.tradingcarddex.com/database/Basculin-24-98-Emerging-Powers-details
+Basculin,25/98,Uncommon,https://pokemon.tradingcarddex.com/database/Basculin-25-98-Emerging-Powers-details
+Ducklett,26/98,Common,https://pokemon.tradingcarddex.com/database/Ducklett-26-98-Emerging-Powers-details
+Swanna,27/98,Rare,https://pokemon.tradingcarddex.com/database/Swanna-27-98-Emerging-Powers-details
+Cubchoo,28/98,Common,https://pokemon.tradingcarddex.com/database/Cubchoo-28-98-Emerging-Powers-details
+Cubchoo,29/98,Common,https://pokemon.tradingcarddex.com/database/Cubchoo-29-98-Emerging-Powers-details
+Beartic,30/98,Rare Holo,https://pokemon.tradingcarddex.com/database/Beartic-30-98-Emerging-Powers-details
+Beartic,31/98,Rare,https://pokemon.tradingcarddex.com/database/Beartic-31-98-Emerging-Powers-details
+Emolga,32/98,Common,https://pokemon.tradingcarddex.com/database/Emolga-32-98-Emerging-Powers-details
+Joltik,33/98,Common,https://pokemon.tradingcarddex.com/database/Joltik-33-98-Emerging-Powers-details
+Galvantula,34/98,Uncommon,https://pokemon.tradingcarddex.com/database/Galvantula-34-98-Emerging-Powers-details
+Thundurus,35/98,Rare Holo,https://pokemon.tradingcarddex.com/database/Thundurus-35-98-Emerging-Powers-details
+Woobat,36/98,Common,https://pokemon.tradingcarddex.com/database/Woobat-36-98-Emerging-Powers-details
+Swoobat,37/98,Rare,https://pokemon.tradingcarddex.com/database/Swoobat-37-98-Emerging-Powers-details
+Venipede,38/98,Common,https://pokemon.tradingcarddex.com/database/Venipede-38-98-Emerging-Powers-details
+Whirlipede,39/98,Uncommon,https://pokemon.tradingcarddex.com/database/Whirlipede-39-98-Emerging-Powers-details
+Scolipede,40/98,Rare,https://pokemon.tradingcarddex.com/database/Scolipede-40-98-Emerging-Powers-details
+Sigilyph,41/98,Uncommon,https://pokemon.tradingcarddex.com/database/Sigilyph-41-98-Emerging-Powers-details
+Sigilyph,42/98,Uncommon,https://pokemon.tradingcarddex.com/database/Sigilyph-42-98-Emerging-Powers-details
+Gothita,43/98,Common,https://pokemon.tradingcarddex.com/database/Gothita-43-98-Emerging-Powers-details
+Gothita,44/98,Common,https://pokemon.tradingcarddex.com/database/Gothita-44-98-Emerging-Powers-details
+Gothorita,45/98,Uncommon,https://pokemon.tradingcarddex.com/database/Gothorita-45-98-Emerging-Powers-details
+Gothorita,46/98,Uncommon,https://pokemon.tradingcarddex.com/database/Gothorita-46-98-Emerging-Powers-details
+Gothitelle,47/98,Rare Holo,https://pokemon.tradingcarddex.com/database/Gothitelle-47-98-Emerging-Powers-details
+Gothitelle,48/98,Rare,https://pokemon.tradingcarddex.com/database/Gothitelle-48-98-Emerging-Powers-details
+Roggenrola,49/98,Common,https://pokemon.tradingcarddex.com/database/Roggenrola-49-98-Emerging-Powers-details
+Roggenrola,50/98,Common,https://pokemon.tradingcarddex.com/database/Roggenrola-50-98-Emerging-Powers-details
+Boldore,51/98,Uncommon,https://pokemon.tradingcarddex.com/database/Boldore-51-98-Emerging-Powers-details
+Boldore,52/98,Uncommon,https://pokemon.tradingcarddex.com/database/Boldore-52-98-Emerging-Powers-details
+Gigalith,53/98,Rare,https://pokemon.tradingcarddex.com/database/Gigalith-53-98-Emerging-Powers-details
+Drilbur,54/98,Uncommon,https://pokemon.tradingcarddex.com/database/Drilbur-54-98-Emerging-Powers-details
+Drilbur,55/98,Common,https://pokemon.tradingcarddex.com/database/Drilbur-55-98-Emerging-Powers-details
+Excadrill,56/98,Rare Holo,https://pokemon.tradingcarddex.com/database/Excadrill-56-98-Emerging-Powers-details
+Excadrill,57/98,Rare,https://pokemon.tradingcarddex.com/database/Excadrill-57-98-Emerging-Powers-details
+Throh,58/98,Uncommon,https://pokemon.tradingcarddex.com/database/Throh-58-98-Emerging-Powers-details
+Sawk,59/98,Uncommon,https://pokemon.tradingcarddex.com/database/Sawk-59-98-Emerging-Powers-details
+Sandile,60/98,Common,https://pokemon.tradingcarddex.com/database/Sandile-60-98-Emerging-Powers-details
+Krokorok,61/98,Uncommon,https://pokemon.tradingcarddex.com/database/Krokorok-61-98-Emerging-Powers-details
+Krookodile,62/98,Rare,https://pokemon.tradingcarddex.com/database/Krookodile-62-98-Emerging-Powers-details
+Terrakion,63/98,Rare Holo,https://pokemon.tradingcarddex.com/database/Terrakion-63-98-Emerging-Powers-details
+Purrloin,64/98,Common,https://pokemon.tradingcarddex.com/database/Purrloin-64-98-Emerging-Powers-details
+Liepard,65/98,Rare,https://pokemon.tradingcarddex.com/database/Liepard-65-98-Emerging-Powers-details
+Zorua,66/98,Uncommon,https://pokemon.tradingcarddex.com/database/Zorua-66-98-Emerging-Powers-details
+Zoroark,67/98,Rare Holo,https://pokemon.tradingcarddex.com/database/Zoroark-67-98-Emerging-Powers-details
+Vullaby,68/98,Common,https://pokemon.tradingcarddex.com/database/Vullaby-68-98-Emerging-Powers-details
+Mandibuzz,69/98,Rare,https://pokemon.tradingcarddex.com/database/Mandibuzz-69-98-Emerging-Powers-details
+Ferroseed,70/98,Common,https://pokemon.tradingcarddex.com/database/Ferroseed-70-98-Emerging-Powers-details
+Ferroseed,71/98,Common,https://pokemon.tradingcarddex.com/database/Ferroseed-71-98-Emerging-Powers-details
+Ferrothorn,72/98,Rare,https://pokemon.tradingcarddex.com/database/Ferrothorn-72-98-Emerging-Powers-details
+Ferrothorn,73/98,Uncommon,https://pokemon.tradingcarddex.com/database/Ferrothorn-73-98-Emerging-Powers-details
+Klink,74/98,Common,https://pokemon.tradingcarddex.com/database/Klink-74-98-Emerging-Powers-details
+Klang,75/98,Uncommon,https://pokemon.tradingcarddex.com/database/Klang-75-98-Emerging-Powers-details
+Klinklang,76/98,Rare,https://pokemon.tradingcarddex.com/database/Klinklang-76-98-Emerging-Powers-details
+Cobalion,77/98,Rare Holo,https://pokemon.tradingcarddex.com/database/Cobalion-77-98-Emerging-Powers-details
+Patrat,78/98,Common,https://pokemon.tradingcarddex.com/database/Patrat-78-98-Emerging-Powers-details
+Watchog,79/98,Uncommon,https://pokemon.tradingcarddex.com/database/Watchog-79-98-Emerging-Powers-details
+Pidove,80/98,Common,https://pokemon.tradingcarddex.com/database/Pidove-80-98-Emerging-Powers-details
+Tranquill,81/98,Uncommon,https://pokemon.tradingcarddex.com/database/Tranquill-81-98-Emerging-Powers-details
+Unfezant,82/98,Rare,https://pokemon.tradingcarddex.com/database/Unfezant-82-98-Emerging-Powers-details
+Audino,83/98,Uncommon,https://pokemon.tradingcarddex.com/database/Audino-83-98-Emerging-Powers-details
+Minccino,84/98,Common,https://pokemon.tradingcarddex.com/database/Minccino-84-98-Emerging-Powers-details
+Cinccino,85/98,Uncommon,https://pokemon.tradingcarddex.com/database/Cinccino-85-98-Emerging-Powers-details
+Rufflet,86/98,Common,https://pokemon.tradingcarddex.com/database/Rufflet-86-98-Emerging-Powers-details
+Rufflet,87/98,Common,https://pokemon.tradingcarddex.com/database/Rufflet-87-98-Emerging-Powers-details
+Braviary,88/98,Rare Holo,https://pokemon.tradingcarddex.com/database/Braviary-88-98-Emerging-Powers-details
+Tornadus,89/98,Rare Holo,https://pokemon.tradingcarddex.com/database/Tornadus-89-98-Emerging-Powers-details
+Bianca,90/98,Uncommon,https://pokemon.tradingcarddex.com/database/Bianca-90-98-Emerging-Powers-details
+Cheren,91/98,Uncommon,https://pokemon.tradingcarddex.com/database/Cheren-91-98-Emerging-Powers-details
+Crushing Hammer,92/98,Uncommon,https://pokemon.tradingcarddex.com/database/Crushing-Hammer-92-98-Emerging-Powers-details
+Great Ball,93/98,Uncommon,https://pokemon.tradingcarddex.com/database/Great-Ball-93-98-Emerging-Powers-details
+Max Potion,94/98,Uncommon,https://pokemon.tradingcarddex.com/database/Max-Potion-94-98-Emerging-Powers-details
+Pokémon Catcher,95/98,Uncommon,https://pokemon.tradingcarddex.com/database/Pokmon-Catcher-95-98-Emerging-Powers-details
+Recycle,96/98,Uncommon,https://pokemon.tradingcarddex.com/database/Recycle-96-98-Emerging-Powers-details
+Thundurus,97/98,Rare Ultra,https://pokemon.tradingcarddex.com/database/Thundurus-97-98-Emerging-Powers-details
+Tornadus,98/98,Rare Ultra,https://pokemon.tradingcarddex.com/database/Tornadus-98-98-Emerging-Powers-details

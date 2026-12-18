@@ -1,112 +1,112 @@
-Name,Number,Rarity
-Bulbasaur,1/108,Common
-Ivysaur,2/108,Uncommon
-Venusaur,3/108,Rare Holo
-Scyther,4/108,Uncommon
-Carnivine,5/108,Rare
-Leafeon,6/108,Rare
-Dwebble,7/108,Common
-Crustle,8/108,Uncommon
-Karrablast,9/108,Common
-Shelmet,10/108,Common
-Accelgor,11/108,Rare
-Flareon,12/108,Uncommon
-Entei-EX,13/108,Rare Holo EX
-Torchic,14/108,Common
-Torchic,15/108,Common
-Combusken,16/108,Uncommon
-Blaziken,17/108,Rare Holo
-Torkoal,18/108,Uncommon
-Heatmor,19/108,Rare
-Larvesta,20/108,Common
-Larvesta,21/108,Common
-Volcarona,22/108,Rare Holo
-Slowpoke,23/108,Common
-Slowbro,24/108,Uncommon
-Vaporeon,25/108,Uncommon
-Kyogre-EX,26/108,Rare Holo EX
-Piplup,27/108,Common
-Prinplup,28/108,Uncommon
-Empoleon,29/108,Rare Holo
-Glaceon,30/108,Rare
-Tympole,31/108,Common
-Palpitoad,32/108,Uncommon
-Vanillite,33/108,Common
-Vanillish,34/108,Uncommon
-Ducklett,35/108,Common
-Swanna,36/108,Rare
-Jolteon,37/108,Uncommon
-Raikou-EX,38/108,Rare Holo EX
-Plusle,39/108,Common
-Minun,40/108,Common
-Joltik,41/108,Common
-Joltik,42/108,Common
-Galvantula,43/108,Rare
-Tynamo,44/108,Common
-Tynamo,45/108,Common
-Eelektrik,46/108,Uncommon
-Eelektross,47/108,Rare Holo
-Espeon,48/108,Rare
-Slowking,49/108,Rare
-Woobat,50/108,Common
-Yamask,51/108,Uncommon
-Cofagrigus,52/108,Rare
-Aerodactyl,53/108,Rare
-Groudon-EX,54/108,Rare Holo EX
-Drilbur,55/108,Common
-Excadrill,56/108,Rare
-Excadrill,57/108,Rare
-Timburr,58/108,Common
-Gurdurr,59/108,Uncommon
-Umbreon,60/108,Uncommon
-Umbreon,61/108,Uncommon
-Sableye,62/108,Uncommon
-Darkrai-EX,63/108,Rare Holo EX
-Sandile,64/108,Common
-Krokorok,65/108,Uncommon
-Krookodile,66/108,Rare Holo
-Scraggy,67/108,Common
-Scrafty,68/108,Rare
-Zorua,69/108,Common
-Zorua,70/108,Common
-Zoroark,71/108,Rare
-Bisharp,72/108,Rare
-Vullaby,73/108,Uncommon
-Escavalier,74/108,Rare
-Klink,75/108,Common
-Klang,76/108,Uncommon
-Klinklang,77/108,Rare Holo
-Pawniard,78/108,Common
-Bisharp,79/108,Rare
-Chansey,80/108,Common
-Chansey,81/108,Common
-Blissey,82/108,Rare Holo
-Eevee,83/108,Common
-Eevee,84/108,Common
-Chatot,85/108,Uncommon
-Lillipup,86/108,Common
-Herdier,87/108,Uncommon
-Stoutland,88/108,Rare
-Haxorus,89/108,Rare Holo
-Tornadus-EX,90/108,Rare Holo EX
-Cheren,91/108,Uncommon
-Dark Claw,92/108,Uncommon
-Dark Patch,93/108,Uncommon
-Enhanced Hammer,94/108,Uncommon
-Hooligans Jim & Cas,95/108,Uncommon
-N,96/108,Uncommon
-Old Amber Aerodactyl,97/108,Uncommon
-Professor Juniper,98/108,Uncommon
-Random Receiver,99/108,Uncommon
-Rare Candy,100/108,Uncommon
-Twist Mountain,101/108,Uncommon
-Ultra Ball,102/108,Uncommon
-Entei-EX,103/108,Rare Ultra
-Kyogre-EX,104/108,Rare Ultra
-Raikou-EX,105/108,Rare Ultra
-Groudon-EX,106/108,Rare Ultra
-Darkrai-EX,107/108,Rare Ultra
-Tornadus-EX,108/108,Rare Ultra
-Gardevoir,109/108,Rare Secret
-Archeops,110/108,Rare Secret
-Pokémon Catcher,111/108,Rare Secret
+Name,Number,Rarity,URL
+Bulbasaur,1/108,Common,https://pokemon.tradingcarddex.com/database/Bulbasaur-1-108-Dark-Explorers-details
+Ivysaur,2/108,Uncommon,https://pokemon.tradingcarddex.com/database/Ivysaur-2-108-Dark-Explorers-details
+Venusaur,3/108,Rare Holo,https://pokemon.tradingcarddex.com/database/Venusaur-3-108-Dark-Explorers-details
+Scyther,4/108,Uncommon,https://pokemon.tradingcarddex.com/database/Scyther-4-108-Dark-Explorers-details
+Carnivine,5/108,Rare,https://pokemon.tradingcarddex.com/database/Carnivine-5-108-Dark-Explorers-details
+Leafeon,6/108,Rare,https://pokemon.tradingcarddex.com/database/Leafeon-6-108-Dark-Explorers-details
+Dwebble,7/108,Common,https://pokemon.tradingcarddex.com/database/Dwebble-7-108-Dark-Explorers-details
+Crustle,8/108,Uncommon,https://pokemon.tradingcarddex.com/database/Crustle-8-108-Dark-Explorers-details
+Karrablast,9/108,Common,https://pokemon.tradingcarddex.com/database/Karrablast-9-108-Dark-Explorers-details
+Shelmet,10/108,Common,https://pokemon.tradingcarddex.com/database/Shelmet-10-108-Dark-Explorers-details
+Accelgor,11/108,Rare,https://pokemon.tradingcarddex.com/database/Accelgor-11-108-Dark-Explorers-details
+Flareon,12/108,Uncommon,https://pokemon.tradingcarddex.com/database/Flareon-12-108-Dark-Explorers-details
+Entei-EX,13/108,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Entei-EX-13-108-Dark-Explorers-details
+Torchic,14/108,Common,https://pokemon.tradingcarddex.com/database/Torchic-14-108-Dark-Explorers-details
+Torchic,15/108,Common,https://pokemon.tradingcarddex.com/database/Torchic-15-108-Dark-Explorers-details
+Combusken,16/108,Uncommon,https://pokemon.tradingcarddex.com/database/Combusken-16-108-Dark-Explorers-details
+Blaziken,17/108,Rare Holo,https://pokemon.tradingcarddex.com/database/Blaziken-17-108-Dark-Explorers-details
+Torkoal,18/108,Uncommon,https://pokemon.tradingcarddex.com/database/Torkoal-18-108-Dark-Explorers-details
+Heatmor,19/108,Rare,https://pokemon.tradingcarddex.com/database/Heatmor-19-108-Dark-Explorers-details
+Larvesta,20/108,Common,https://pokemon.tradingcarddex.com/database/Larvesta-20-108-Dark-Explorers-details
+Larvesta,21/108,Common,https://pokemon.tradingcarddex.com/database/Larvesta-21-108-Dark-Explorers-details
+Volcarona,22/108,Rare Holo,https://pokemon.tradingcarddex.com/database/Volcarona-22-108-Dark-Explorers-details
+Slowpoke,23/108,Common,https://pokemon.tradingcarddex.com/database/Slowpoke-23-108-Dark-Explorers-details
+Slowbro,24/108,Uncommon,https://pokemon.tradingcarddex.com/database/Slowbro-24-108-Dark-Explorers-details
+Vaporeon,25/108,Uncommon,https://pokemon.tradingcarddex.com/database/Vaporeon-25-108-Dark-Explorers-details
+Kyogre-EX,26/108,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Kyogre-EX-26-108-Dark-Explorers-details
+Piplup,27/108,Common,https://pokemon.tradingcarddex.com/database/Piplup-27-108-Dark-Explorers-details
+Prinplup,28/108,Uncommon,https://pokemon.tradingcarddex.com/database/Prinplup-28-108-Dark-Explorers-details
+Empoleon,29/108,Rare Holo,https://pokemon.tradingcarddex.com/database/Empoleon-29-108-Dark-Explorers-details
+Glaceon,30/108,Rare,https://pokemon.tradingcarddex.com/database/Glaceon-30-108-Dark-Explorers-details
+Tympole,31/108,Common,https://pokemon.tradingcarddex.com/database/Tympole-31-108-Dark-Explorers-details
+Palpitoad,32/108,Uncommon,https://pokemon.tradingcarddex.com/database/Palpitoad-32-108-Dark-Explorers-details
+Vanillite,33/108,Common,https://pokemon.tradingcarddex.com/database/Vanillite-33-108-Dark-Explorers-details
+Vanillish,34/108,Uncommon,https://pokemon.tradingcarddex.com/database/Vanillish-34-108-Dark-Explorers-details
+Ducklett,35/108,Common,https://pokemon.tradingcarddex.com/database/Ducklett-35-108-Dark-Explorers-details
+Swanna,36/108,Rare,https://pokemon.tradingcarddex.com/database/Swanna-36-108-Dark-Explorers-details
+Jolteon,37/108,Uncommon,https://pokemon.tradingcarddex.com/database/Jolteon-37-108-Dark-Explorers-details
+Raikou-EX,38/108,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Raikou-EX-38-108-Dark-Explorers-details
+Plusle,39/108,Common,https://pokemon.tradingcarddex.com/database/Plusle-39-108-Dark-Explorers-details
+Minun,40/108,Common,https://pokemon.tradingcarddex.com/database/Minun-40-108-Dark-Explorers-details
+Joltik,41/108,Common,https://pokemon.tradingcarddex.com/database/Joltik-41-108-Dark-Explorers-details
+Joltik,42/108,Common,https://pokemon.tradingcarddex.com/database/Joltik-42-108-Dark-Explorers-details
+Galvantula,43/108,Rare,https://pokemon.tradingcarddex.com/database/Galvantula-43-108-Dark-Explorers-details
+Tynamo,44/108,Common,https://pokemon.tradingcarddex.com/database/Tynamo-44-108-Dark-Explorers-details
+Tynamo,45/108,Common,https://pokemon.tradingcarddex.com/database/Tynamo-45-108-Dark-Explorers-details
+Eelektrik,46/108,Uncommon,https://pokemon.tradingcarddex.com/database/Eelektrik-46-108-Dark-Explorers-details
+Eelektross,47/108,Rare Holo,https://pokemon.tradingcarddex.com/database/Eelektross-47-108-Dark-Explorers-details
+Espeon,48/108,Rare,https://pokemon.tradingcarddex.com/database/Espeon-48-108-Dark-Explorers-details
+Slowking,49/108,Rare,https://pokemon.tradingcarddex.com/database/Slowking-49-108-Dark-Explorers-details
+Woobat,50/108,Common,https://pokemon.tradingcarddex.com/database/Woobat-50-108-Dark-Explorers-details
+Yamask,51/108,Uncommon,https://pokemon.tradingcarddex.com/database/Yamask-51-108-Dark-Explorers-details
+Cofagrigus,52/108,Rare,https://pokemon.tradingcarddex.com/database/Cofagrigus-52-108-Dark-Explorers-details
+Aerodactyl,53/108,Rare,https://pokemon.tradingcarddex.com/database/Aerodactyl-53-108-Dark-Explorers-details
+Groudon-EX,54/108,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Groudon-EX-54-108-Dark-Explorers-details
+Drilbur,55/108,Common,https://pokemon.tradingcarddex.com/database/Drilbur-55-108-Dark-Explorers-details
+Excadrill,56/108,Rare,https://pokemon.tradingcarddex.com/database/Excadrill-56-108-Dark-Explorers-details
+Excadrill,57/108,Rare,https://pokemon.tradingcarddex.com/database/Excadrill-57-108-Dark-Explorers-details
+Timburr,58/108,Common,https://pokemon.tradingcarddex.com/database/Timburr-58-108-Dark-Explorers-details
+Gurdurr,59/108,Uncommon,https://pokemon.tradingcarddex.com/database/Gurdurr-59-108-Dark-Explorers-details
+Umbreon,60/108,Uncommon,https://pokemon.tradingcarddex.com/database/Umbreon-60-108-Dark-Explorers-details
+Umbreon,61/108,Uncommon,https://pokemon.tradingcarddex.com/database/Umbreon-61-108-Dark-Explorers-details
+Sableye,62/108,Uncommon,https://pokemon.tradingcarddex.com/database/Sableye-62-108-Dark-Explorers-details
+Darkrai-EX,63/108,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Darkrai-EX-63-108-Dark-Explorers-details
+Sandile,64/108,Common,https://pokemon.tradingcarddex.com/database/Sandile-64-108-Dark-Explorers-details
+Krokorok,65/108,Uncommon,https://pokemon.tradingcarddex.com/database/Krokorok-65-108-Dark-Explorers-details
+Krookodile,66/108,Rare Holo,https://pokemon.tradingcarddex.com/database/Krookodile-66-108-Dark-Explorers-details
+Scraggy,67/108,Common,https://pokemon.tradingcarddex.com/database/Scraggy-67-108-Dark-Explorers-details
+Scrafty,68/108,Rare,https://pokemon.tradingcarddex.com/database/Scrafty-68-108-Dark-Explorers-details
+Zorua,69/108,Common,https://pokemon.tradingcarddex.com/database/Zorua-69-108-Dark-Explorers-details
+Zorua,70/108,Common,https://pokemon.tradingcarddex.com/database/Zorua-70-108-Dark-Explorers-details
+Zoroark,71/108,Rare,https://pokemon.tradingcarddex.com/database/Zoroark-71-108-Dark-Explorers-details
+Bisharp,72/108,Rare,https://pokemon.tradingcarddex.com/database/Bisharp-72-108-Dark-Explorers-details
+Vullaby,73/108,Uncommon,https://pokemon.tradingcarddex.com/database/Vullaby-73-108-Dark-Explorers-details
+Escavalier,74/108,Rare,https://pokemon.tradingcarddex.com/database/Escavalier-74-108-Dark-Explorers-details
+Klink,75/108,Common,https://pokemon.tradingcarddex.com/database/Klink-75-108-Dark-Explorers-details
+Klang,76/108,Uncommon,https://pokemon.tradingcarddex.com/database/Klang-76-108-Dark-Explorers-details
+Klinklang,77/108,Rare Holo,https://pokemon.tradingcarddex.com/database/Klinklang-77-108-Dark-Explorers-details
+Pawniard,78/108,Common,https://pokemon.tradingcarddex.com/database/Pawniard-78-108-Dark-Explorers-details
+Bisharp,79/108,Rare,https://pokemon.tradingcarddex.com/database/Bisharp-79-108-Dark-Explorers-details
+Chansey,80/108,Common,https://pokemon.tradingcarddex.com/database/Chansey-80-108-Dark-Explorers-details
+Chansey,81/108,Common,https://pokemon.tradingcarddex.com/database/Chansey-81-108-Dark-Explorers-details
+Blissey,82/108,Rare Holo,https://pokemon.tradingcarddex.com/database/Blissey-82-108-Dark-Explorers-details
+Eevee,83/108,Common,https://pokemon.tradingcarddex.com/database/Eevee-83-108-Dark-Explorers-details
+Eevee,84/108,Common,https://pokemon.tradingcarddex.com/database/Eevee-84-108-Dark-Explorers-details
+Chatot,85/108,Uncommon,https://pokemon.tradingcarddex.com/database/Chatot-85-108-Dark-Explorers-details
+Lillipup,86/108,Common,https://pokemon.tradingcarddex.com/database/Lillipup-86-108-Dark-Explorers-details
+Herdier,87/108,Uncommon,https://pokemon.tradingcarddex.com/database/Herdier-87-108-Dark-Explorers-details
+Stoutland,88/108,Rare,https://pokemon.tradingcarddex.com/database/Stoutland-88-108-Dark-Explorers-details
+Haxorus,89/108,Rare Holo,https://pokemon.tradingcarddex.com/database/Haxorus-89-108-Dark-Explorers-details
+Tornadus-EX,90/108,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Tornadus-EX-90-108-Dark-Explorers-details
+Cheren,91/108,Uncommon,https://pokemon.tradingcarddex.com/database/Cheren-91-108-Dark-Explorers-details
+Dark Claw,92/108,Uncommon,https://pokemon.tradingcarddex.com/database/Dark-Claw-92-108-Dark-Explorers-details
+Dark Patch,93/108,Uncommon,https://pokemon.tradingcarddex.com/database/Dark-Patch-93-108-Dark-Explorers-details
+Enhanced Hammer,94/108,Uncommon,https://pokemon.tradingcarddex.com/database/Enhanced-Hammer-94-108-Dark-Explorers-details
+Hooligans Jim & Cas,95/108,Uncommon,https://pokemon.tradingcarddex.com/database/Hooligans-Jim-Cas-95-108-Dark-Explorers-details
+N,96/108,Uncommon,https://pokemon.tradingcarddex.com/database/N-96-108-Dark-Explorers-details
+Old Amber Aerodactyl,97/108,Uncommon,https://pokemon.tradingcarddex.com/database/Old-Amber-Aerodactyl-97-108-Dark-Explorers-details
+Professor Juniper,98/108,Uncommon,https://pokemon.tradingcarddex.com/database/Professor-Juniper-98-108-Dark-Explorers-details
+Random Receiver,99/108,Uncommon,https://pokemon.tradingcarddex.com/database/Random-Receiver-99-108-Dark-Explorers-details
+Rare Candy,100/108,Uncommon,https://pokemon.tradingcarddex.com/database/Rare-Candy-100-108-Dark-Explorers-details
+Twist Mountain,101/108,Uncommon,https://pokemon.tradingcarddex.com/database/Twist-Mountain-101-108-Dark-Explorers-details
+Ultra Ball,102/108,Uncommon,https://pokemon.tradingcarddex.com/database/Ultra-Ball-102-108-Dark-Explorers-details
+Entei-EX,103/108,Rare Ultra,https://pokemon.tradingcarddex.com/database/Entei-EX-103-108-Dark-Explorers-details
+Kyogre-EX,104/108,Rare Ultra,https://pokemon.tradingcarddex.com/database/Kyogre-EX-104-108-Dark-Explorers-details
+Raikou-EX,105/108,Rare Ultra,https://pokemon.tradingcarddex.com/database/Raikou-EX-105-108-Dark-Explorers-details
+Groudon-EX,106/108,Rare Ultra,https://pokemon.tradingcarddex.com/database/Groudon-EX-106-108-Dark-Explorers-details
+Darkrai-EX,107/108,Rare Ultra,https://pokemon.tradingcarddex.com/database/Darkrai-EX-107-108-Dark-Explorers-details
+Tornadus-EX,108/108,Rare Ultra,https://pokemon.tradingcarddex.com/database/Tornadus-EX-108-108-Dark-Explorers-details
+Gardevoir,109/108,Rare Secret,https://pokemon.tradingcarddex.com/database/Gardevoir-109-108-Dark-Explorers-details
+Archeops,110/108,Rare Secret,https://pokemon.tradingcarddex.com/database/Archeops-110-108-Dark-Explorers-details
+Pokémon Catcher,111/108,Rare Secret,https://pokemon.tradingcarddex.com/database/Pokmon-Catcher-111-108-Dark-Explorers-details

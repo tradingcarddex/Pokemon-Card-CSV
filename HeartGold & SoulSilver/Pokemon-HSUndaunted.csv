@@ -1,92 +1,92 @@
-Name,Number,Rarity
-Bellossom,1/90,Rare Holo
-Espeon,2/90,Rare Holo
-Forretress,3/90,Rare Holo
-Gliscor,4/90,Rare Holo
-Houndoom,5/90,Rare Holo
-Magcargo,6/90,Rare Holo
-Scizor,7/90,Rare Holo
-Smeargle,8/90,Rare Holo
-Togekiss,9/90,Rare Holo
-Umbreon,10/90,Rare Holo
-Dodrio,11/90,Rare
-Drifblim,12/90,Rare
-Forretress,13/90,Rare
-Hariyama,14/90,Rare
-Honchkrow,15/90,Rare
-Honchkrow,16/90,Rare
-Leafeon,17/90,Rare
-Metagross,18/90,Rare
-Mismagius,19/90,Rare
-Rotom,20/90,Rare
-Skarmory,21/90,Rare
-Tropius,22/90,Rare
-Vespiquen,23/90,Rare
-Vileplume,24/90,Rare
-Weavile,25/90,Rare
-Flareon,26/90,Uncommon
-Gloom,27/90,Uncommon
-Jolteon,28/90,Uncommon
-Lairon,29/90,Uncommon
-Metang,30/90,Uncommon
-Muk,31/90,Uncommon
-Pinsir,32/90,Uncommon
-Raichu,33/90,Uncommon
-Raticate,34/90,Uncommon
-Sableye,35/90,Uncommon
-Scyther,36/90,Uncommon
-Skuntank,37/90,Uncommon
-Slowbro,38/90,Uncommon
-Togetic,39/90,Uncommon
-Unown,40/90,Uncommon
-Vaporeon,41/90,Uncommon
-Aron,42/90,Common
-Beldum,43/90,Common
-Combee,44/90,Common
-Doduo,45/90,Common
-Drifloon,46/90,Common
-Eevee,47/90,Common
-Eevee,48/90,Common
-Gligar,49/90,Common
-Grimer,50/90,Common
-Hitmonchan,51/90,Common
-Hitmonlee,52/90,Common
-Houndour,53/90,Common
-Houndour,54/90,Common
-Makuhita,55/90,Common
-Mawile,56/90,Common
-Misdreavus,57/90,Common
-Murkrow,58/90,Common
-Murkrow,59/90,Common
-Oddish,60/90,Common
-Pikachu,61/90,Common
-Pineco,62/90,Common
-Pineco,63/90,Common
-Rattata,64/90,Common
-Scyther,65/90,Common
-Slowpoke,66/90,Common
-Slugma,67/90,Common
-Sneasel,68/90,Common
-Stunky,69/90,Common
-Togepi,70/90,Common
-Burned Tower,71/90,Uncommon
-Defender,72/90,Uncommon
-Energy Exchanger,73/90,Uncommon
-Flower Shop Lady,74/90,Uncommon
-Legend Box,75/90,Uncommon
-Ruins of Alph,76/90,Uncommon
-Sage's Training,77/90,Uncommon
-Team Rocket's Trickery,78/90,Uncommon
-Darkness Energy,79/90,Uncommon
-Metal Energy,80/90,Uncommon
-Espeon,81/90,Rare Prime
-Houndoom,82/90,Rare Prime
-Raichu,83/90,Rare Prime
-Scizor,84/90,Rare Prime
-Slowking,85/90,Rare Prime
-Umbreon,86/90,Rare Prime
-Kyogre & Groudon LEGEND,87/90,LEGEND
-Kyogre & Groudon LEGEND,88/90,LEGEND
-Rayquaza & Deoxys LEGEND,89/90,LEGEND
-Rayquaza & Deoxys LEGEND,90/90,LEGEND
-Alph Lithograph,THREE/90,Rare Secret
+Name,Number,Rarity,URL
+Bellossom,1/90,Rare Holo,https://pokemon.tradingcarddex.com/database/Bellossom-1-90-HSUndaunted-details
+Espeon,2/90,Rare Holo,https://pokemon.tradingcarddex.com/database/Espeon-2-90-HSUndaunted-details
+Forretress,3/90,Rare Holo,https://pokemon.tradingcarddex.com/database/Forretress-3-90-HSUndaunted-details
+Gliscor,4/90,Rare Holo,https://pokemon.tradingcarddex.com/database/Gliscor-4-90-HSUndaunted-details
+Houndoom,5/90,Rare Holo,https://pokemon.tradingcarddex.com/database/Houndoom-5-90-HSUndaunted-details
+Magcargo,6/90,Rare Holo,https://pokemon.tradingcarddex.com/database/Magcargo-6-90-HSUndaunted-details
+Scizor,7/90,Rare Holo,https://pokemon.tradingcarddex.com/database/Scizor-7-90-HSUndaunted-details
+Smeargle,8/90,Rare Holo,https://pokemon.tradingcarddex.com/database/Smeargle-8-90-HSUndaunted-details
+Togekiss,9/90,Rare Holo,https://pokemon.tradingcarddex.com/database/Togekiss-9-90-HSUndaunted-details
+Umbreon,10/90,Rare Holo,https://pokemon.tradingcarddex.com/database/Umbreon-10-90-HSUndaunted-details
+Dodrio,11/90,Rare,https://pokemon.tradingcarddex.com/database/Dodrio-11-90-HSUndaunted-details
+Drifblim,12/90,Rare,https://pokemon.tradingcarddex.com/database/Drifblim-12-90-HSUndaunted-details
+Forretress,13/90,Rare,https://pokemon.tradingcarddex.com/database/Forretress-13-90-HSUndaunted-details
+Hariyama,14/90,Rare,https://pokemon.tradingcarddex.com/database/Hariyama-14-90-HSUndaunted-details
+Honchkrow,15/90,Rare,https://pokemon.tradingcarddex.com/database/Honchkrow-15-90-HSUndaunted-details
+Honchkrow,16/90,Rare,https://pokemon.tradingcarddex.com/database/Honchkrow-16-90-HSUndaunted-details
+Leafeon,17/90,Rare,https://pokemon.tradingcarddex.com/database/Leafeon-17-90-HSUndaunted-details
+Metagross,18/90,Rare,https://pokemon.tradingcarddex.com/database/Metagross-18-90-HSUndaunted-details
+Mismagius,19/90,Rare,https://pokemon.tradingcarddex.com/database/Mismagius-19-90-HSUndaunted-details
+Rotom,20/90,Rare,https://pokemon.tradingcarddex.com/database/Rotom-20-90-HSUndaunted-details
+Skarmory,21/90,Rare,https://pokemon.tradingcarddex.com/database/Skarmory-21-90-HSUndaunted-details
+Tropius,22/90,Rare,https://pokemon.tradingcarddex.com/database/Tropius-22-90-HSUndaunted-details
+Vespiquen,23/90,Rare,https://pokemon.tradingcarddex.com/database/Vespiquen-23-90-HSUndaunted-details
+Vileplume,24/90,Rare,https://pokemon.tradingcarddex.com/database/Vileplume-24-90-HSUndaunted-details
+Weavile,25/90,Rare,https://pokemon.tradingcarddex.com/database/Weavile-25-90-HSUndaunted-details
+Flareon,26/90,Uncommon,https://pokemon.tradingcarddex.com/database/Flareon-26-90-HSUndaunted-details
+Gloom,27/90,Uncommon,https://pokemon.tradingcarddex.com/database/Gloom-27-90-HSUndaunted-details
+Jolteon,28/90,Uncommon,https://pokemon.tradingcarddex.com/database/Jolteon-28-90-HSUndaunted-details
+Lairon,29/90,Uncommon,https://pokemon.tradingcarddex.com/database/Lairon-29-90-HSUndaunted-details
+Metang,30/90,Uncommon,https://pokemon.tradingcarddex.com/database/Metang-30-90-HSUndaunted-details
+Muk,31/90,Uncommon,https://pokemon.tradingcarddex.com/database/Muk-31-90-HSUndaunted-details
+Pinsir,32/90,Uncommon,https://pokemon.tradingcarddex.com/database/Pinsir-32-90-HSUndaunted-details
+Raichu,33/90,Uncommon,https://pokemon.tradingcarddex.com/database/Raichu-33-90-HSUndaunted-details
+Raticate,34/90,Uncommon,https://pokemon.tradingcarddex.com/database/Raticate-34-90-HSUndaunted-details
+Sableye,35/90,Uncommon,https://pokemon.tradingcarddex.com/database/Sableye-35-90-HSUndaunted-details
+Scyther,36/90,Uncommon,https://pokemon.tradingcarddex.com/database/Scyther-36-90-HSUndaunted-details
+Skuntank,37/90,Uncommon,https://pokemon.tradingcarddex.com/database/Skuntank-37-90-HSUndaunted-details
+Slowbro,38/90,Uncommon,https://pokemon.tradingcarddex.com/database/Slowbro-38-90-HSUndaunted-details
+Togetic,39/90,Uncommon,https://pokemon.tradingcarddex.com/database/Togetic-39-90-HSUndaunted-details
+Unown,40/90,Uncommon,https://pokemon.tradingcarddex.com/database/Unown-40-90-HSUndaunted-details
+Vaporeon,41/90,Uncommon,https://pokemon.tradingcarddex.com/database/Vaporeon-41-90-HSUndaunted-details
+Aron,42/90,Common,https://pokemon.tradingcarddex.com/database/Aron-42-90-HSUndaunted-details
+Beldum,43/90,Common,https://pokemon.tradingcarddex.com/database/Beldum-43-90-HSUndaunted-details
+Combee,44/90,Common,https://pokemon.tradingcarddex.com/database/Combee-44-90-HSUndaunted-details
+Doduo,45/90,Common,https://pokemon.tradingcarddex.com/database/Doduo-45-90-HSUndaunted-details
+Drifloon,46/90,Common,https://pokemon.tradingcarddex.com/database/Drifloon-46-90-HSUndaunted-details
+Eevee,47/90,Common,https://pokemon.tradingcarddex.com/database/Eevee-47-90-HSUndaunted-details
+Eevee,48/90,Common,https://pokemon.tradingcarddex.com/database/Eevee-48-90-HSUndaunted-details
+Gligar,49/90,Common,https://pokemon.tradingcarddex.com/database/Gligar-49-90-HSUndaunted-details
+Grimer,50/90,Common,https://pokemon.tradingcarddex.com/database/Grimer-50-90-HSUndaunted-details
+Hitmonchan,51/90,Common,https://pokemon.tradingcarddex.com/database/Hitmonchan-51-90-HSUndaunted-details
+Hitmonlee,52/90,Common,https://pokemon.tradingcarddex.com/database/Hitmonlee-52-90-HSUndaunted-details
+Houndour,53/90,Common,https://pokemon.tradingcarddex.com/database/Houndour-53-90-HSUndaunted-details
+Houndour,54/90,Common,https://pokemon.tradingcarddex.com/database/Houndour-54-90-HSUndaunted-details
+Makuhita,55/90,Common,https://pokemon.tradingcarddex.com/database/Makuhita-55-90-HSUndaunted-details
+Mawile,56/90,Common,https://pokemon.tradingcarddex.com/database/Mawile-56-90-HSUndaunted-details
+Misdreavus,57/90,Common,https://pokemon.tradingcarddex.com/database/Misdreavus-57-90-HSUndaunted-details
+Murkrow,58/90,Common,https://pokemon.tradingcarddex.com/database/Murkrow-58-90-HSUndaunted-details
+Murkrow,59/90,Common,https://pokemon.tradingcarddex.com/database/Murkrow-59-90-HSUndaunted-details
+Oddish,60/90,Common,https://pokemon.tradingcarddex.com/database/Oddish-60-90-HSUndaunted-details
+Pikachu,61/90,Common,https://pokemon.tradingcarddex.com/database/Pikachu-61-90-HSUndaunted-details
+Pineco,62/90,Common,https://pokemon.tradingcarddex.com/database/Pineco-62-90-HSUndaunted-details
+Pineco,63/90,Common,https://pokemon.tradingcarddex.com/database/Pineco-63-90-HSUndaunted-details
+Rattata,64/90,Common,https://pokemon.tradingcarddex.com/database/Rattata-64-90-HSUndaunted-details
+Scyther,65/90,Common,https://pokemon.tradingcarddex.com/database/Scyther-65-90-HSUndaunted-details
+Slowpoke,66/90,Common,https://pokemon.tradingcarddex.com/database/Slowpoke-66-90-HSUndaunted-details
+Slugma,67/90,Common,https://pokemon.tradingcarddex.com/database/Slugma-67-90-HSUndaunted-details
+Sneasel,68/90,Common,https://pokemon.tradingcarddex.com/database/Sneasel-68-90-HSUndaunted-details
+Stunky,69/90,Common,https://pokemon.tradingcarddex.com/database/Stunky-69-90-HSUndaunted-details
+Togepi,70/90,Common,https://pokemon.tradingcarddex.com/database/Togepi-70-90-HSUndaunted-details
+Burned Tower,71/90,Uncommon,https://pokemon.tradingcarddex.com/database/Burned-Tower-71-90-HSUndaunted-details
+Defender,72/90,Uncommon,https://pokemon.tradingcarddex.com/database/Defender-72-90-HSUndaunted-details
+Energy Exchanger,73/90,Uncommon,https://pokemon.tradingcarddex.com/database/Energy-Exchanger-73-90-HSUndaunted-details
+Flower Shop Lady,74/90,Uncommon,https://pokemon.tradingcarddex.com/database/Flower-Shop-Lady-74-90-HSUndaunted-details
+Legend Box,75/90,Uncommon,https://pokemon.tradingcarddex.com/database/Legend-Box-75-90-HSUndaunted-details
+Ruins of Alph,76/90,Uncommon,https://pokemon.tradingcarddex.com/database/Ruins-of-Alph-76-90-HSUndaunted-details
+Sage's Training,77/90,Uncommon,https://pokemon.tradingcarddex.com/database/Sages-Training-77-90-HSUndaunted-details
+Team Rocket's Trickery,78/90,Uncommon,https://pokemon.tradingcarddex.com/database/Team-Rockets-Trickery-78-90-HSUndaunted-details
+Darkness Energy,79/90,Uncommon,https://pokemon.tradingcarddex.com/database/Darkness-Energy-79-90-HSUndaunted-details
+Metal Energy,80/90,Uncommon,https://pokemon.tradingcarddex.com/database/Metal-Energy-80-90-HSUndaunted-details
+Espeon,81/90,Rare Prime,https://pokemon.tradingcarddex.com/database/Espeon-81-90-HSUndaunted-details
+Houndoom,82/90,Rare Prime,https://pokemon.tradingcarddex.com/database/Houndoom-82-90-HSUndaunted-details
+Raichu,83/90,Rare Prime,https://pokemon.tradingcarddex.com/database/Raichu-83-90-HSUndaunted-details
+Scizor,84/90,Rare Prime,https://pokemon.tradingcarddex.com/database/Scizor-84-90-HSUndaunted-details
+Slowking,85/90,Rare Prime,https://pokemon.tradingcarddex.com/database/Slowking-85-90-HSUndaunted-details
+Umbreon,86/90,Rare Prime,https://pokemon.tradingcarddex.com/database/Umbreon-86-90-HSUndaunted-details
+Kyogre & Groudon LEGEND,87/90,LEGEND,https://pokemon.tradingcarddex.com/database/Kyogre-Groudon-LEGEND-87-90-HSUndaunted-details
+Kyogre & Groudon LEGEND,88/90,LEGEND,https://pokemon.tradingcarddex.com/database/Kyogre-Groudon-LEGEND-88-90-HSUndaunted-details
+Rayquaza & Deoxys LEGEND,89/90,LEGEND,https://pokemon.tradingcarddex.com/database/Rayquaza-Deoxys-LEGEND-89-90-HSUndaunted-details
+Rayquaza & Deoxys LEGEND,90/90,LEGEND,https://pokemon.tradingcarddex.com/database/Rayquaza-Deoxys-LEGEND-90-90-HSUndaunted-details
+Alph Lithograph,THREE/90,Rare Secret,https://pokemon.tradingcarddex.com/database/Alph-Lithograph-THREE-90-HSUndaunted-details

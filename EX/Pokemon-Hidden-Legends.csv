@@ -1,103 +1,103 @@
-Name,Number,Rarity
-Banette,1/101,Rare Holo
-Claydol,2/101,Rare Holo
-Crobat,3/101,Rare Holo
-Dark Celebi,4/101,Rare Holo
-Electrode,5/101,Rare Holo
-Exploud,6/101,Rare Holo
-Heracross,7/101,Rare Holo
-Jirachi,8/101,Rare Holo
-Machamp,9/101,Rare Holo
-Medicham,10/101,Rare Holo
-Metagross,11/101,Rare Holo
-Milotic,12/101,Rare Holo
-Pinsir,13/101,Rare Holo
-Shiftry,14/101,Rare Holo
-Walrein,15/101,Rare Holo
-Bellossom,16/101,Rare
-Chimecho,17/101,Rare
-Gorebyss,18/101,Rare
-Huntail,19/101,Rare
-Masquerain,20/101,Rare
-Metang,21/101,Rare
-Ninetales,22/101,Rare
-Rain Castform,23/101,Rare
-Relicanth,24/101,Rare
-Snow-cloud Castform,25/101,Rare
-Sunny Castform,26/101,Rare
-Tropius,27/101,Rare
-Beldum,28/101,Uncommon
-Beldum,29/101,Uncommon
-Castform,30/101,Uncommon
-Claydol,31/101,Uncommon
-Corsola,32/101,Uncommon
-Dodrio,33/101,Uncommon
-Glalie,34/101,Uncommon
-Gloom,35/101,Uncommon
-Golbat,36/101,Uncommon
-Igglybuff,37/101,Uncommon
-Lanturn,38/101,Uncommon
-Loudred,39/101,Uncommon
-Luvdisc,40/101,Uncommon
-Machoke,41/101,Uncommon
-Medicham,42/101,Uncommon
-Metang,43/101,Uncommon
-Metang,44/101,Uncommon
-Nuzleaf,45/101,Uncommon
-Rhydon,46/101,Uncommon
-Sealeo,47/101,Uncommon
-Spinda,48/101,Uncommon
-Starmie,49/101,Uncommon
-Swalot,50/101,Uncommon
-Tentacruel,51/101,Uncommon
-Baltoy,52/101,Common
-Baltoy,53/101,Common
-Beldum,54/101,Common
-Chikorita,55/101,Common
-Chinchou,56/101,Common
-Chinchou,57/101,Common
-Clamperl,58/101,Common
-Cyndaquil,59/101,Common
-Doduo,60/101,Common
-Feebas,61/101,Common
-Gulpin,62/101,Common
-Jigglypuff,63/101,Common
-Machop,64/101,Common
-Meditite,65/101,Common
-Meditite,66/101,Common
-Minun,67/101,Common
-Oddish,68/101,Common
-Plusle,69/101,Common
-Rhyhorn,70/101,Common
-Seedot,71/101,Common
-Shuppet,72/101,Common
-Snorunt,73/101,Common
-Spheal,74/101,Common
-Staryu,75/101,Common
-Surskit,76/101,Common
-Tentacool,77/101,Common
-Togepi,78/101,Common
-Totodile,79/101,Common
-Voltorb,80/101,Common
-Vulpix,81/101,Common
-Whismur,82/101,Common
-Zubat,83/101,Common
-Ancient Technical Machine [Ice],84/101,Uncommon
-Ancient Technical Machine [Rock],85/101,Uncommon
-Ancient Technical Machine [Steel],86/101,Uncommon
-Ancient Tomb,87/101,Uncommon
-Desert Ruins,88/101,Uncommon
-Island Cave,89/101,Uncommon
-Life Herb,90/101,Uncommon
-Magnetic Storm,91/101,Uncommon
-Steven's Advice,92/101,Uncommon
-Groudon ex,93/101,Rare Holo EX
-Kyogre ex,94/101,Rare Holo EX
-Metagross ex,95/101,Rare Holo EX
-Ninetales ex,96/101,Rare Holo EX
-Regice ex,97/101,Rare Holo EX
-Regirock ex,98/101,Rare Holo EX
-Registeel ex,99/101,Rare Holo EX
-Vileplume ex,100/101,Rare Holo EX
-Wigglytuff ex,101/101,Rare Holo EX
-Groudon,102/101,Rare Secret
+Name,Number,Rarity,URL
+Banette,1/101,Rare Holo,https://pokemon.tradingcarddex.com/database/Banette-1-101-Hidden-Legends-details
+Claydol,2/101,Rare Holo,https://pokemon.tradingcarddex.com/database/Claydol-2-101-Hidden-Legends-details
+Crobat,3/101,Rare Holo,https://pokemon.tradingcarddex.com/database/Crobat-3-101-Hidden-Legends-details
+Dark Celebi,4/101,Rare Holo,https://pokemon.tradingcarddex.com/database/Dark-Celebi-4-101-Hidden-Legends-details
+Electrode,5/101,Rare Holo,https://pokemon.tradingcarddex.com/database/Electrode-5-101-Hidden-Legends-details
+Exploud,6/101,Rare Holo,https://pokemon.tradingcarddex.com/database/Exploud-6-101-Hidden-Legends-details
+Heracross,7/101,Rare Holo,https://pokemon.tradingcarddex.com/database/Heracross-7-101-Hidden-Legends-details
+Jirachi,8/101,Rare Holo,https://pokemon.tradingcarddex.com/database/Jirachi-8-101-Hidden-Legends-details
+Machamp,9/101,Rare Holo,https://pokemon.tradingcarddex.com/database/Machamp-9-101-Hidden-Legends-details
+Medicham,10/101,Rare Holo,https://pokemon.tradingcarddex.com/database/Medicham-10-101-Hidden-Legends-details
+Metagross,11/101,Rare Holo,https://pokemon.tradingcarddex.com/database/Metagross-11-101-Hidden-Legends-details
+Milotic,12/101,Rare Holo,https://pokemon.tradingcarddex.com/database/Milotic-12-101-Hidden-Legends-details
+Pinsir,13/101,Rare Holo,https://pokemon.tradingcarddex.com/database/Pinsir-13-101-Hidden-Legends-details
+Shiftry,14/101,Rare Holo,https://pokemon.tradingcarddex.com/database/Shiftry-14-101-Hidden-Legends-details
+Walrein,15/101,Rare Holo,https://pokemon.tradingcarddex.com/database/Walrein-15-101-Hidden-Legends-details
+Bellossom,16/101,Rare,https://pokemon.tradingcarddex.com/database/Bellossom-16-101-Hidden-Legends-details
+Chimecho,17/101,Rare,https://pokemon.tradingcarddex.com/database/Chimecho-17-101-Hidden-Legends-details
+Gorebyss,18/101,Rare,https://pokemon.tradingcarddex.com/database/Gorebyss-18-101-Hidden-Legends-details
+Huntail,19/101,Rare,https://pokemon.tradingcarddex.com/database/Huntail-19-101-Hidden-Legends-details
+Masquerain,20/101,Rare,https://pokemon.tradingcarddex.com/database/Masquerain-20-101-Hidden-Legends-details
+Metang,21/101,Rare,https://pokemon.tradingcarddex.com/database/Metang-21-101-Hidden-Legends-details
+Ninetales,22/101,Rare,https://pokemon.tradingcarddex.com/database/Ninetales-22-101-Hidden-Legends-details
+Rain Castform,23/101,Rare,https://pokemon.tradingcarddex.com/database/Rain-Castform-23-101-Hidden-Legends-details
+Relicanth,24/101,Rare,https://pokemon.tradingcarddex.com/database/Relicanth-24-101-Hidden-Legends-details
+Snow-cloud Castform,25/101,Rare,https://pokemon.tradingcarddex.com/database/Snow-cloud-Castform-25-101-Hidden-Legends-details
+Sunny Castform,26/101,Rare,https://pokemon.tradingcarddex.com/database/Sunny-Castform-26-101-Hidden-Legends-details
+Tropius,27/101,Rare,https://pokemon.tradingcarddex.com/database/Tropius-27-101-Hidden-Legends-details
+Beldum,28/101,Uncommon,https://pokemon.tradingcarddex.com/database/Beldum-28-101-Hidden-Legends-details
+Beldum,29/101,Uncommon,https://pokemon.tradingcarddex.com/database/Beldum-29-101-Hidden-Legends-details
+Castform,30/101,Uncommon,https://pokemon.tradingcarddex.com/database/Castform-30-101-Hidden-Legends-details
+Claydol,31/101,Uncommon,https://pokemon.tradingcarddex.com/database/Claydol-31-101-Hidden-Legends-details
+Corsola,32/101,Uncommon,https://pokemon.tradingcarddex.com/database/Corsola-32-101-Hidden-Legends-details
+Dodrio,33/101,Uncommon,https://pokemon.tradingcarddex.com/database/Dodrio-33-101-Hidden-Legends-details
+Glalie,34/101,Uncommon,https://pokemon.tradingcarddex.com/database/Glalie-34-101-Hidden-Legends-details
+Gloom,35/101,Uncommon,https://pokemon.tradingcarddex.com/database/Gloom-35-101-Hidden-Legends-details
+Golbat,36/101,Uncommon,https://pokemon.tradingcarddex.com/database/Golbat-36-101-Hidden-Legends-details
+Igglybuff,37/101,Uncommon,https://pokemon.tradingcarddex.com/database/Igglybuff-37-101-Hidden-Legends-details
+Lanturn,38/101,Uncommon,https://pokemon.tradingcarddex.com/database/Lanturn-38-101-Hidden-Legends-details
+Loudred,39/101,Uncommon,https://pokemon.tradingcarddex.com/database/Loudred-39-101-Hidden-Legends-details
+Luvdisc,40/101,Uncommon,https://pokemon.tradingcarddex.com/database/Luvdisc-40-101-Hidden-Legends-details
+Machoke,41/101,Uncommon,https://pokemon.tradingcarddex.com/database/Machoke-41-101-Hidden-Legends-details
+Medicham,42/101,Uncommon,https://pokemon.tradingcarddex.com/database/Medicham-42-101-Hidden-Legends-details
+Metang,43/101,Uncommon,https://pokemon.tradingcarddex.com/database/Metang-43-101-Hidden-Legends-details
+Metang,44/101,Uncommon,https://pokemon.tradingcarddex.com/database/Metang-44-101-Hidden-Legends-details
+Nuzleaf,45/101,Uncommon,https://pokemon.tradingcarddex.com/database/Nuzleaf-45-101-Hidden-Legends-details
+Rhydon,46/101,Uncommon,https://pokemon.tradingcarddex.com/database/Rhydon-46-101-Hidden-Legends-details
+Sealeo,47/101,Uncommon,https://pokemon.tradingcarddex.com/database/Sealeo-47-101-Hidden-Legends-details
+Spinda,48/101,Uncommon,https://pokemon.tradingcarddex.com/database/Spinda-48-101-Hidden-Legends-details
+Starmie,49/101,Uncommon,https://pokemon.tradingcarddex.com/database/Starmie-49-101-Hidden-Legends-details
+Swalot,50/101,Uncommon,https://pokemon.tradingcarddex.com/database/Swalot-50-101-Hidden-Legends-details
+Tentacruel,51/101,Uncommon,https://pokemon.tradingcarddex.com/database/Tentacruel-51-101-Hidden-Legends-details
+Baltoy,52/101,Common,https://pokemon.tradingcarddex.com/database/Baltoy-52-101-Hidden-Legends-details
+Baltoy,53/101,Common,https://pokemon.tradingcarddex.com/database/Baltoy-53-101-Hidden-Legends-details
+Beldum,54/101,Common,https://pokemon.tradingcarddex.com/database/Beldum-54-101-Hidden-Legends-details
+Chikorita,55/101,Common,https://pokemon.tradingcarddex.com/database/Chikorita-55-101-Hidden-Legends-details
+Chinchou,56/101,Common,https://pokemon.tradingcarddex.com/database/Chinchou-56-101-Hidden-Legends-details
+Chinchou,57/101,Common,https://pokemon.tradingcarddex.com/database/Chinchou-57-101-Hidden-Legends-details
+Clamperl,58/101,Common,https://pokemon.tradingcarddex.com/database/Clamperl-58-101-Hidden-Legends-details
+Cyndaquil,59/101,Common,https://pokemon.tradingcarddex.com/database/Cyndaquil-59-101-Hidden-Legends-details
+Doduo,60/101,Common,https://pokemon.tradingcarddex.com/database/Doduo-60-101-Hidden-Legends-details
+Feebas,61/101,Common,https://pokemon.tradingcarddex.com/database/Feebas-61-101-Hidden-Legends-details
+Gulpin,62/101,Common,https://pokemon.tradingcarddex.com/database/Gulpin-62-101-Hidden-Legends-details
+Jigglypuff,63/101,Common,https://pokemon.tradingcarddex.com/database/Jigglypuff-63-101-Hidden-Legends-details
+Machop,64/101,Common,https://pokemon.tradingcarddex.com/database/Machop-64-101-Hidden-Legends-details
+Meditite,65/101,Common,https://pokemon.tradingcarddex.com/database/Meditite-65-101-Hidden-Legends-details
+Meditite,66/101,Common,https://pokemon.tradingcarddex.com/database/Meditite-66-101-Hidden-Legends-details
+Minun,67/101,Common,https://pokemon.tradingcarddex.com/database/Minun-67-101-Hidden-Legends-details
+Oddish,68/101,Common,https://pokemon.tradingcarddex.com/database/Oddish-68-101-Hidden-Legends-details
+Plusle,69/101,Common,https://pokemon.tradingcarddex.com/database/Plusle-69-101-Hidden-Legends-details
+Rhyhorn,70/101,Common,https://pokemon.tradingcarddex.com/database/Rhyhorn-70-101-Hidden-Legends-details
+Seedot,71/101,Common,https://pokemon.tradingcarddex.com/database/Seedot-71-101-Hidden-Legends-details
+Shuppet,72/101,Common,https://pokemon.tradingcarddex.com/database/Shuppet-72-101-Hidden-Legends-details
+Snorunt,73/101,Common,https://pokemon.tradingcarddex.com/database/Snorunt-73-101-Hidden-Legends-details
+Spheal,74/101,Common,https://pokemon.tradingcarddex.com/database/Spheal-74-101-Hidden-Legends-details
+Staryu,75/101,Common,https://pokemon.tradingcarddex.com/database/Staryu-75-101-Hidden-Legends-details
+Surskit,76/101,Common,https://pokemon.tradingcarddex.com/database/Surskit-76-101-Hidden-Legends-details
+Tentacool,77/101,Common,https://pokemon.tradingcarddex.com/database/Tentacool-77-101-Hidden-Legends-details
+Togepi,78/101,Common,https://pokemon.tradingcarddex.com/database/Togepi-78-101-Hidden-Legends-details
+Totodile,79/101,Common,https://pokemon.tradingcarddex.com/database/Totodile-79-101-Hidden-Legends-details
+Voltorb,80/101,Common,https://pokemon.tradingcarddex.com/database/Voltorb-80-101-Hidden-Legends-details
+Vulpix,81/101,Common,https://pokemon.tradingcarddex.com/database/Vulpix-81-101-Hidden-Legends-details
+Whismur,82/101,Common,https://pokemon.tradingcarddex.com/database/Whismur-82-101-Hidden-Legends-details
+Zubat,83/101,Common,https://pokemon.tradingcarddex.com/database/Zubat-83-101-Hidden-Legends-details
+Ancient Technical Machine [Ice],84/101,Uncommon,https://pokemon.tradingcarddex.com/database/Ancient-Technical-Machine-Ice-84-101-Hidden-Legends-details
+Ancient Technical Machine [Rock],85/101,Uncommon,https://pokemon.tradingcarddex.com/database/Ancient-Technical-Machine-Rock-85-101-Hidden-Legends-details
+Ancient Technical Machine [Steel],86/101,Uncommon,https://pokemon.tradingcarddex.com/database/Ancient-Technical-Machine-Steel-86-101-Hidden-Legends-details
+Ancient Tomb,87/101,Uncommon,https://pokemon.tradingcarddex.com/database/Ancient-Tomb-87-101-Hidden-Legends-details
+Desert Ruins,88/101,Uncommon,https://pokemon.tradingcarddex.com/database/Desert-Ruins-88-101-Hidden-Legends-details
+Island Cave,89/101,Uncommon,https://pokemon.tradingcarddex.com/database/Island-Cave-89-101-Hidden-Legends-details
+Life Herb,90/101,Uncommon,https://pokemon.tradingcarddex.com/database/Life-Herb-90-101-Hidden-Legends-details
+Magnetic Storm,91/101,Uncommon,https://pokemon.tradingcarddex.com/database/Magnetic-Storm-91-101-Hidden-Legends-details
+Steven's Advice,92/101,Uncommon,https://pokemon.tradingcarddex.com/database/Stevens-Advice-92-101-Hidden-Legends-details
+Groudon ex,93/101,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Groudon-ex-93-101-Hidden-Legends-details
+Kyogre ex,94/101,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Kyogre-ex-94-101-Hidden-Legends-details
+Metagross ex,95/101,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Metagross-ex-95-101-Hidden-Legends-details
+Ninetales ex,96/101,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Ninetales-ex-96-101-Hidden-Legends-details
+Regice ex,97/101,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Regice-ex-97-101-Hidden-Legends-details
+Regirock ex,98/101,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Regirock-ex-98-101-Hidden-Legends-details
+Registeel ex,99/101,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Registeel-ex-99-101-Hidden-Legends-details
+Vileplume ex,100/101,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Vileplume-ex-100-101-Hidden-Legends-details
+Wigglytuff ex,101/101,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Wigglytuff-ex-101-101-Hidden-Legends-details
+Groudon,102/101,Rare Secret,https://pokemon.tradingcarddex.com/database/Groudon-102-101-Hidden-Legends-details

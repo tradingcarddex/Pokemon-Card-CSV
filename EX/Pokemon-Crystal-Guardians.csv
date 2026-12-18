@@ -1,101 +1,101 @@
-Name,Number,Rarity
-Banette,1/100,Rare Holo
-Blastoise δ,2/100,Rare Holo
-Camerupt,3/100,Rare Holo
-Charizard δ,4/100,Rare Holo
-Dugtrio,5/100,Rare Holo
-Ludicolo δ,6/100,Rare Holo
-Luvdisc,7/100,Rare Holo
-Manectric,8/100,Rare Holo
-Mawile,9/100,Rare Holo
-Sableye,10/100,Rare Holo
-Swalot,11/100,Rare Holo
-Tauros,12/100,Rare Holo
-Wigglytuff,13/100,Rare Holo
-Blastoise,14/100,Rare
-Cacturne δ,15/100,Rare
-Combusken,16/100,Rare
-Dusclops,17/100,Rare
-Fearow δ,18/100,Rare
-Grovyle δ,19/100,Rare
-Grumpig,20/100,Rare
-Igglybuff,21/100,Rare
-Kingler δ,22/100,Rare
-Loudred,23/100,Rare
-Marshtomp,24/100,Rare
-Medicham,25/100,Rare
-Pelipper δ,26/100,Rare
-Swampert,27/100,Rare
-Venusaur,28/100,Rare
-Charmeleon,29/100,Uncommon
-Charmeleon δ,30/100,Uncommon
-Combusken,31/100,Uncommon
-Grovyle,32/100,Uncommon
-Gulpin,33/100,Uncommon
-Ivysaur,34/100,Uncommon
-Ivysaur,35/100,Uncommon
-Lairon,36/100,Uncommon
-Lombre,37/100,Uncommon
-Marshtomp,38/100,Uncommon
-Nuzleaf,39/100,Uncommon
-Shuppet,40/100,Uncommon
-Skitty,41/100,Uncommon
-Wartortle,42/100,Uncommon
-Wartortle,43/100,Uncommon
-Aron,44/100,Common
-Bulbasaur,45/100,Common
-Bulbasaur,46/100,Common
-Cacnea,47/100,Common
-Charmander,48/100,Common
-Charmander δ,49/100,Common
-Diglett,50/100,Common
-Duskull,51/100,Common
-Electrike,52/100,Common
-Jigglypuff,53/100,Common
-Krabby,54/100,Common
-Lotad,55/100,Common
-Meditite,56/100,Common
-Mudkip,57/100,Common
-Mudkip,58/100,Common
-Numel,59/100,Common
-Seedot,60/100,Common
-Spearow,61/100,Common
-Spoink,62/100,Common
-Squirtle,63/100,Common
-Squirtle,64/100,Common
-Torchic,65/100,Common
-Torchic,66/100,Common
-Treecko,67/100,Common
-Treecko δ,68/100,Common
-Whismur,69/100,Common
-Wingull,70/100,Common
-Bill's Maintenance,71/100,Uncommon
-Castaway,72/100,Uncommon
-Celio's Network,73/100,Uncommon
-Cessation Crystal,74/100,Uncommon
-Crystal Beach,75/100,Uncommon
-Crystal Shard,76/100,Uncommon
-Double Full Heal,77/100,Uncommon
-Dual Ball,78/100,Uncommon
-Holon Circle,79/100,Uncommon
-Memory Berry,80/100,Uncommon
-Mysterious Shard,81/100,Uncommon
-Poké Ball,82/100,Uncommon
-PokéNav,83/100,Uncommon
-Warp Point,84/100,Uncommon
-Windstorm,85/100,Uncommon
-Energy Search,86/100,Common
-Potion,87/100,Common
-Double Rainbow Energy,88/100,Rare
-Aggron ex,89/100,Rare Holo EX
-Blaziken ex,90/100,Rare Holo EX
-Delcatty ex,91/100,Rare Holo EX
-Exploud ex,92/100,Rare Holo EX
-Groudon ex,93/100,Rare Holo EX
-Jirachi ex,94/100,Rare Holo EX
-Kyogre ex,95/100,Rare Holo EX
-Sceptile ex δ,96/100,Rare Holo EX
-Shiftry ex,97/100,Rare Holo EX
-Swampert ex,98/100,Rare Holo EX
-Alakazam ★,99/100,Rare Holo Star
-Celebi ★,100/100,Rare Holo Star
+Name,Number,Rarity,URL
+Banette,1/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Banette-1-100-Crystal-Guardians-details
+Blastoise δ,2/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Blastoise-2-100-Crystal-Guardians-details
+Camerupt,3/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Camerupt-3-100-Crystal-Guardians-details
+Charizard δ,4/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Charizard-4-100-Crystal-Guardians-details
+Dugtrio,5/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Dugtrio-5-100-Crystal-Guardians-details
+Ludicolo δ,6/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Ludicolo-6-100-Crystal-Guardians-details
+Luvdisc,7/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Luvdisc-7-100-Crystal-Guardians-details
+Manectric,8/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Manectric-8-100-Crystal-Guardians-details
+Mawile,9/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Mawile-9-100-Crystal-Guardians-details
+Sableye,10/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Sableye-10-100-Crystal-Guardians-details
+Swalot,11/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Swalot-11-100-Crystal-Guardians-details
+Tauros,12/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Tauros-12-100-Crystal-Guardians-details
+Wigglytuff,13/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Wigglytuff-13-100-Crystal-Guardians-details
+Blastoise,14/100,Rare,https://pokemon.tradingcarddex.com/database/Blastoise-14-100-Crystal-Guardians-details
+Cacturne δ,15/100,Rare,https://pokemon.tradingcarddex.com/database/Cacturne-15-100-Crystal-Guardians-details
+Combusken,16/100,Rare,https://pokemon.tradingcarddex.com/database/Combusken-16-100-Crystal-Guardians-details
+Dusclops,17/100,Rare,https://pokemon.tradingcarddex.com/database/Dusclops-17-100-Crystal-Guardians-details
+Fearow δ,18/100,Rare,https://pokemon.tradingcarddex.com/database/Fearow-18-100-Crystal-Guardians-details
+Grovyle δ,19/100,Rare,https://pokemon.tradingcarddex.com/database/Grovyle-19-100-Crystal-Guardians-details
+Grumpig,20/100,Rare,https://pokemon.tradingcarddex.com/database/Grumpig-20-100-Crystal-Guardians-details
+Igglybuff,21/100,Rare,https://pokemon.tradingcarddex.com/database/Igglybuff-21-100-Crystal-Guardians-details
+Kingler δ,22/100,Rare,https://pokemon.tradingcarddex.com/database/Kingler-22-100-Crystal-Guardians-details
+Loudred,23/100,Rare,https://pokemon.tradingcarddex.com/database/Loudred-23-100-Crystal-Guardians-details
+Marshtomp,24/100,Rare,https://pokemon.tradingcarddex.com/database/Marshtomp-24-100-Crystal-Guardians-details
+Medicham,25/100,Rare,https://pokemon.tradingcarddex.com/database/Medicham-25-100-Crystal-Guardians-details
+Pelipper δ,26/100,Rare,https://pokemon.tradingcarddex.com/database/Pelipper-26-100-Crystal-Guardians-details
+Swampert,27/100,Rare,https://pokemon.tradingcarddex.com/database/Swampert-27-100-Crystal-Guardians-details
+Venusaur,28/100,Rare,https://pokemon.tradingcarddex.com/database/Venusaur-28-100-Crystal-Guardians-details
+Charmeleon,29/100,Uncommon,https://pokemon.tradingcarddex.com/database/Charmeleon-29-100-Crystal-Guardians-details
+Charmeleon δ,30/100,Uncommon,https://pokemon.tradingcarddex.com/database/Charmeleon-30-100-Crystal-Guardians-details
+Combusken,31/100,Uncommon,https://pokemon.tradingcarddex.com/database/Combusken-31-100-Crystal-Guardians-details
+Grovyle,32/100,Uncommon,https://pokemon.tradingcarddex.com/database/Grovyle-32-100-Crystal-Guardians-details
+Gulpin,33/100,Uncommon,https://pokemon.tradingcarddex.com/database/Gulpin-33-100-Crystal-Guardians-details
+Ivysaur,34/100,Uncommon,https://pokemon.tradingcarddex.com/database/Ivysaur-34-100-Crystal-Guardians-details
+Ivysaur,35/100,Uncommon,https://pokemon.tradingcarddex.com/database/Ivysaur-35-100-Crystal-Guardians-details
+Lairon,36/100,Uncommon,https://pokemon.tradingcarddex.com/database/Lairon-36-100-Crystal-Guardians-details
+Lombre,37/100,Uncommon,https://pokemon.tradingcarddex.com/database/Lombre-37-100-Crystal-Guardians-details
+Marshtomp,38/100,Uncommon,https://pokemon.tradingcarddex.com/database/Marshtomp-38-100-Crystal-Guardians-details
+Nuzleaf,39/100,Uncommon,https://pokemon.tradingcarddex.com/database/Nuzleaf-39-100-Crystal-Guardians-details
+Shuppet,40/100,Uncommon,https://pokemon.tradingcarddex.com/database/Shuppet-40-100-Crystal-Guardians-details
+Skitty,41/100,Uncommon,https://pokemon.tradingcarddex.com/database/Skitty-41-100-Crystal-Guardians-details
+Wartortle,42/100,Uncommon,https://pokemon.tradingcarddex.com/database/Wartortle-42-100-Crystal-Guardians-details
+Wartortle,43/100,Uncommon,https://pokemon.tradingcarddex.com/database/Wartortle-43-100-Crystal-Guardians-details
+Aron,44/100,Common,https://pokemon.tradingcarddex.com/database/Aron-44-100-Crystal-Guardians-details
+Bulbasaur,45/100,Common,https://pokemon.tradingcarddex.com/database/Bulbasaur-45-100-Crystal-Guardians-details
+Bulbasaur,46/100,Common,https://pokemon.tradingcarddex.com/database/Bulbasaur-46-100-Crystal-Guardians-details
+Cacnea,47/100,Common,https://pokemon.tradingcarddex.com/database/Cacnea-47-100-Crystal-Guardians-details
+Charmander,48/100,Common,https://pokemon.tradingcarddex.com/database/Charmander-48-100-Crystal-Guardians-details
+Charmander δ,49/100,Common,https://pokemon.tradingcarddex.com/database/Charmander-49-100-Crystal-Guardians-details
+Diglett,50/100,Common,https://pokemon.tradingcarddex.com/database/Diglett-50-100-Crystal-Guardians-details
+Duskull,51/100,Common,https://pokemon.tradingcarddex.com/database/Duskull-51-100-Crystal-Guardians-details
+Electrike,52/100,Common,https://pokemon.tradingcarddex.com/database/Electrike-52-100-Crystal-Guardians-details
+Jigglypuff,53/100,Common,https://pokemon.tradingcarddex.com/database/Jigglypuff-53-100-Crystal-Guardians-details
+Krabby,54/100,Common,https://pokemon.tradingcarddex.com/database/Krabby-54-100-Crystal-Guardians-details
+Lotad,55/100,Common,https://pokemon.tradingcarddex.com/database/Lotad-55-100-Crystal-Guardians-details
+Meditite,56/100,Common,https://pokemon.tradingcarddex.com/database/Meditite-56-100-Crystal-Guardians-details
+Mudkip,57/100,Common,https://pokemon.tradingcarddex.com/database/Mudkip-57-100-Crystal-Guardians-details
+Mudkip,58/100,Common,https://pokemon.tradingcarddex.com/database/Mudkip-58-100-Crystal-Guardians-details
+Numel,59/100,Common,https://pokemon.tradingcarddex.com/database/Numel-59-100-Crystal-Guardians-details
+Seedot,60/100,Common,https://pokemon.tradingcarddex.com/database/Seedot-60-100-Crystal-Guardians-details
+Spearow,61/100,Common,https://pokemon.tradingcarddex.com/database/Spearow-61-100-Crystal-Guardians-details
+Spoink,62/100,Common,https://pokemon.tradingcarddex.com/database/Spoink-62-100-Crystal-Guardians-details
+Squirtle,63/100,Common,https://pokemon.tradingcarddex.com/database/Squirtle-63-100-Crystal-Guardians-details
+Squirtle,64/100,Common,https://pokemon.tradingcarddex.com/database/Squirtle-64-100-Crystal-Guardians-details
+Torchic,65/100,Common,https://pokemon.tradingcarddex.com/database/Torchic-65-100-Crystal-Guardians-details
+Torchic,66/100,Common,https://pokemon.tradingcarddex.com/database/Torchic-66-100-Crystal-Guardians-details
+Treecko,67/100,Common,https://pokemon.tradingcarddex.com/database/Treecko-67-100-Crystal-Guardians-details
+Treecko δ,68/100,Common,https://pokemon.tradingcarddex.com/database/Treecko-68-100-Crystal-Guardians-details
+Whismur,69/100,Common,https://pokemon.tradingcarddex.com/database/Whismur-69-100-Crystal-Guardians-details
+Wingull,70/100,Common,https://pokemon.tradingcarddex.com/database/Wingull-70-100-Crystal-Guardians-details
+Bill's Maintenance,71/100,Uncommon,https://pokemon.tradingcarddex.com/database/Bills-Maintenance-71-100-Crystal-Guardians-details
+Castaway,72/100,Uncommon,https://pokemon.tradingcarddex.com/database/Castaway-72-100-Crystal-Guardians-details
+Celio's Network,73/100,Uncommon,https://pokemon.tradingcarddex.com/database/Celios-Network-73-100-Crystal-Guardians-details
+Cessation Crystal,74/100,Uncommon,https://pokemon.tradingcarddex.com/database/Cessation-Crystal-74-100-Crystal-Guardians-details
+Crystal Beach,75/100,Uncommon,https://pokemon.tradingcarddex.com/database/Crystal-Beach-75-100-Crystal-Guardians-details
+Crystal Shard,76/100,Uncommon,https://pokemon.tradingcarddex.com/database/Crystal-Shard-76-100-Crystal-Guardians-details
+Double Full Heal,77/100,Uncommon,https://pokemon.tradingcarddex.com/database/Double-Full-Heal-77-100-Crystal-Guardians-details
+Dual Ball,78/100,Uncommon,https://pokemon.tradingcarddex.com/database/Dual-Ball-78-100-Crystal-Guardians-details
+Holon Circle,79/100,Uncommon,https://pokemon.tradingcarddex.com/database/Holon-Circle-79-100-Crystal-Guardians-details
+Memory Berry,80/100,Uncommon,https://pokemon.tradingcarddex.com/database/Memory-Berry-80-100-Crystal-Guardians-details
+Mysterious Shard,81/100,Uncommon,https://pokemon.tradingcarddex.com/database/Mysterious-Shard-81-100-Crystal-Guardians-details
+Poké Ball,82/100,Uncommon,https://pokemon.tradingcarddex.com/database/Pok-Ball-82-100-Crystal-Guardians-details
+PokéNav,83/100,Uncommon,https://pokemon.tradingcarddex.com/database/PokNav-83-100-Crystal-Guardians-details
+Warp Point,84/100,Uncommon,https://pokemon.tradingcarddex.com/database/Warp-Point-84-100-Crystal-Guardians-details
+Windstorm,85/100,Uncommon,https://pokemon.tradingcarddex.com/database/Windstorm-85-100-Crystal-Guardians-details
+Energy Search,86/100,Common,https://pokemon.tradingcarddex.com/database/Energy-Search-86-100-Crystal-Guardians-details
+Potion,87/100,Common,https://pokemon.tradingcarddex.com/database/Potion-87-100-Crystal-Guardians-details
+Double Rainbow Energy,88/100,Rare,https://pokemon.tradingcarddex.com/database/Double-Rainbow-Energy-88-100-Crystal-Guardians-details
+Aggron ex,89/100,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Aggron-ex-89-100-Crystal-Guardians-details
+Blaziken ex,90/100,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Blaziken-ex-90-100-Crystal-Guardians-details
+Delcatty ex,91/100,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Delcatty-ex-91-100-Crystal-Guardians-details
+Exploud ex,92/100,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Exploud-ex-92-100-Crystal-Guardians-details
+Groudon ex,93/100,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Groudon-ex-93-100-Crystal-Guardians-details
+Jirachi ex,94/100,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Jirachi-ex-94-100-Crystal-Guardians-details
+Kyogre ex,95/100,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Kyogre-ex-95-100-Crystal-Guardians-details
+Sceptile ex δ,96/100,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Sceptile-ex-96-100-Crystal-Guardians-details
+Shiftry ex,97/100,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Shiftry-ex-97-100-Crystal-Guardians-details
+Swampert ex,98/100,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Swampert-ex-98-100-Crystal-Guardians-details
+Alakazam ★,99/100,Rare Holo Star,https://pokemon.tradingcarddex.com/database/Alakazam-99-100-Crystal-Guardians-details
+Celebi ★,100/100,Rare Holo Star,https://pokemon.tradingcarddex.com/database/Celebi-100-100-Crystal-Guardians-details

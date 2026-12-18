@@ -1,101 +1,101 @@
-Name,Number,Rarity
-Armaldo,1/100,Rare Holo
-Cacturne,2/100,Rare Holo
-Cradily,3/100,Rare Holo
-Dusclops,4/100,Rare Holo
-Flareon,5/100,Rare Holo
-Jolteon,6/100,Rare Holo
-Ludicolo,7/100,Rare Holo
-Lunatone,8/100,Rare Holo
-Mawile,9/100,Rare Holo
-Sableye,10/100,Rare Holo
-Seviper,11/100,Rare Holo
-Shiftry,12/100,Rare Holo
-Solrock,13/100,Rare Holo
-Zangoose,14/100,Rare Holo
-Arcanine,15/100,Rare
-Espeon,16/100,Rare
-Golduck,17/100,Rare
-Kecleon,18/100,Rare
-Omastar,19/100,Rare
-Pichu,20/100,Rare
-Sandslash,21/100,Rare
-Shiftry,22/100,Rare
-Steelix,23/100,Rare
-Umbreon,24/100,Rare
-Vaporeon,25/100,Rare
-Wobbuffet,26/100,Rare
-Anorith,27/100,Uncommon
-Anorith,28/100,Uncommon
-Arbok,29/100,Uncommon
-Azumarill,30/100,Uncommon
-Azurill,31/100,Uncommon
-Baltoy,32/100,Uncommon
-Breloom,33/100,Uncommon
-Delcatty,34/100,Uncommon
-Electabuzz,35/100,Uncommon
-Elekid,36/100,Uncommon
-Fearow,37/100,Uncommon
-Illumise,38/100,Uncommon
-Kabuto,39/100,Uncommon
-Kirlia,40/100,Uncommon
-Lairon,41/100,Uncommon
-Lileep,42/100,Uncommon
-Lileep,43/100,Uncommon
-Linoone,44/100,Uncommon
-Lombre,45/100,Uncommon
-Lombre,46/100,Uncommon
-Murkrow,47/100,Uncommon
-Nuzleaf,48/100,Uncommon
-Nuzleaf,49/100,Uncommon
-Pelipper,50/100,Uncommon
-Quilava,51/100,Uncommon
-Vigoroth,52/100,Uncommon
-Volbeat,53/100,Uncommon
-Wynaut,54/100,Uncommon
-Xatu,55/100,Uncommon
-Aron,56/100,Common
-Cacnea,57/100,Common
-Cacnea,58/100,Common
-Cyndaquil,59/100,Common
-Dunsparce,60/100,Common
-Duskull,61/100,Common
-Duskull,62/100,Common
-Eevee,63/100,Common
-Ekans,64/100,Common
-Growlithe,65/100,Common
-Lotad,66/100,Common
-Lotad,67/100,Common
-Marill,68/100,Common
-Natu,69/100,Common
-Omanyte,70/100,Common
-Onix,71/100,Common
-Pikachu,72/100,Common
-Psyduck,73/100,Common
-Ralts,74/100,Common
-Sandshrew,75/100,Common
-Seedot,76/100,Common
-Seedot,77/100,Common
-Shroomish,78/100,Common
-Skitty,79/100,Common
-Slakoth,80/100,Common
-Spearow,81/100,Common
-Trapinch,82/100,Common
-Wailmer,83/100,Common
-Wingull,84/100,Common
-Zigzagoon,85/100,Common
-Double Full Heal,86/100,Uncommon
-Lanette's Net Search,87/100,Uncommon
-Rare Candy,88/100,Uncommon
-Wally's Training,89/100,Uncommon
-Claw Fossil,90/100,Common
-Mysterious Fossil,91/100,Common
-Root Fossil,92/100,Common
-Multi Energy,93/100,Rare
-Aerodactyl ex,94/100,Rare Holo EX
-Aggron ex,95/100,Rare Holo EX
-Gardevoir ex,96/100,Rare Holo EX
-Kabutops ex,97/100,Rare Holo EX
-Raichu ex,98/100,Rare Holo EX
-Typhlosion ex,99/100,Rare Holo EX
-Wailord ex,100/100,Rare Holo EX
+Name,Number,Rarity,URL
+Armaldo,1/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Armaldo-1-100-Sandstorm-details
+Cacturne,2/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Cacturne-2-100-Sandstorm-details
+Cradily,3/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Cradily-3-100-Sandstorm-details
+Dusclops,4/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Dusclops-4-100-Sandstorm-details
+Flareon,5/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Flareon-5-100-Sandstorm-details
+Jolteon,6/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Jolteon-6-100-Sandstorm-details
+Ludicolo,7/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Ludicolo-7-100-Sandstorm-details
+Lunatone,8/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Lunatone-8-100-Sandstorm-details
+Mawile,9/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Mawile-9-100-Sandstorm-details
+Sableye,10/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Sableye-10-100-Sandstorm-details
+Seviper,11/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Seviper-11-100-Sandstorm-details
+Shiftry,12/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Shiftry-12-100-Sandstorm-details
+Solrock,13/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Solrock-13-100-Sandstorm-details
+Zangoose,14/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Zangoose-14-100-Sandstorm-details
+Arcanine,15/100,Rare,https://pokemon.tradingcarddex.com/database/Arcanine-15-100-Sandstorm-details
+Espeon,16/100,Rare,https://pokemon.tradingcarddex.com/database/Espeon-16-100-Sandstorm-details
+Golduck,17/100,Rare,https://pokemon.tradingcarddex.com/database/Golduck-17-100-Sandstorm-details
+Kecleon,18/100,Rare,https://pokemon.tradingcarddex.com/database/Kecleon-18-100-Sandstorm-details
+Omastar,19/100,Rare,https://pokemon.tradingcarddex.com/database/Omastar-19-100-Sandstorm-details
+Pichu,20/100,Rare,https://pokemon.tradingcarddex.com/database/Pichu-20-100-Sandstorm-details
+Sandslash,21/100,Rare,https://pokemon.tradingcarddex.com/database/Sandslash-21-100-Sandstorm-details
+Shiftry,22/100,Rare,https://pokemon.tradingcarddex.com/database/Shiftry-22-100-Sandstorm-details
+Steelix,23/100,Rare,https://pokemon.tradingcarddex.com/database/Steelix-23-100-Sandstorm-details
+Umbreon,24/100,Rare,https://pokemon.tradingcarddex.com/database/Umbreon-24-100-Sandstorm-details
+Vaporeon,25/100,Rare,https://pokemon.tradingcarddex.com/database/Vaporeon-25-100-Sandstorm-details
+Wobbuffet,26/100,Rare,https://pokemon.tradingcarddex.com/database/Wobbuffet-26-100-Sandstorm-details
+Anorith,27/100,Uncommon,https://pokemon.tradingcarddex.com/database/Anorith-27-100-Sandstorm-details
+Anorith,28/100,Uncommon,https://pokemon.tradingcarddex.com/database/Anorith-28-100-Sandstorm-details
+Arbok,29/100,Uncommon,https://pokemon.tradingcarddex.com/database/Arbok-29-100-Sandstorm-details
+Azumarill,30/100,Uncommon,https://pokemon.tradingcarddex.com/database/Azumarill-30-100-Sandstorm-details
+Azurill,31/100,Uncommon,https://pokemon.tradingcarddex.com/database/Azurill-31-100-Sandstorm-details
+Baltoy,32/100,Uncommon,https://pokemon.tradingcarddex.com/database/Baltoy-32-100-Sandstorm-details
+Breloom,33/100,Uncommon,https://pokemon.tradingcarddex.com/database/Breloom-33-100-Sandstorm-details
+Delcatty,34/100,Uncommon,https://pokemon.tradingcarddex.com/database/Delcatty-34-100-Sandstorm-details
+Electabuzz,35/100,Uncommon,https://pokemon.tradingcarddex.com/database/Electabuzz-35-100-Sandstorm-details
+Elekid,36/100,Uncommon,https://pokemon.tradingcarddex.com/database/Elekid-36-100-Sandstorm-details
+Fearow,37/100,Uncommon,https://pokemon.tradingcarddex.com/database/Fearow-37-100-Sandstorm-details
+Illumise,38/100,Uncommon,https://pokemon.tradingcarddex.com/database/Illumise-38-100-Sandstorm-details
+Kabuto,39/100,Uncommon,https://pokemon.tradingcarddex.com/database/Kabuto-39-100-Sandstorm-details
+Kirlia,40/100,Uncommon,https://pokemon.tradingcarddex.com/database/Kirlia-40-100-Sandstorm-details
+Lairon,41/100,Uncommon,https://pokemon.tradingcarddex.com/database/Lairon-41-100-Sandstorm-details
+Lileep,42/100,Uncommon,https://pokemon.tradingcarddex.com/database/Lileep-42-100-Sandstorm-details
+Lileep,43/100,Uncommon,https://pokemon.tradingcarddex.com/database/Lileep-43-100-Sandstorm-details
+Linoone,44/100,Uncommon,https://pokemon.tradingcarddex.com/database/Linoone-44-100-Sandstorm-details
+Lombre,45/100,Uncommon,https://pokemon.tradingcarddex.com/database/Lombre-45-100-Sandstorm-details
+Lombre,46/100,Uncommon,https://pokemon.tradingcarddex.com/database/Lombre-46-100-Sandstorm-details
+Murkrow,47/100,Uncommon,https://pokemon.tradingcarddex.com/database/Murkrow-47-100-Sandstorm-details
+Nuzleaf,48/100,Uncommon,https://pokemon.tradingcarddex.com/database/Nuzleaf-48-100-Sandstorm-details
+Nuzleaf,49/100,Uncommon,https://pokemon.tradingcarddex.com/database/Nuzleaf-49-100-Sandstorm-details
+Pelipper,50/100,Uncommon,https://pokemon.tradingcarddex.com/database/Pelipper-50-100-Sandstorm-details
+Quilava,51/100,Uncommon,https://pokemon.tradingcarddex.com/database/Quilava-51-100-Sandstorm-details
+Vigoroth,52/100,Uncommon,https://pokemon.tradingcarddex.com/database/Vigoroth-52-100-Sandstorm-details
+Volbeat,53/100,Uncommon,https://pokemon.tradingcarddex.com/database/Volbeat-53-100-Sandstorm-details
+Wynaut,54/100,Uncommon,https://pokemon.tradingcarddex.com/database/Wynaut-54-100-Sandstorm-details
+Xatu,55/100,Uncommon,https://pokemon.tradingcarddex.com/database/Xatu-55-100-Sandstorm-details
+Aron,56/100,Common,https://pokemon.tradingcarddex.com/database/Aron-56-100-Sandstorm-details
+Cacnea,57/100,Common,https://pokemon.tradingcarddex.com/database/Cacnea-57-100-Sandstorm-details
+Cacnea,58/100,Common,https://pokemon.tradingcarddex.com/database/Cacnea-58-100-Sandstorm-details
+Cyndaquil,59/100,Common,https://pokemon.tradingcarddex.com/database/Cyndaquil-59-100-Sandstorm-details
+Dunsparce,60/100,Common,https://pokemon.tradingcarddex.com/database/Dunsparce-60-100-Sandstorm-details
+Duskull,61/100,Common,https://pokemon.tradingcarddex.com/database/Duskull-61-100-Sandstorm-details
+Duskull,62/100,Common,https://pokemon.tradingcarddex.com/database/Duskull-62-100-Sandstorm-details
+Eevee,63/100,Common,https://pokemon.tradingcarddex.com/database/Eevee-63-100-Sandstorm-details
+Ekans,64/100,Common,https://pokemon.tradingcarddex.com/database/Ekans-64-100-Sandstorm-details
+Growlithe,65/100,Common,https://pokemon.tradingcarddex.com/database/Growlithe-65-100-Sandstorm-details
+Lotad,66/100,Common,https://pokemon.tradingcarddex.com/database/Lotad-66-100-Sandstorm-details
+Lotad,67/100,Common,https://pokemon.tradingcarddex.com/database/Lotad-67-100-Sandstorm-details
+Marill,68/100,Common,https://pokemon.tradingcarddex.com/database/Marill-68-100-Sandstorm-details
+Natu,69/100,Common,https://pokemon.tradingcarddex.com/database/Natu-69-100-Sandstorm-details
+Omanyte,70/100,Common,https://pokemon.tradingcarddex.com/database/Omanyte-70-100-Sandstorm-details
+Onix,71/100,Common,https://pokemon.tradingcarddex.com/database/Onix-71-100-Sandstorm-details
+Pikachu,72/100,Common,https://pokemon.tradingcarddex.com/database/Pikachu-72-100-Sandstorm-details
+Psyduck,73/100,Common,https://pokemon.tradingcarddex.com/database/Psyduck-73-100-Sandstorm-details
+Ralts,74/100,Common,https://pokemon.tradingcarddex.com/database/Ralts-74-100-Sandstorm-details
+Sandshrew,75/100,Common,https://pokemon.tradingcarddex.com/database/Sandshrew-75-100-Sandstorm-details
+Seedot,76/100,Common,https://pokemon.tradingcarddex.com/database/Seedot-76-100-Sandstorm-details
+Seedot,77/100,Common,https://pokemon.tradingcarddex.com/database/Seedot-77-100-Sandstorm-details
+Shroomish,78/100,Common,https://pokemon.tradingcarddex.com/database/Shroomish-78-100-Sandstorm-details
+Skitty,79/100,Common,https://pokemon.tradingcarddex.com/database/Skitty-79-100-Sandstorm-details
+Slakoth,80/100,Common,https://pokemon.tradingcarddex.com/database/Slakoth-80-100-Sandstorm-details
+Spearow,81/100,Common,https://pokemon.tradingcarddex.com/database/Spearow-81-100-Sandstorm-details
+Trapinch,82/100,Common,https://pokemon.tradingcarddex.com/database/Trapinch-82-100-Sandstorm-details
+Wailmer,83/100,Common,https://pokemon.tradingcarddex.com/database/Wailmer-83-100-Sandstorm-details
+Wingull,84/100,Common,https://pokemon.tradingcarddex.com/database/Wingull-84-100-Sandstorm-details
+Zigzagoon,85/100,Common,https://pokemon.tradingcarddex.com/database/Zigzagoon-85-100-Sandstorm-details
+Double Full Heal,86/100,Uncommon,https://pokemon.tradingcarddex.com/database/Double-Full-Heal-86-100-Sandstorm-details
+Lanette's Net Search,87/100,Uncommon,https://pokemon.tradingcarddex.com/database/Lanettes-Net-Search-87-100-Sandstorm-details
+Rare Candy,88/100,Uncommon,https://pokemon.tradingcarddex.com/database/Rare-Candy-88-100-Sandstorm-details
+Wally's Training,89/100,Uncommon,https://pokemon.tradingcarddex.com/database/Wallys-Training-89-100-Sandstorm-details
+Claw Fossil,90/100,Common,https://pokemon.tradingcarddex.com/database/Claw-Fossil-90-100-Sandstorm-details
+Mysterious Fossil,91/100,Common,https://pokemon.tradingcarddex.com/database/Mysterious-Fossil-91-100-Sandstorm-details
+Root Fossil,92/100,Common,https://pokemon.tradingcarddex.com/database/Root-Fossil-92-100-Sandstorm-details
+Multi Energy,93/100,Rare,https://pokemon.tradingcarddex.com/database/Multi-Energy-93-100-Sandstorm-details
+Aerodactyl ex,94/100,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Aerodactyl-ex-94-100-Sandstorm-details
+Aggron ex,95/100,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Aggron-ex-95-100-Sandstorm-details
+Gardevoir ex,96/100,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Gardevoir-ex-96-100-Sandstorm-details
+Kabutops ex,97/100,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Kabutops-ex-97-100-Sandstorm-details
+Raichu ex,98/100,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Raichu-ex-98-100-Sandstorm-details
+Typhlosion ex,99/100,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Typhlosion-ex-99-100-Sandstorm-details
+Wailord ex,100/100,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Wailord-ex-100-100-Sandstorm-details

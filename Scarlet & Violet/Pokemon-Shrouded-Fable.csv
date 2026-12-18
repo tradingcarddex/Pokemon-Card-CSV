@@ -1,100 +1,100 @@
-Name,Number,Rarity
-Joltik,1/64,Common
-Galvantula,2/64,Uncommon
-Rowlet,3/64,Common
-Dartrix,4/64,Common
-Decidueye,5/64,Uncommon
-Tapu Bulu,6/64,Rare
-Houndour,7/64,Common
-Houndoom,8/64,Common
-Iron Moth,9/64,Uncommon
-Horsea,10/64,Common
-Seadra,11/64,Common
-Kingdra ex,12/64,Double Rare
-Sneasel,13/64,Common
-Weavile,14/64,Uncommon
-Revavroom ex,15/64,Double Rare
-Drowzee,16/64,Common
-Hypno,17/64,Uncommon
-Duskull,18/64,Common
-Dusclops,19/64,Common
-Dusknoir,20/64,Rare
-Cresselia,21/64,Rare
-Sylveon,22/64,Uncommon
-Croagunk,23/64,Common
-Toxicroak,24/64,Common
-Bloodmoon Ursaluna,25/64,Rare
-Slither Wing,26/64,Uncommon
-Zubat,27/64,Common
-Golbat,28/64,Common
-Crobat,29/64,Uncommon
-Absol,30/64,Common
-Zorua,31/64,Common
-Zoroark,32/64,Rare
-Inkay,33/64,Common
-Malamar,34/64,Uncommon
-Yveltal,35/64,Uncommon
-Okidogi ex,36/64,Double Rare
-Munkidori ex,37/64,Double Rare
-Fezandipiti ex,38/64,Double Rare
-Pecharunt ex,39/64,Double Rare
-Genesect,40/64,Uncommon
-Cufant,41/64,Common
-Copperajah,42/64,Rare
-Varoom,43/64,Common
-Axew,44/64,Common
-Fraxure,45/64,Common
-Haxorus,46/64,Rare
-Kyurem,47/64,Uncommon
-Meowth,48/64,Common
-Persian,49/64,Common
-Eevee,50/64,Common
-Furfrou,51/64,Common
-Stufful,52/64,Common
-Bewear,53/64,Common
-Academy at Night,54/64,Uncommon
-Binding Mochi,55/64,Uncommon
-Cassiopeia,56/64,Uncommon
-Colress's Tenacity,57/64,Uncommon
-Dangerous Laser,58/64,ACE SPEC Rare
-Janine's Secret Art,59/64,Uncommon
-Neutralization Zone,60/64,ACE SPEC Rare
-Night Stretcher,61/64,Uncommon
-Poké Vital A,62/64,ACE SPEC Rare
-Powerglass,63/64,Uncommon
-Xerosic's Machinations,64/64,Uncommon
-Tapu Bulu,65/64,Illustration Rare
-Houndoom,66/64,Illustration Rare
-Horsea,67/64,Illustration Rare
-Duskull,68/64,Illustration Rare
-Dusclops,69/64,Illustration Rare
-Dusknoir,70/64,Illustration Rare
-Cresselia,71/64,Illustration Rare
-Munkidori,72/64,Illustration Rare
-Fezandipiti,73/64,Illustration Rare
-Okidogi,74/64,Illustration Rare
-Zorua,75/64,Illustration Rare
-Cufant,76/64,Illustration Rare
-Fraxure,77/64,Illustration Rare
-Persian,78/64,Illustration Rare
-Bewear,79/64,Illustration Rare
-Kingdra ex,80/64,Ultra Rare
-Revavroom ex,81/64,Ultra Rare
-Okidogi ex,82/64,Ultra Rare
-Munkidori ex,83/64,Ultra Rare
-Fezandipiti ex,84/64,Ultra Rare
-Pecharunt ex,85/64,Ultra Rare
-Cassiopeia,86/64,Ultra Rare
-Colress's Tenacity,87/64,Ultra Rare
-Janine's Secret Art,88/64,Ultra Rare
-Xerosic's Machinations,89/64,Ultra Rare
-Okidogi ex,90/64,Special Illustration Rare
-Munkidori ex,91/64,Special Illustration Rare
-Fezandipiti ex,92/64,Special Illustration Rare
-Pecharunt ex,93/64,Special Illustration Rare
-Cassiopeia,94/64,Special Illustration Rare
-Pecharunt ex,95/64,Hyper Rare
-Earthen Vessel,96/64,Hyper Rare
-Powerglass,97/64,Hyper Rare
-Basic Darkness Energy,98/64,Hyper Rare
-Basic Metal Energy,99/64,Hyper Rare
+Name,Number,Rarity,URL
+Joltik,1/64,Common,https://pokemon.tradingcarddex.com/database/Joltik-1-64-Shrouded-Fable-details
+Galvantula,2/64,Uncommon,https://pokemon.tradingcarddex.com/database/Galvantula-2-64-Shrouded-Fable-details
+Rowlet,3/64,Common,https://pokemon.tradingcarddex.com/database/Rowlet-3-64-Shrouded-Fable-details
+Dartrix,4/64,Common,https://pokemon.tradingcarddex.com/database/Dartrix-4-64-Shrouded-Fable-details
+Decidueye,5/64,Uncommon,https://pokemon.tradingcarddex.com/database/Decidueye-5-64-Shrouded-Fable-details
+Tapu Bulu,6/64,Rare,https://pokemon.tradingcarddex.com/database/Tapu-Bulu-6-64-Shrouded-Fable-details
+Houndour,7/64,Common,https://pokemon.tradingcarddex.com/database/Houndour-7-64-Shrouded-Fable-details
+Houndoom,8/64,Common,https://pokemon.tradingcarddex.com/database/Houndoom-8-64-Shrouded-Fable-details
+Iron Moth,9/64,Uncommon,https://pokemon.tradingcarddex.com/database/Iron-Moth-9-64-Shrouded-Fable-details
+Horsea,10/64,Common,https://pokemon.tradingcarddex.com/database/Horsea-10-64-Shrouded-Fable-details
+Seadra,11/64,Common,https://pokemon.tradingcarddex.com/database/Seadra-11-64-Shrouded-Fable-details
+Kingdra ex,12/64,Double Rare,https://pokemon.tradingcarddex.com/database/Kingdra-ex-12-64-Shrouded-Fable-details
+Sneasel,13/64,Common,https://pokemon.tradingcarddex.com/database/Sneasel-13-64-Shrouded-Fable-details
+Weavile,14/64,Uncommon,https://pokemon.tradingcarddex.com/database/Weavile-14-64-Shrouded-Fable-details
+Revavroom ex,15/64,Double Rare,https://pokemon.tradingcarddex.com/database/Revavroom-ex-15-64-Shrouded-Fable-details
+Drowzee,16/64,Common,https://pokemon.tradingcarddex.com/database/Drowzee-16-64-Shrouded-Fable-details
+Hypno,17/64,Uncommon,https://pokemon.tradingcarddex.com/database/Hypno-17-64-Shrouded-Fable-details
+Duskull,18/64,Common,https://pokemon.tradingcarddex.com/database/Duskull-18-64-Shrouded-Fable-details
+Dusclops,19/64,Common,https://pokemon.tradingcarddex.com/database/Dusclops-19-64-Shrouded-Fable-details
+Dusknoir,20/64,Rare,https://pokemon.tradingcarddex.com/database/Dusknoir-20-64-Shrouded-Fable-details
+Cresselia,21/64,Rare,https://pokemon.tradingcarddex.com/database/Cresselia-21-64-Shrouded-Fable-details
+Sylveon,22/64,Uncommon,https://pokemon.tradingcarddex.com/database/Sylveon-22-64-Shrouded-Fable-details
+Croagunk,23/64,Common,https://pokemon.tradingcarddex.com/database/Croagunk-23-64-Shrouded-Fable-details
+Toxicroak,24/64,Common,https://pokemon.tradingcarddex.com/database/Toxicroak-24-64-Shrouded-Fable-details
+Bloodmoon Ursaluna,25/64,Rare,https://pokemon.tradingcarddex.com/database/Bloodmoon-Ursaluna-25-64-Shrouded-Fable-details
+Slither Wing,26/64,Uncommon,https://pokemon.tradingcarddex.com/database/Slither-Wing-26-64-Shrouded-Fable-details
+Zubat,27/64,Common,https://pokemon.tradingcarddex.com/database/Zubat-27-64-Shrouded-Fable-details
+Golbat,28/64,Common,https://pokemon.tradingcarddex.com/database/Golbat-28-64-Shrouded-Fable-details
+Crobat,29/64,Uncommon,https://pokemon.tradingcarddex.com/database/Crobat-29-64-Shrouded-Fable-details
+Absol,30/64,Common,https://pokemon.tradingcarddex.com/database/Absol-30-64-Shrouded-Fable-details
+Zorua,31/64,Common,https://pokemon.tradingcarddex.com/database/Zorua-31-64-Shrouded-Fable-details
+Zoroark,32/64,Rare,https://pokemon.tradingcarddex.com/database/Zoroark-32-64-Shrouded-Fable-details
+Inkay,33/64,Common,https://pokemon.tradingcarddex.com/database/Inkay-33-64-Shrouded-Fable-details
+Malamar,34/64,Uncommon,https://pokemon.tradingcarddex.com/database/Malamar-34-64-Shrouded-Fable-details
+Yveltal,35/64,Uncommon,https://pokemon.tradingcarddex.com/database/Yveltal-35-64-Shrouded-Fable-details
+Okidogi ex,36/64,Double Rare,https://pokemon.tradingcarddex.com/database/Okidogi-ex-36-64-Shrouded-Fable-details
+Munkidori ex,37/64,Double Rare,https://pokemon.tradingcarddex.com/database/Munkidori-ex-37-64-Shrouded-Fable-details
+Fezandipiti ex,38/64,Double Rare,https://pokemon.tradingcarddex.com/database/Fezandipiti-ex-38-64-Shrouded-Fable-details
+Pecharunt ex,39/64,Double Rare,https://pokemon.tradingcarddex.com/database/Pecharunt-ex-39-64-Shrouded-Fable-details
+Genesect,40/64,Uncommon,https://pokemon.tradingcarddex.com/database/Genesect-40-64-Shrouded-Fable-details
+Cufant,41/64,Common,https://pokemon.tradingcarddex.com/database/Cufant-41-64-Shrouded-Fable-details
+Copperajah,42/64,Rare,https://pokemon.tradingcarddex.com/database/Copperajah-42-64-Shrouded-Fable-details
+Varoom,43/64,Common,https://pokemon.tradingcarddex.com/database/Varoom-43-64-Shrouded-Fable-details
+Axew,44/64,Common,https://pokemon.tradingcarddex.com/database/Axew-44-64-Shrouded-Fable-details
+Fraxure,45/64,Common,https://pokemon.tradingcarddex.com/database/Fraxure-45-64-Shrouded-Fable-details
+Haxorus,46/64,Rare,https://pokemon.tradingcarddex.com/database/Haxorus-46-64-Shrouded-Fable-details
+Kyurem,47/64,Uncommon,https://pokemon.tradingcarddex.com/database/Kyurem-47-64-Shrouded-Fable-details
+Meowth,48/64,Common,https://pokemon.tradingcarddex.com/database/Meowth-48-64-Shrouded-Fable-details
+Persian,49/64,Common,https://pokemon.tradingcarddex.com/database/Persian-49-64-Shrouded-Fable-details
+Eevee,50/64,Common,https://pokemon.tradingcarddex.com/database/Eevee-50-64-Shrouded-Fable-details
+Furfrou,51/64,Common,https://pokemon.tradingcarddex.com/database/Furfrou-51-64-Shrouded-Fable-details
+Stufful,52/64,Common,https://pokemon.tradingcarddex.com/database/Stufful-52-64-Shrouded-Fable-details
+Bewear,53/64,Common,https://pokemon.tradingcarddex.com/database/Bewear-53-64-Shrouded-Fable-details
+Academy at Night,54/64,Uncommon,https://pokemon.tradingcarddex.com/database/Academy-at-Night-54-64-Shrouded-Fable-details
+Binding Mochi,55/64,Uncommon,https://pokemon.tradingcarddex.com/database/Binding-Mochi-55-64-Shrouded-Fable-details
+Cassiopeia,56/64,Uncommon,https://pokemon.tradingcarddex.com/database/Cassiopeia-56-64-Shrouded-Fable-details
+Colress's Tenacity,57/64,Uncommon,https://pokemon.tradingcarddex.com/database/Colresss-Tenacity-57-64-Shrouded-Fable-details
+Dangerous Laser,58/64,ACE SPEC Rare,https://pokemon.tradingcarddex.com/database/Dangerous-Laser-58-64-Shrouded-Fable-details
+Janine's Secret Art,59/64,Uncommon,https://pokemon.tradingcarddex.com/database/Janines-Secret-Art-59-64-Shrouded-Fable-details
+Neutralization Zone,60/64,ACE SPEC Rare,https://pokemon.tradingcarddex.com/database/Neutralization-Zone-60-64-Shrouded-Fable-details
+Night Stretcher,61/64,Uncommon,https://pokemon.tradingcarddex.com/database/Night-Stretcher-61-64-Shrouded-Fable-details
+Poké Vital A,62/64,ACE SPEC Rare,https://pokemon.tradingcarddex.com/database/Pok-Vital-A-62-64-Shrouded-Fable-details
+Powerglass,63/64,Uncommon,https://pokemon.tradingcarddex.com/database/Powerglass-63-64-Shrouded-Fable-details
+Xerosic's Machinations,64/64,Uncommon,https://pokemon.tradingcarddex.com/database/Xerosics-Machinations-64-64-Shrouded-Fable-details
+Tapu Bulu,65/64,Illustration Rare,https://pokemon.tradingcarddex.com/database/Tapu-Bulu-65-64-Shrouded-Fable-details
+Houndoom,66/64,Illustration Rare,https://pokemon.tradingcarddex.com/database/Houndoom-66-64-Shrouded-Fable-details
+Horsea,67/64,Illustration Rare,https://pokemon.tradingcarddex.com/database/Horsea-67-64-Shrouded-Fable-details
+Duskull,68/64,Illustration Rare,https://pokemon.tradingcarddex.com/database/Duskull-68-64-Shrouded-Fable-details
+Dusclops,69/64,Illustration Rare,https://pokemon.tradingcarddex.com/database/Dusclops-69-64-Shrouded-Fable-details
+Dusknoir,70/64,Illustration Rare,https://pokemon.tradingcarddex.com/database/Dusknoir-70-64-Shrouded-Fable-details
+Cresselia,71/64,Illustration Rare,https://pokemon.tradingcarddex.com/database/Cresselia-71-64-Shrouded-Fable-details
+Munkidori,72/64,Illustration Rare,https://pokemon.tradingcarddex.com/database/Munkidori-72-64-Shrouded-Fable-details
+Fezandipiti,73/64,Illustration Rare,https://pokemon.tradingcarddex.com/database/Fezandipiti-73-64-Shrouded-Fable-details
+Okidogi,74/64,Illustration Rare,https://pokemon.tradingcarddex.com/database/Okidogi-74-64-Shrouded-Fable-details
+Zorua,75/64,Illustration Rare,https://pokemon.tradingcarddex.com/database/Zorua-75-64-Shrouded-Fable-details
+Cufant,76/64,Illustration Rare,https://pokemon.tradingcarddex.com/database/Cufant-76-64-Shrouded-Fable-details
+Fraxure,77/64,Illustration Rare,https://pokemon.tradingcarddex.com/database/Fraxure-77-64-Shrouded-Fable-details
+Persian,78/64,Illustration Rare,https://pokemon.tradingcarddex.com/database/Persian-78-64-Shrouded-Fable-details
+Bewear,79/64,Illustration Rare,https://pokemon.tradingcarddex.com/database/Bewear-79-64-Shrouded-Fable-details
+Kingdra ex,80/64,Ultra Rare,https://pokemon.tradingcarddex.com/database/Kingdra-ex-80-64-Shrouded-Fable-details
+Revavroom ex,81/64,Ultra Rare,https://pokemon.tradingcarddex.com/database/Revavroom-ex-81-64-Shrouded-Fable-details
+Okidogi ex,82/64,Ultra Rare,https://pokemon.tradingcarddex.com/database/Okidogi-ex-82-64-Shrouded-Fable-details
+Munkidori ex,83/64,Ultra Rare,https://pokemon.tradingcarddex.com/database/Munkidori-ex-83-64-Shrouded-Fable-details
+Fezandipiti ex,84/64,Ultra Rare,https://pokemon.tradingcarddex.com/database/Fezandipiti-ex-84-64-Shrouded-Fable-details
+Pecharunt ex,85/64,Ultra Rare,https://pokemon.tradingcarddex.com/database/Pecharunt-ex-85-64-Shrouded-Fable-details
+Cassiopeia,86/64,Ultra Rare,https://pokemon.tradingcarddex.com/database/Cassiopeia-86-64-Shrouded-Fable-details
+Colress's Tenacity,87/64,Ultra Rare,https://pokemon.tradingcarddex.com/database/Colresss-Tenacity-87-64-Shrouded-Fable-details
+Janine's Secret Art,88/64,Ultra Rare,https://pokemon.tradingcarddex.com/database/Janines-Secret-Art-88-64-Shrouded-Fable-details
+Xerosic's Machinations,89/64,Ultra Rare,https://pokemon.tradingcarddex.com/database/Xerosics-Machinations-89-64-Shrouded-Fable-details
+Okidogi ex,90/64,Special Illustration Rare,https://pokemon.tradingcarddex.com/database/Okidogi-ex-90-64-Shrouded-Fable-details
+Munkidori ex,91/64,Special Illustration Rare,https://pokemon.tradingcarddex.com/database/Munkidori-ex-91-64-Shrouded-Fable-details
+Fezandipiti ex,92/64,Special Illustration Rare,https://pokemon.tradingcarddex.com/database/Fezandipiti-ex-92-64-Shrouded-Fable-details
+Pecharunt ex,93/64,Special Illustration Rare,https://pokemon.tradingcarddex.com/database/Pecharunt-ex-93-64-Shrouded-Fable-details
+Cassiopeia,94/64,Special Illustration Rare,https://pokemon.tradingcarddex.com/database/Cassiopeia-94-64-Shrouded-Fable-details
+Pecharunt ex,95/64,Hyper Rare,https://pokemon.tradingcarddex.com/database/Pecharunt-ex-95-64-Shrouded-Fable-details
+Earthen Vessel,96/64,Hyper Rare,https://pokemon.tradingcarddex.com/database/Earthen-Vessel-96-64-Shrouded-Fable-details
+Powerglass,97/64,Hyper Rare,https://pokemon.tradingcarddex.com/database/Powerglass-97-64-Shrouded-Fable-details
+Basic Darkness Energy,98/64,Hyper Rare,https://pokemon.tradingcarddex.com/database/Basic-Darkness-Energy-98-64-Shrouded-Fable-details
+Basic Metal Energy,99/64,Hyper Rare,https://pokemon.tradingcarddex.com/database/Basic-Metal-Energy-99-64-Shrouded-Fable-details

@@ -1,94 +1,94 @@
-Name,Number,Rarity
-Aerodactyl,1/92,Rare Holo
-Aggron,2/92,Rare Holo
-Cradily,3/92,Rare Holo
-Delcatty,4/92,Rare Holo
-Gengar,5/92,Rare Holo
-Golem,6/92,Rare Holo
-Kabutops,7/92,Rare Holo
-Lapras,8/92,Rare Holo
-Machamp,9/92,Rare Holo
-Mew,10/92,Rare Holo
-Muk,11/92,Rare Holo
-Shiftry,12/92,Rare Holo
-Victreebel,13/92,Rare Holo
-Wailord,14/92,Rare Holo
-Absol,15/92,Rare
-Girafarig,16/92,Rare
-Gorebyss,17/92,Rare
-Huntail,18/92,Rare
-Lanturn,19/92,Rare
-Lunatone,20/92,Rare
-Magmar,21/92,Rare
-Magneton,22/92,Rare
-Omastar,23/92,Rare
-Pinsir,24/92,Rare
-Solrock,25/92,Rare
-Spinda,26/92,Rare
-Torkoal,27/92,Rare
-Wobbuffet,28/92,Rare
-Anorith,29/92,Uncommon
-Cascoon,30/92,Uncommon
-Dunsparce,31/92,Uncommon
-Electrode,32/92,Uncommon
-Furret,33/92,Uncommon
-Graveler,34/92,Uncommon
-Haunter,35/92,Uncommon
-Kabuto,36/92,Uncommon
-Kecleon,37/92,Uncommon
-Lairon,38/92,Uncommon
-Machoke,39/92,Uncommon
-Misdreavus,40/92,Uncommon
-Nuzleaf,41/92,Uncommon
-Roselia,42/92,Uncommon
-Sealeo,43/92,Uncommon
-Tangela,44/92,Uncommon
-Tentacruel,45/92,Uncommon
-Vibrava,46/92,Uncommon
-Weepinbell,47/92,Uncommon
-Aron,48/92,Common
-Bellsprout,49/92,Common
-Chinchou,50/92,Common
-Clamperl,51/92,Common
-Gastly,52/92,Common
-Geodude,53/92,Common
-Grimer,54/92,Common
-Growlithe,55/92,Common
-Lileep,56/92,Common
-Machop,57/92,Common
-Magby,58/92,Common
-Magnemite,59/92,Common
-Omanyte,60/92,Common
-Seedot,61/92,Common
-Sentret,62/92,Common
-Shuppet,63/92,Common
-Skitty,64/92,Common
-Spheal,65/92,Common
-Tentacool,66/92,Common
-Trapinch,67/92,Common
-Voltorb,68/92,Common
-Wailmer,69/92,Common
-Wurmple,70/92,Common
-Wynaut,71/92,Common
-Cursed Stone,72/92,Uncommon
-Fieldworker,73/92,Uncommon
-Full Flame,74/92,Uncommon
-Giant Stump,75/92,Uncommon
-Power Tree,76/92,Uncommon
-Strange Cave,77/92,Uncommon
-Claw Fossil,78/92,Common
-Mysterious Fossil,79/92,Common
-Root Fossil,80/92,Common
-Rainbow Energy,81/92,Rare
-React Energy,82/92,Uncommon
-Arcanine ex,83/92,Rare Holo EX
-Armaldo ex,84/92,Rare Holo EX
-Banette ex,85/92,Rare Holo EX
-Dustox ex,86/92,Rare Holo EX
-Flygon ex,87/92,Rare Holo EX
-Mew ex,88/92,Rare Holo EX
-Walrein ex,89/92,Rare Holo EX
-Regice ★,90/92,Rare Holo Star
-Regirock ★,91/92,Rare Holo Star
-Registeel ★,92/92,Rare Holo Star
-Pikachu δ,93/92,Rare Secret
+Name,Number,Rarity,URL
+Aerodactyl,1/92,Rare Holo,https://pokemon.tradingcarddex.com/database/Aerodactyl-1-92-Legend-Maker-details
+Aggron,2/92,Rare Holo,https://pokemon.tradingcarddex.com/database/Aggron-2-92-Legend-Maker-details
+Cradily,3/92,Rare Holo,https://pokemon.tradingcarddex.com/database/Cradily-3-92-Legend-Maker-details
+Delcatty,4/92,Rare Holo,https://pokemon.tradingcarddex.com/database/Delcatty-4-92-Legend-Maker-details
+Gengar,5/92,Rare Holo,https://pokemon.tradingcarddex.com/database/Gengar-5-92-Legend-Maker-details
+Golem,6/92,Rare Holo,https://pokemon.tradingcarddex.com/database/Golem-6-92-Legend-Maker-details
+Kabutops,7/92,Rare Holo,https://pokemon.tradingcarddex.com/database/Kabutops-7-92-Legend-Maker-details
+Lapras,8/92,Rare Holo,https://pokemon.tradingcarddex.com/database/Lapras-8-92-Legend-Maker-details
+Machamp,9/92,Rare Holo,https://pokemon.tradingcarddex.com/database/Machamp-9-92-Legend-Maker-details
+Mew,10/92,Rare Holo,https://pokemon.tradingcarddex.com/database/Mew-10-92-Legend-Maker-details
+Muk,11/92,Rare Holo,https://pokemon.tradingcarddex.com/database/Muk-11-92-Legend-Maker-details
+Shiftry,12/92,Rare Holo,https://pokemon.tradingcarddex.com/database/Shiftry-12-92-Legend-Maker-details
+Victreebel,13/92,Rare Holo,https://pokemon.tradingcarddex.com/database/Victreebel-13-92-Legend-Maker-details
+Wailord,14/92,Rare Holo,https://pokemon.tradingcarddex.com/database/Wailord-14-92-Legend-Maker-details
+Absol,15/92,Rare,https://pokemon.tradingcarddex.com/database/Absol-15-92-Legend-Maker-details
+Girafarig,16/92,Rare,https://pokemon.tradingcarddex.com/database/Girafarig-16-92-Legend-Maker-details
+Gorebyss,17/92,Rare,https://pokemon.tradingcarddex.com/database/Gorebyss-17-92-Legend-Maker-details
+Huntail,18/92,Rare,https://pokemon.tradingcarddex.com/database/Huntail-18-92-Legend-Maker-details
+Lanturn,19/92,Rare,https://pokemon.tradingcarddex.com/database/Lanturn-19-92-Legend-Maker-details
+Lunatone,20/92,Rare,https://pokemon.tradingcarddex.com/database/Lunatone-20-92-Legend-Maker-details
+Magmar,21/92,Rare,https://pokemon.tradingcarddex.com/database/Magmar-21-92-Legend-Maker-details
+Magneton,22/92,Rare,https://pokemon.tradingcarddex.com/database/Magneton-22-92-Legend-Maker-details
+Omastar,23/92,Rare,https://pokemon.tradingcarddex.com/database/Omastar-23-92-Legend-Maker-details
+Pinsir,24/92,Rare,https://pokemon.tradingcarddex.com/database/Pinsir-24-92-Legend-Maker-details
+Solrock,25/92,Rare,https://pokemon.tradingcarddex.com/database/Solrock-25-92-Legend-Maker-details
+Spinda,26/92,Rare,https://pokemon.tradingcarddex.com/database/Spinda-26-92-Legend-Maker-details
+Torkoal,27/92,Rare,https://pokemon.tradingcarddex.com/database/Torkoal-27-92-Legend-Maker-details
+Wobbuffet,28/92,Rare,https://pokemon.tradingcarddex.com/database/Wobbuffet-28-92-Legend-Maker-details
+Anorith,29/92,Uncommon,https://pokemon.tradingcarddex.com/database/Anorith-29-92-Legend-Maker-details
+Cascoon,30/92,Uncommon,https://pokemon.tradingcarddex.com/database/Cascoon-30-92-Legend-Maker-details
+Dunsparce,31/92,Uncommon,https://pokemon.tradingcarddex.com/database/Dunsparce-31-92-Legend-Maker-details
+Electrode,32/92,Uncommon,https://pokemon.tradingcarddex.com/database/Electrode-32-92-Legend-Maker-details
+Furret,33/92,Uncommon,https://pokemon.tradingcarddex.com/database/Furret-33-92-Legend-Maker-details
+Graveler,34/92,Uncommon,https://pokemon.tradingcarddex.com/database/Graveler-34-92-Legend-Maker-details
+Haunter,35/92,Uncommon,https://pokemon.tradingcarddex.com/database/Haunter-35-92-Legend-Maker-details
+Kabuto,36/92,Uncommon,https://pokemon.tradingcarddex.com/database/Kabuto-36-92-Legend-Maker-details
+Kecleon,37/92,Uncommon,https://pokemon.tradingcarddex.com/database/Kecleon-37-92-Legend-Maker-details
+Lairon,38/92,Uncommon,https://pokemon.tradingcarddex.com/database/Lairon-38-92-Legend-Maker-details
+Machoke,39/92,Uncommon,https://pokemon.tradingcarddex.com/database/Machoke-39-92-Legend-Maker-details
+Misdreavus,40/92,Uncommon,https://pokemon.tradingcarddex.com/database/Misdreavus-40-92-Legend-Maker-details
+Nuzleaf,41/92,Uncommon,https://pokemon.tradingcarddex.com/database/Nuzleaf-41-92-Legend-Maker-details
+Roselia,42/92,Uncommon,https://pokemon.tradingcarddex.com/database/Roselia-42-92-Legend-Maker-details
+Sealeo,43/92,Uncommon,https://pokemon.tradingcarddex.com/database/Sealeo-43-92-Legend-Maker-details
+Tangela,44/92,Uncommon,https://pokemon.tradingcarddex.com/database/Tangela-44-92-Legend-Maker-details
+Tentacruel,45/92,Uncommon,https://pokemon.tradingcarddex.com/database/Tentacruel-45-92-Legend-Maker-details
+Vibrava,46/92,Uncommon,https://pokemon.tradingcarddex.com/database/Vibrava-46-92-Legend-Maker-details
+Weepinbell,47/92,Uncommon,https://pokemon.tradingcarddex.com/database/Weepinbell-47-92-Legend-Maker-details
+Aron,48/92,Common,https://pokemon.tradingcarddex.com/database/Aron-48-92-Legend-Maker-details
+Bellsprout,49/92,Common,https://pokemon.tradingcarddex.com/database/Bellsprout-49-92-Legend-Maker-details
+Chinchou,50/92,Common,https://pokemon.tradingcarddex.com/database/Chinchou-50-92-Legend-Maker-details
+Clamperl,51/92,Common,https://pokemon.tradingcarddex.com/database/Clamperl-51-92-Legend-Maker-details
+Gastly,52/92,Common,https://pokemon.tradingcarddex.com/database/Gastly-52-92-Legend-Maker-details
+Geodude,53/92,Common,https://pokemon.tradingcarddex.com/database/Geodude-53-92-Legend-Maker-details
+Grimer,54/92,Common,https://pokemon.tradingcarddex.com/database/Grimer-54-92-Legend-Maker-details
+Growlithe,55/92,Common,https://pokemon.tradingcarddex.com/database/Growlithe-55-92-Legend-Maker-details
+Lileep,56/92,Common,https://pokemon.tradingcarddex.com/database/Lileep-56-92-Legend-Maker-details
+Machop,57/92,Common,https://pokemon.tradingcarddex.com/database/Machop-57-92-Legend-Maker-details
+Magby,58/92,Common,https://pokemon.tradingcarddex.com/database/Magby-58-92-Legend-Maker-details
+Magnemite,59/92,Common,https://pokemon.tradingcarddex.com/database/Magnemite-59-92-Legend-Maker-details
+Omanyte,60/92,Common,https://pokemon.tradingcarddex.com/database/Omanyte-60-92-Legend-Maker-details
+Seedot,61/92,Common,https://pokemon.tradingcarddex.com/database/Seedot-61-92-Legend-Maker-details
+Sentret,62/92,Common,https://pokemon.tradingcarddex.com/database/Sentret-62-92-Legend-Maker-details
+Shuppet,63/92,Common,https://pokemon.tradingcarddex.com/database/Shuppet-63-92-Legend-Maker-details
+Skitty,64/92,Common,https://pokemon.tradingcarddex.com/database/Skitty-64-92-Legend-Maker-details
+Spheal,65/92,Common,https://pokemon.tradingcarddex.com/database/Spheal-65-92-Legend-Maker-details
+Tentacool,66/92,Common,https://pokemon.tradingcarddex.com/database/Tentacool-66-92-Legend-Maker-details
+Trapinch,67/92,Common,https://pokemon.tradingcarddex.com/database/Trapinch-67-92-Legend-Maker-details
+Voltorb,68/92,Common,https://pokemon.tradingcarddex.com/database/Voltorb-68-92-Legend-Maker-details
+Wailmer,69/92,Common,https://pokemon.tradingcarddex.com/database/Wailmer-69-92-Legend-Maker-details
+Wurmple,70/92,Common,https://pokemon.tradingcarddex.com/database/Wurmple-70-92-Legend-Maker-details
+Wynaut,71/92,Common,https://pokemon.tradingcarddex.com/database/Wynaut-71-92-Legend-Maker-details
+Cursed Stone,72/92,Uncommon,https://pokemon.tradingcarddex.com/database/Cursed-Stone-72-92-Legend-Maker-details
+Fieldworker,73/92,Uncommon,https://pokemon.tradingcarddex.com/database/Fieldworker-73-92-Legend-Maker-details
+Full Flame,74/92,Uncommon,https://pokemon.tradingcarddex.com/database/Full-Flame-74-92-Legend-Maker-details
+Giant Stump,75/92,Uncommon,https://pokemon.tradingcarddex.com/database/Giant-Stump-75-92-Legend-Maker-details
+Power Tree,76/92,Uncommon,https://pokemon.tradingcarddex.com/database/Power-Tree-76-92-Legend-Maker-details
+Strange Cave,77/92,Uncommon,https://pokemon.tradingcarddex.com/database/Strange-Cave-77-92-Legend-Maker-details
+Claw Fossil,78/92,Common,https://pokemon.tradingcarddex.com/database/Claw-Fossil-78-92-Legend-Maker-details
+Mysterious Fossil,79/92,Common,https://pokemon.tradingcarddex.com/database/Mysterious-Fossil-79-92-Legend-Maker-details
+Root Fossil,80/92,Common,https://pokemon.tradingcarddex.com/database/Root-Fossil-80-92-Legend-Maker-details
+Rainbow Energy,81/92,Rare,https://pokemon.tradingcarddex.com/database/Rainbow-Energy-81-92-Legend-Maker-details
+React Energy,82/92,Uncommon,https://pokemon.tradingcarddex.com/database/React-Energy-82-92-Legend-Maker-details
+Arcanine ex,83/92,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Arcanine-ex-83-92-Legend-Maker-details
+Armaldo ex,84/92,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Armaldo-ex-84-92-Legend-Maker-details
+Banette ex,85/92,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Banette-ex-85-92-Legend-Maker-details
+Dustox ex,86/92,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Dustox-ex-86-92-Legend-Maker-details
+Flygon ex,87/92,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Flygon-ex-87-92-Legend-Maker-details
+Mew ex,88/92,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Mew-ex-88-92-Legend-Maker-details
+Walrein ex,89/92,Rare Holo EX,https://pokemon.tradingcarddex.com/database/Walrein-ex-89-92-Legend-Maker-details
+Regice ★,90/92,Rare Holo Star,https://pokemon.tradingcarddex.com/database/Regice-90-92-Legend-Maker-details
+Regirock ★,91/92,Rare Holo Star,https://pokemon.tradingcarddex.com/database/Regirock-91-92-Legend-Maker-details
+Registeel ★,92/92,Rare Holo Star,https://pokemon.tradingcarddex.com/database/Registeel-92-92-Legend-Maker-details
+Pikachu δ,93/92,Rare Secret,https://pokemon.tradingcarddex.com/database/Pikachu-93-92-Legend-Maker-details

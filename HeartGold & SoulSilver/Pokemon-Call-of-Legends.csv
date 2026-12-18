@@ -1,107 +1,107 @@
-Name,Number,Rarity
-Clefable,1/95,Rare Holo
-Deoxys,SL1/95,Rare Holo
-Deoxys,2/95,Rare Holo
-Dialga,SL2/95,Rare Holo
-Dialga,3/95,Rare Holo
-Entei,SL3/95,Rare Holo
-Espeon,4/95,Rare Holo
-Groudon,SL4/95,Rare Holo
-Forretress,5/95,Rare Holo
-Ho-Oh,SL5/95,Rare Holo
-Groudon,6/95,Rare Holo
-Kyogre,SL6/95,Rare Holo
-Gyarados,7/95,Rare Holo
-Lugia,SL7/95,Rare Holo
-Hitmontop,8/95,Rare Holo
-Palkia,SL8/95,Rare Holo
-Ho-Oh,9/95,Rare Holo
-Raikou,SL9/95,Rare Holo
-Houndoom,10/95,Rare Holo
-Rayquaza,SL10/95,Rare Holo
-Jirachi,11/95,Rare Holo
-Suicune,SL11/95,Rare Holo
-Kyogre,12/95,Rare Holo
-Leafeon,13/95,Rare Holo
-Lucario,14/95,Rare Holo
-Lugia,15/95,Rare Holo
-Magmortar,16/95,Rare Holo
-Ninetales,17/95,Rare Holo
-Pachirisu,18/95,Rare Holo
-Palkia,19/95,Rare Holo
-Rayquaza,20/95,Rare Holo
-Smeargle,21/95,Rare Holo
-Umbreon,22/95,Rare Holo
-Ampharos,23/95,Rare
-Cleffa,24/95,Rare
-Feraligatr,25/95,Rare
-Granbull,26/95,Rare
-Meganium,27/95,Rare
-Mismagius,28/95,Rare
-Mr. Mime,29/95,Rare
-Pidgeot,30/95,Rare
-Skarmory,31/95,Rare
-Slowking,32/95,Rare
-Snorlax,33/95,Rare
-Tangrowth,34/95,Rare
-Typhlosion,35/95,Rare
-Tyrogue,36/95,Rare
-Ursaring,37/95,Rare
-Weezing,38/95,Rare
-Zangoose,39/95,Rare
-Bayleef,40/95,Uncommon
-Croconaw,41/95,Uncommon
-Donphan,42/95,Uncommon
-Flaaffy,43/95,Uncommon
-Flareon,44/95,Uncommon
-Jolteon,45/95,Uncommon
-Magby,46/95,Uncommon
-Mime Jr.,47/95,Uncommon
-Pidgeotto,48/95,Uncommon
-Quilava,49/95,Uncommon
-Riolu,50/95,Uncommon
-Seviper,51/95,Uncommon
-Vaporeon,52/95,Uncommon
-Chikorita,53/95,Common
-Clefairy,54/95,Common
-Cyndaquil,55/95,Common
-Eevee,56/95,Common
-Hitmonchan,57/95,Common
-Hitmonlee,58/95,Common
-Houndour,59/95,Common
-Koffing,60/95,Common
-Magikarp,61/95,Common
-Magmar,62/95,Common
-Mareep,63/95,Common
-Mawile,64/95,Common
-Misdreavus,65/95,Common
-Phanpy,66/95,Common
-Pidgey,67/95,Common
-Pineco,68/95,Common
-Relicanth,69/95,Common
-Slowpoke,70/95,Common
-Snubbull,71/95,Common
-Tangela,72/95,Common
-Teddiursa,73/95,Common
-Totodile,74/95,Common
-Vulpix,75/95,Common
-Cheerleader's Cheer,76/95,Uncommon
-Copycat,77/95,Uncommon
-Dual Ball,78/95,Uncommon
-Interviewer's Questions,79/95,Uncommon
-Lost Remover,80/95,Uncommon
-Lost World,81/95,Uncommon
-Professor Elm's Training Method,82/95,Uncommon
-Professor Oak's New Theory,83/95,Uncommon
-Research Record,84/95,Uncommon
-Sage's Training,85/95,Uncommon
-Darkness Energy,86/95,Uncommon
-Metal Energy,87/95,Uncommon
-Grass Energy,88/95,Common
-Fire Energy,89/95,Common
-Water Energy,90/95,Common
-Lightning Energy,91/95,Common
-Psychic Energy,92/95,Common
-Fighting Energy,93/95,Common
-Darkness Energy,94/95,Common
-Metal Energy,95/95,Common
+Name,Number,Rarity,URL
+Clefable,1/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Clefable-1-95-Call-of-Legends-details
+Deoxys,SL1/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Deoxys-SL1-95-Call-of-Legends-details
+Deoxys,2/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Deoxys-2-95-Call-of-Legends-details
+Dialga,SL2/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Dialga-SL2-95-Call-of-Legends-details
+Dialga,3/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Dialga-3-95-Call-of-Legends-details
+Entei,SL3/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Entei-SL3-95-Call-of-Legends-details
+Espeon,4/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Espeon-4-95-Call-of-Legends-details
+Groudon,SL4/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Groudon-SL4-95-Call-of-Legends-details
+Forretress,5/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Forretress-5-95-Call-of-Legends-details
+Ho-Oh,SL5/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Ho-Oh-SL5-95-Call-of-Legends-details
+Groudon,6/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Groudon-6-95-Call-of-Legends-details
+Kyogre,SL6/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Kyogre-SL6-95-Call-of-Legends-details
+Gyarados,7/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Gyarados-7-95-Call-of-Legends-details
+Lugia,SL7/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Lugia-SL7-95-Call-of-Legends-details
+Hitmontop,8/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Hitmontop-8-95-Call-of-Legends-details
+Palkia,SL8/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Palkia-SL8-95-Call-of-Legends-details
+Ho-Oh,9/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Ho-Oh-9-95-Call-of-Legends-details
+Raikou,SL9/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Raikou-SL9-95-Call-of-Legends-details
+Houndoom,10/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Houndoom-10-95-Call-of-Legends-details
+Rayquaza,SL10/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Rayquaza-SL10-95-Call-of-Legends-details
+Jirachi,11/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Jirachi-11-95-Call-of-Legends-details
+Suicune,SL11/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Suicune-SL11-95-Call-of-Legends-details
+Kyogre,12/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Kyogre-12-95-Call-of-Legends-details
+Leafeon,13/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Leafeon-13-95-Call-of-Legends-details
+Lucario,14/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Lucario-14-95-Call-of-Legends-details
+Lugia,15/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Lugia-15-95-Call-of-Legends-details
+Magmortar,16/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Magmortar-16-95-Call-of-Legends-details
+Ninetales,17/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Ninetales-17-95-Call-of-Legends-details
+Pachirisu,18/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Pachirisu-18-95-Call-of-Legends-details
+Palkia,19/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Palkia-19-95-Call-of-Legends-details
+Rayquaza,20/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Rayquaza-20-95-Call-of-Legends-details
+Smeargle,21/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Smeargle-21-95-Call-of-Legends-details
+Umbreon,22/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Umbreon-22-95-Call-of-Legends-details
+Ampharos,23/95,Rare,https://pokemon.tradingcarddex.com/database/Ampharos-23-95-Call-of-Legends-details
+Cleffa,24/95,Rare,https://pokemon.tradingcarddex.com/database/Cleffa-24-95-Call-of-Legends-details
+Feraligatr,25/95,Rare,https://pokemon.tradingcarddex.com/database/Feraligatr-25-95-Call-of-Legends-details
+Granbull,26/95,Rare,https://pokemon.tradingcarddex.com/database/Granbull-26-95-Call-of-Legends-details
+Meganium,27/95,Rare,https://pokemon.tradingcarddex.com/database/Meganium-27-95-Call-of-Legends-details
+Mismagius,28/95,Rare,https://pokemon.tradingcarddex.com/database/Mismagius-28-95-Call-of-Legends-details
+Mr. Mime,29/95,Rare,https://pokemon.tradingcarddex.com/database/Mr-Mime-29-95-Call-of-Legends-details
+Pidgeot,30/95,Rare,https://pokemon.tradingcarddex.com/database/Pidgeot-30-95-Call-of-Legends-details
+Skarmory,31/95,Rare,https://pokemon.tradingcarddex.com/database/Skarmory-31-95-Call-of-Legends-details
+Slowking,32/95,Rare,https://pokemon.tradingcarddex.com/database/Slowking-32-95-Call-of-Legends-details
+Snorlax,33/95,Rare,https://pokemon.tradingcarddex.com/database/Snorlax-33-95-Call-of-Legends-details
+Tangrowth,34/95,Rare,https://pokemon.tradingcarddex.com/database/Tangrowth-34-95-Call-of-Legends-details
+Typhlosion,35/95,Rare,https://pokemon.tradingcarddex.com/database/Typhlosion-35-95-Call-of-Legends-details
+Tyrogue,36/95,Rare,https://pokemon.tradingcarddex.com/database/Tyrogue-36-95-Call-of-Legends-details
+Ursaring,37/95,Rare,https://pokemon.tradingcarddex.com/database/Ursaring-37-95-Call-of-Legends-details
+Weezing,38/95,Rare,https://pokemon.tradingcarddex.com/database/Weezing-38-95-Call-of-Legends-details
+Zangoose,39/95,Rare,https://pokemon.tradingcarddex.com/database/Zangoose-39-95-Call-of-Legends-details
+Bayleef,40/95,Uncommon,https://pokemon.tradingcarddex.com/database/Bayleef-40-95-Call-of-Legends-details
+Croconaw,41/95,Uncommon,https://pokemon.tradingcarddex.com/database/Croconaw-41-95-Call-of-Legends-details
+Donphan,42/95,Uncommon,https://pokemon.tradingcarddex.com/database/Donphan-42-95-Call-of-Legends-details
+Flaaffy,43/95,Uncommon,https://pokemon.tradingcarddex.com/database/Flaaffy-43-95-Call-of-Legends-details
+Flareon,44/95,Uncommon,https://pokemon.tradingcarddex.com/database/Flareon-44-95-Call-of-Legends-details
+Jolteon,45/95,Uncommon,https://pokemon.tradingcarddex.com/database/Jolteon-45-95-Call-of-Legends-details
+Magby,46/95,Uncommon,https://pokemon.tradingcarddex.com/database/Magby-46-95-Call-of-Legends-details
+Mime Jr.,47/95,Uncommon,https://pokemon.tradingcarddex.com/database/Mime-Jr-47-95-Call-of-Legends-details
+Pidgeotto,48/95,Uncommon,https://pokemon.tradingcarddex.com/database/Pidgeotto-48-95-Call-of-Legends-details
+Quilava,49/95,Uncommon,https://pokemon.tradingcarddex.com/database/Quilava-49-95-Call-of-Legends-details
+Riolu,50/95,Uncommon,https://pokemon.tradingcarddex.com/database/Riolu-50-95-Call-of-Legends-details
+Seviper,51/95,Uncommon,https://pokemon.tradingcarddex.com/database/Seviper-51-95-Call-of-Legends-details
+Vaporeon,52/95,Uncommon,https://pokemon.tradingcarddex.com/database/Vaporeon-52-95-Call-of-Legends-details
+Chikorita,53/95,Common,https://pokemon.tradingcarddex.com/database/Chikorita-53-95-Call-of-Legends-details
+Clefairy,54/95,Common,https://pokemon.tradingcarddex.com/database/Clefairy-54-95-Call-of-Legends-details
+Cyndaquil,55/95,Common,https://pokemon.tradingcarddex.com/database/Cyndaquil-55-95-Call-of-Legends-details
+Eevee,56/95,Common,https://pokemon.tradingcarddex.com/database/Eevee-56-95-Call-of-Legends-details
+Hitmonchan,57/95,Common,https://pokemon.tradingcarddex.com/database/Hitmonchan-57-95-Call-of-Legends-details
+Hitmonlee,58/95,Common,https://pokemon.tradingcarddex.com/database/Hitmonlee-58-95-Call-of-Legends-details
+Houndour,59/95,Common,https://pokemon.tradingcarddex.com/database/Houndour-59-95-Call-of-Legends-details
+Koffing,60/95,Common,https://pokemon.tradingcarddex.com/database/Koffing-60-95-Call-of-Legends-details
+Magikarp,61/95,Common,https://pokemon.tradingcarddex.com/database/Magikarp-61-95-Call-of-Legends-details
+Magmar,62/95,Common,https://pokemon.tradingcarddex.com/database/Magmar-62-95-Call-of-Legends-details
+Mareep,63/95,Common,https://pokemon.tradingcarddex.com/database/Mareep-63-95-Call-of-Legends-details
+Mawile,64/95,Common,https://pokemon.tradingcarddex.com/database/Mawile-64-95-Call-of-Legends-details
+Misdreavus,65/95,Common,https://pokemon.tradingcarddex.com/database/Misdreavus-65-95-Call-of-Legends-details
+Phanpy,66/95,Common,https://pokemon.tradingcarddex.com/database/Phanpy-66-95-Call-of-Legends-details
+Pidgey,67/95,Common,https://pokemon.tradingcarddex.com/database/Pidgey-67-95-Call-of-Legends-details
+Pineco,68/95,Common,https://pokemon.tradingcarddex.com/database/Pineco-68-95-Call-of-Legends-details
+Relicanth,69/95,Common,https://pokemon.tradingcarddex.com/database/Relicanth-69-95-Call-of-Legends-details
+Slowpoke,70/95,Common,https://pokemon.tradingcarddex.com/database/Slowpoke-70-95-Call-of-Legends-details
+Snubbull,71/95,Common,https://pokemon.tradingcarddex.com/database/Snubbull-71-95-Call-of-Legends-details
+Tangela,72/95,Common,https://pokemon.tradingcarddex.com/database/Tangela-72-95-Call-of-Legends-details
+Teddiursa,73/95,Common,https://pokemon.tradingcarddex.com/database/Teddiursa-73-95-Call-of-Legends-details
+Totodile,74/95,Common,https://pokemon.tradingcarddex.com/database/Totodile-74-95-Call-of-Legends-details
+Vulpix,75/95,Common,https://pokemon.tradingcarddex.com/database/Vulpix-75-95-Call-of-Legends-details
+Cheerleader's Cheer,76/95,Uncommon,https://pokemon.tradingcarddex.com/database/Cheerleaders-Cheer-76-95-Call-of-Legends-details
+Copycat,77/95,Uncommon,https://pokemon.tradingcarddex.com/database/Copycat-77-95-Call-of-Legends-details
+Dual Ball,78/95,Uncommon,https://pokemon.tradingcarddex.com/database/Dual-Ball-78-95-Call-of-Legends-details
+Interviewer's Questions,79/95,Uncommon,https://pokemon.tradingcarddex.com/database/Interviewers-Questions-79-95-Call-of-Legends-details
+Lost Remover,80/95,Uncommon,https://pokemon.tradingcarddex.com/database/Lost-Remover-80-95-Call-of-Legends-details
+Lost World,81/95,Uncommon,https://pokemon.tradingcarddex.com/database/Lost-World-81-95-Call-of-Legends-details
+Professor Elm's Training Method,82/95,Uncommon,https://pokemon.tradingcarddex.com/database/Professor-Elms-Training-Method-82-95-Call-of-Legends-details
+Professor Oak's New Theory,83/95,Uncommon,https://pokemon.tradingcarddex.com/database/Professor-Oaks-New-Theory-83-95-Call-of-Legends-details
+Research Record,84/95,Uncommon,https://pokemon.tradingcarddex.com/database/Research-Record-84-95-Call-of-Legends-details
+Sage's Training,85/95,Uncommon,https://pokemon.tradingcarddex.com/database/Sages-Training-85-95-Call-of-Legends-details
+Darkness Energy,86/95,Uncommon,https://pokemon.tradingcarddex.com/database/Darkness-Energy-86-95-Call-of-Legends-details
+Metal Energy,87/95,Uncommon,https://pokemon.tradingcarddex.com/database/Metal-Energy-87-95-Call-of-Legends-details
+Grass Energy,88/95,Common,https://pokemon.tradingcarddex.com/database/Grass-Energy-88-95-Call-of-Legends-details
+Fire Energy,89/95,Common,https://pokemon.tradingcarddex.com/database/Fire-Energy-89-95-Call-of-Legends-details
+Water Energy,90/95,Common,https://pokemon.tradingcarddex.com/database/Water-Energy-90-95-Call-of-Legends-details
+Lightning Energy,91/95,Common,https://pokemon.tradingcarddex.com/database/Lightning-Energy-91-95-Call-of-Legends-details
+Psychic Energy,92/95,Common,https://pokemon.tradingcarddex.com/database/Psychic-Energy-92-95-Call-of-Legends-details
+Fighting Energy,93/95,Common,https://pokemon.tradingcarddex.com/database/Fighting-Energy-93-95-Call-of-Legends-details
+Darkness Energy,94/95,Common,https://pokemon.tradingcarddex.com/database/Darkness-Energy-94-95-Call-of-Legends-details
+Metal Energy,95/95,Common,https://pokemon.tradingcarddex.com/database/Metal-Energy-95-95-Call-of-Legends-details

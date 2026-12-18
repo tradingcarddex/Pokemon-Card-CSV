@@ -1,18 +1,18 @@
-Name,Number,Rarity
-Blastoise,1/17,Rare
-Flareon,2/17,Rare
-Jolteon,3/17,Rare
-Minun,4/17,Rare
-Plusle,5/17,Rare
-Vaporeon,6/17,Rare
-Combusken,7/17,Uncommon
-Donphan,8/17,Uncommon
-Forretress,9/17,Uncommon
-High Pressure System,10/17,Uncommon
-Low Pressure System,11/17,Uncommon
-Ditto,12/17,Common
-Eevee,13/17,Common
-Ivysaur,14/17,Common
-Marshtomp,15/17,Common
-Pichu Bros.,16/17,Common
-Ho-Oh ex,17/17,Rare
+Name,Number,Rarity,URL
+Blastoise,1/17,Rare,https://pokemon.tradingcarddex.com/database/Blastoise-1-17-POP-Series-3-details
+Flareon,2/17,Rare,https://pokemon.tradingcarddex.com/database/Flareon-2-17-POP-Series-3-details
+Jolteon,3/17,Rare,https://pokemon.tradingcarddex.com/database/Jolteon-3-17-POP-Series-3-details
+Minun,4/17,Rare,https://pokemon.tradingcarddex.com/database/Minun-4-17-POP-Series-3-details
+Plusle,5/17,Rare,https://pokemon.tradingcarddex.com/database/Plusle-5-17-POP-Series-3-details
+Vaporeon,6/17,Rare,https://pokemon.tradingcarddex.com/database/Vaporeon-6-17-POP-Series-3-details
+Combusken,7/17,Uncommon,https://pokemon.tradingcarddex.com/database/Combusken-7-17-POP-Series-3-details
+Donphan,8/17,Uncommon,https://pokemon.tradingcarddex.com/database/Donphan-8-17-POP-Series-3-details
+Forretress,9/17,Uncommon,https://pokemon.tradingcarddex.com/database/Forretress-9-17-POP-Series-3-details
+High Pressure System,10/17,Uncommon,https://pokemon.tradingcarddex.com/database/High-Pressure-System-10-17-POP-Series-3-details
+Low Pressure System,11/17,Uncommon,https://pokemon.tradingcarddex.com/database/Low-Pressure-System-11-17-POP-Series-3-details
+Ditto,12/17,Common,https://pokemon.tradingcarddex.com/database/Ditto-12-17-POP-Series-3-details
+Eevee,13/17,Common,https://pokemon.tradingcarddex.com/database/Eevee-13-17-POP-Series-3-details
+Ivysaur,14/17,Common,https://pokemon.tradingcarddex.com/database/Ivysaur-14-17-POP-Series-3-details
+Marshtomp,15/17,Common,https://pokemon.tradingcarddex.com/database/Marshtomp-15-17-POP-Series-3-details
+Pichu Bros.,16/17,Common,https://pokemon.tradingcarddex.com/database/Pichu-Bros-16-17-POP-Series-3-details
+Ho-Oh ex,17/17,Rare,https://pokemon.tradingcarddex.com/database/Ho-Oh-ex-17-17-POP-Series-3-details

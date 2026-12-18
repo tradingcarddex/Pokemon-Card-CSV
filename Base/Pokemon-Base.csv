@@ -1,103 +1,103 @@
-Name,Number,Rarity
-Alakazam,1/102,Rare Holo
-Blastoise,2/102,Rare Holo
-Chansey,3/102,Rare Holo
-Charizard,4/102,Rare Holo
-Clefairy,5/102,Rare Holo
-Gyarados,6/102,Rare Holo
-Hitmonchan,7/102,Rare Holo
-Machamp,8/102,Rare Holo
-Magneton,9/102,Rare Holo
-Mewtwo,10/102,Rare Holo
-Nidoking,11/102,Rare Holo
-Ninetales,12/102,Rare Holo
-Poliwrath,13/102,Rare Holo
-Raichu,14/102,Rare Holo
-Venusaur,15/102,Rare Holo
-Zapdos,16/102,Rare Holo
-Beedrill,17/102,Rare
-Dragonair,18/102,Rare
-Dugtrio,19/102,Rare
-Electabuzz,20/102,Rare
-Electrode,21/102,Rare
-Pidgeotto,22/102,Rare
-Arcanine,23/102,Uncommon
-Charmeleon,24/102,Uncommon
-Dewgong,25/102,Uncommon
-Dratini,26/102,Uncommon
-Farfetch'd,27/102,Uncommon
-Growlithe,28/102,Uncommon
-Haunter,29/102,Uncommon
-Ivysaur,30/102,Uncommon
-Jynx,31/102,Uncommon
-Kadabra,32/102,Uncommon
-Kakuna,33/102,Uncommon
-Machoke,34/102,Uncommon
-Magikarp,35/102,Uncommon
-Magmar,36/102,Uncommon
-Nidorino,37/102,Uncommon
-Poliwhirl,38/102,Uncommon
-Porygon,39/102,Uncommon
-Raticate,40/102,Uncommon
-Seel,41/102,Uncommon
-Wartortle,42/102,Uncommon
-Abra,43/102,Common
-Bulbasaur,44/102,Common
-Caterpie,45/102,Common
-Charmander,46/102,Common
-Diglett,47/102,Common
-Doduo,48/102,Common
-Drowzee,49/102,Common
-Gastly,50/102,Common
-Koffing,51/102,Common
-Machop,52/102,Common
-Magnemite,53/102,Common
-Metapod,54/102,Common
-Nidoran ♂,55/102,Common
-Onix,56/102,Common
-Pidgey,57/102,Common
-Pikachu,58/102,Common
-Poliwag,59/102,Common
-Ponyta,60/102,Common
-Rattata,61/102,Common
-Sandshrew,62/102,Common
-Squirtle,63/102,Common
-Starmie,64/102,Common
-Staryu,65/102,Common
-Tangela,66/102,Common
-Voltorb,67/102,Common
-Vulpix,68/102,Common
-Weedle,69/102,Common
-Clefairy Doll,70/102,Rare
-Computer Search,71/102,Rare
-Devolution Spray,72/102,Rare
-Impostor Professor Oak,73/102,Rare
-Item Finder,74/102,Rare
-Lass,75/102,Rare
-Pokémon Breeder,76/102,Rare
-Pokémon Trader,77/102,Rare
-Scoop Up,78/102,Rare
-Super Energy Removal,79/102,Rare
-Defender,80/102,Uncommon
-Energy Retrieval,81/102,Uncommon
-Full Heal,82/102,Uncommon
-Maintenance,83/102,Uncommon
-PlusPower,84/102,Uncommon
-Pokémon Center,85/102,Uncommon
-Pokémon Flute,86/102,Uncommon
-Pokédex,87/102,Uncommon
-Professor Oak,88/102,Uncommon
-Revive,89/102,Uncommon
-Super Potion,90/102,Uncommon
-Bill,91/102,Common
-Energy Removal,92/102,Common
-Gust of Wind,93/102,Common
-Potion,94/102,Common
-Switch,95/102,Common
-Double Colorless Energy,96/102,Uncommon
-Fighting Energy,97/102,
-Fire Energy,98/102,
-Grass Energy,99/102,
-Lightning Energy,100/102,
-Psychic Energy,101/102,
-Water Energy,102/102,
+Name,Number,Rarity,URL
+Alakazam,1/102,Rare Holo,https://pokemon.tradingcarddex.com/database/Alakazam-1-102-Base-details
+Blastoise,2/102,Rare Holo,https://pokemon.tradingcarddex.com/database/Blastoise-2-102-Base-details
+Chansey,3/102,Rare Holo,https://pokemon.tradingcarddex.com/database/Chansey-3-102-Base-details
+Charizard,4/102,Rare Holo,https://pokemon.tradingcarddex.com/database/Charizard-4-102-Base-details
+Clefairy,5/102,Rare Holo,https://pokemon.tradingcarddex.com/database/Clefairy-5-102-Base-details
+Gyarados,6/102,Rare Holo,https://pokemon.tradingcarddex.com/database/Gyarados-6-102-Base-details
+Hitmonchan,7/102,Rare Holo,https://pokemon.tradingcarddex.com/database/Hitmonchan-7-102-Base-details
+Machamp,8/102,Rare Holo,https://pokemon.tradingcarddex.com/database/Machamp-8-102-Base-details
+Magneton,9/102,Rare Holo,https://pokemon.tradingcarddex.com/database/Magneton-9-102-Base-details
+Mewtwo,10/102,Rare Holo,https://pokemon.tradingcarddex.com/database/Mewtwo-10-102-Base-details
+Nidoking,11/102,Rare Holo,https://pokemon.tradingcarddex.com/database/Nidoking-11-102-Base-details
+Ninetales,12/102,Rare Holo,https://pokemon.tradingcarddex.com/database/Ninetales-12-102-Base-details
+Poliwrath,13/102,Rare Holo,https://pokemon.tradingcarddex.com/database/Poliwrath-13-102-Base-details
+Raichu,14/102,Rare Holo,https://pokemon.tradingcarddex.com/database/Raichu-14-102-Base-details
+Venusaur,15/102,Rare Holo,https://pokemon.tradingcarddex.com/database/Venusaur-15-102-Base-details
+Zapdos,16/102,Rare Holo,https://pokemon.tradingcarddex.com/database/Zapdos-16-102-Base-details
+Beedrill,17/102,Rare,https://pokemon.tradingcarddex.com/database/Beedrill-17-102-Base-details
+Dragonair,18/102,Rare,https://pokemon.tradingcarddex.com/database/Dragonair-18-102-Base-details
+Dugtrio,19/102,Rare,https://pokemon.tradingcarddex.com/database/Dugtrio-19-102-Base-details
+Electabuzz,20/102,Rare,https://pokemon.tradingcarddex.com/database/Electabuzz-20-102-Base-details
+Electrode,21/102,Rare,https://pokemon.tradingcarddex.com/database/Electrode-21-102-Base-details
+Pidgeotto,22/102,Rare,https://pokemon.tradingcarddex.com/database/Pidgeotto-22-102-Base-details
+Arcanine,23/102,Uncommon,https://pokemon.tradingcarddex.com/database/Arcanine-23-102-Base-details
+Charmeleon,24/102,Uncommon,https://pokemon.tradingcarddex.com/database/Charmeleon-24-102-Base-details
+Dewgong,25/102,Uncommon,https://pokemon.tradingcarddex.com/database/Dewgong-25-102-Base-details
+Dratini,26/102,Uncommon,https://pokemon.tradingcarddex.com/database/Dratini-26-102-Base-details
+Farfetch'd,27/102,Uncommon,https://pokemon.tradingcarddex.com/database/Farfetchd-27-102-Base-details
+Growlithe,28/102,Uncommon,https://pokemon.tradingcarddex.com/database/Growlithe-28-102-Base-details
+Haunter,29/102,Uncommon,https://pokemon.tradingcarddex.com/database/Haunter-29-102-Base-details
+Ivysaur,30/102,Uncommon,https://pokemon.tradingcarddex.com/database/Ivysaur-30-102-Base-details
+Jynx,31/102,Uncommon,https://pokemon.tradingcarddex.com/database/Jynx-31-102-Base-details
+Kadabra,32/102,Uncommon,https://pokemon.tradingcarddex.com/database/Kadabra-32-102-Base-details
+Kakuna,33/102,Uncommon,https://pokemon.tradingcarddex.com/database/Kakuna-33-102-Base-details
+Machoke,34/102,Uncommon,https://pokemon.tradingcarddex.com/database/Machoke-34-102-Base-details
+Magikarp,35/102,Uncommon,https://pokemon.tradingcarddex.com/database/Magikarp-35-102-Base-details
+Magmar,36/102,Uncommon,https://pokemon.tradingcarddex.com/database/Magmar-36-102-Base-details
+Nidorino,37/102,Uncommon,https://pokemon.tradingcarddex.com/database/Nidorino-37-102-Base-details
+Poliwhirl,38/102,Uncommon,https://pokemon.tradingcarddex.com/database/Poliwhirl-38-102-Base-details
+Porygon,39/102,Uncommon,https://pokemon.tradingcarddex.com/database/Porygon-39-102-Base-details
+Raticate,40/102,Uncommon,https://pokemon.tradingcarddex.com/database/Raticate-40-102-Base-details
+Seel,41/102,Uncommon,https://pokemon.tradingcarddex.com/database/Seel-41-102-Base-details
+Wartortle,42/102,Uncommon,https://pokemon.tradingcarddex.com/database/Wartortle-42-102-Base-details
+Abra,43/102,Common,https://pokemon.tradingcarddex.com/database/Abra-43-102-Base-details
+Bulbasaur,44/102,Common,https://pokemon.tradingcarddex.com/database/Bulbasaur-44-102-Base-details
+Caterpie,45/102,Common,https://pokemon.tradingcarddex.com/database/Caterpie-45-102-Base-details
+Charmander,46/102,Common,https://pokemon.tradingcarddex.com/database/Charmander-46-102-Base-details
+Diglett,47/102,Common,https://pokemon.tradingcarddex.com/database/Diglett-47-102-Base-details
+Doduo,48/102,Common,https://pokemon.tradingcarddex.com/database/Doduo-48-102-Base-details
+Drowzee,49/102,Common,https://pokemon.tradingcarddex.com/database/Drowzee-49-102-Base-details
+Gastly,50/102,Common,https://pokemon.tradingcarddex.com/database/Gastly-50-102-Base-details
+Koffing,51/102,Common,https://pokemon.tradingcarddex.com/database/Koffing-51-102-Base-details
+Machop,52/102,Common,https://pokemon.tradingcarddex.com/database/Machop-52-102-Base-details
+Magnemite,53/102,Common,https://pokemon.tradingcarddex.com/database/Magnemite-53-102-Base-details
+Metapod,54/102,Common,https://pokemon.tradingcarddex.com/database/Metapod-54-102-Base-details
+Nidoran ♂,55/102,Common,https://pokemon.tradingcarddex.com/database/Nidoran-55-102-Base-details
+Onix,56/102,Common,https://pokemon.tradingcarddex.com/database/Onix-56-102-Base-details
+Pidgey,57/102,Common,https://pokemon.tradingcarddex.com/database/Pidgey-57-102-Base-details
+Pikachu,58/102,Common,https://pokemon.tradingcarddex.com/database/Pikachu-58-102-Base-details
+Poliwag,59/102,Common,https://pokemon.tradingcarddex.com/database/Poliwag-59-102-Base-details
+Ponyta,60/102,Common,https://pokemon.tradingcarddex.com/database/Ponyta-60-102-Base-details
+Rattata,61/102,Common,https://pokemon.tradingcarddex.com/database/Rattata-61-102-Base-details
+Sandshrew,62/102,Common,https://pokemon.tradingcarddex.com/database/Sandshrew-62-102-Base-details
+Squirtle,63/102,Common,https://pokemon.tradingcarddex.com/database/Squirtle-63-102-Base-details
+Starmie,64/102,Common,https://pokemon.tradingcarddex.com/database/Starmie-64-102-Base-details
+Staryu,65/102,Common,https://pokemon.tradingcarddex.com/database/Staryu-65-102-Base-details
+Tangela,66/102,Common,https://pokemon.tradingcarddex.com/database/Tangela-66-102-Base-details
+Voltorb,67/102,Common,https://pokemon.tradingcarddex.com/database/Voltorb-67-102-Base-details
+Vulpix,68/102,Common,https://pokemon.tradingcarddex.com/database/Vulpix-68-102-Base-details
+Weedle,69/102,Common,https://pokemon.tradingcarddex.com/database/Weedle-69-102-Base-details
+Clefairy Doll,70/102,Rare,https://pokemon.tradingcarddex.com/database/Clefairy-Doll-70-102-Base-details
+Computer Search,71/102,Rare,https://pokemon.tradingcarddex.com/database/Computer-Search-71-102-Base-details
+Devolution Spray,72/102,Rare,https://pokemon.tradingcarddex.com/database/Devolution-Spray-72-102-Base-details
+Impostor Professor Oak,73/102,Rare,https://pokemon.tradingcarddex.com/database/Impostor-Professor-Oak-73-102-Base-details
+Item Finder,74/102,Rare,https://pokemon.tradingcarddex.com/database/Item-Finder-74-102-Base-details
+Lass,75/102,Rare,https://pokemon.tradingcarddex.com/database/Lass-75-102-Base-details
+Pokémon Breeder,76/102,Rare,https://pokemon.tradingcarddex.com/database/Pokmon-Breeder-76-102-Base-details
+Pokémon Trader,77/102,Rare,https://pokemon.tradingcarddex.com/database/Pokmon-Trader-77-102-Base-details
+Scoop Up,78/102,Rare,https://pokemon.tradingcarddex.com/database/Scoop-Up-78-102-Base-details
+Super Energy Removal,79/102,Rare,https://pokemon.tradingcarddex.com/database/Super-Energy-Removal-79-102-Base-details
+Defender,80/102,Uncommon,https://pokemon.tradingcarddex.com/database/Defender-80-102-Base-details
+Energy Retrieval,81/102,Uncommon,https://pokemon.tradingcarddex.com/database/Energy-Retrieval-81-102-Base-details
+Full Heal,82/102,Uncommon,https://pokemon.tradingcarddex.com/database/Full-Heal-82-102-Base-details
+Maintenance,83/102,Uncommon,https://pokemon.tradingcarddex.com/database/Maintenance-83-102-Base-details
+PlusPower,84/102,Uncommon,https://pokemon.tradingcarddex.com/database/PlusPower-84-102-Base-details
+Pokémon Center,85/102,Uncommon,https://pokemon.tradingcarddex.com/database/Pokmon-Center-85-102-Base-details
+Pokémon Flute,86/102,Uncommon,https://pokemon.tradingcarddex.com/database/Pokmon-Flute-86-102-Base-details
+Pokédex,87/102,Uncommon,https://pokemon.tradingcarddex.com/database/Pokdex-87-102-Base-details
+Professor Oak,88/102,Uncommon,https://pokemon.tradingcarddex.com/database/Professor-Oak-88-102-Base-details
+Revive,89/102,Uncommon,https://pokemon.tradingcarddex.com/database/Revive-89-102-Base-details
+Super Potion,90/102,Uncommon,https://pokemon.tradingcarddex.com/database/Super-Potion-90-102-Base-details
+Bill,91/102,Common,https://pokemon.tradingcarddex.com/database/Bill-91-102-Base-details
+Energy Removal,92/102,Common,https://pokemon.tradingcarddex.com/database/Energy-Removal-92-102-Base-details
+Gust of Wind,93/102,Common,https://pokemon.tradingcarddex.com/database/Gust-of-Wind-93-102-Base-details
+Potion,94/102,Common,https://pokemon.tradingcarddex.com/database/Potion-94-102-Base-details
+Switch,95/102,Common,https://pokemon.tradingcarddex.com/database/Switch-95-102-Base-details
+Double Colorless Energy,96/102,Uncommon,https://pokemon.tradingcarddex.com/database/Double-Colorless-Energy-96-102-Base-details
+Fighting Energy,97/102,,https://pokemon.tradingcarddex.com/database/Fighting-Energy-97-102-Base-details
+Fire Energy,98/102,,https://pokemon.tradingcarddex.com/database/Fire-Energy-98-102-Base-details
+Grass Energy,99/102,,https://pokemon.tradingcarddex.com/database/Grass-Energy-99-102-Base-details
+Lightning Energy,100/102,,https://pokemon.tradingcarddex.com/database/Lightning-Energy-100-102-Base-details
+Psychic Energy,101/102,,https://pokemon.tradingcarddex.com/database/Psychic-Energy-101-102-Base-details
+Water Energy,102/102,,https://pokemon.tradingcarddex.com/database/Water-Energy-102-102-Base-details

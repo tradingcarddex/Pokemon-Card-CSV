@@ -1,81 +1,81 @@
-Name,Number,Rarity
-Charmander,1/70,Common
-Charmeleon,2/70,Uncommon
-Charizard,3/70,Rare Holo
-Torchic,4/70,Common
-Combusken,5/70,Uncommon
-Blaziken,6/70,Rare Holo
-Victini ◇,7/70,Rare Prism Star
-Darumaka,8/70,Common
-Darmanitan,9/70,Uncommon
-Heatmor,10/70,Uncommon
-Reshiram-GX,11/70,Rare Holo GX
-Litten,12/70,Common
-Salandit,13/70,Common
-Salazzle,14/70,Uncommon
-Horsea,15/70,Common
-Horsea,16/70,Common
-Seadra,17/70,Uncommon
-Kingdra-GX,18/70,Rare Holo GX
-Magikarp,19/70,Common
-Gyarados,20/70,Rare Holo
-Lapras,21/70,Uncommon
-Totodile,22/70,Common
-Croconaw,23/70,Uncommon
-Feraligatr,24/70,Rare Holo
-Wooper,25/70,Common
-Quagsire,26/70,Uncommon
-Corsola,27/70,Common
-Feebas,28/70,Common
-Milotic,29/70,Uncommon
-Phione,30/70,Uncommon
-Wishiwashi,31/70,Common
-Trapinch,32/70,Common
-Hydreigon,33/70,Rare Holo
-Dratini,34/70,Common
-Dratini,35/70,Common
-Dragonair,36/70,Uncommon
-Dragonite-GX,37/70,Rare Holo GX
-Vibrava,38/70,Common
-Flygon,39/70,Uncommon
-Altaria,40/70,Rare Holo
-Altaria,40a/70,Rare Holo
-Altaria-GX,41/70,Rare Holo GX
-Bagon,42/70,Common
-Shelgon,43/70,Uncommon
-Salamence-GX,44/70,Rare Holo GX
-Druddigon,45/70,Uncommon
-Zekrom,46/70,Rare Holo
-Kyurem,47/70,Rare Holo
-White Kyurem-GX,48/70,Rare Holo GX
-Zygarde,49/70,Uncommon
-Turtonator,50/70,Uncommon
-Drampa,51/70,Uncommon
-Jangmo-o,52/70,Common
-Hakamo-o,53/70,Common
-Kommo-o,54/70,Rare Holo
-Kangaskhan,55/70,Common
-Swablu,56/70,Common
-Swablu,57/70,Common
-Blaine's Last Stand,58/70,Rare Holo
-Dragon Talon,59/70,Uncommon
-Fiery Flint,60/70,Uncommon
-Fiery Flint,60a/70,Uncommon
-Lance ◇,61/70,Rare Prism Star
-Switch Raft,62/70,Uncommon
-Wela Volcano Park,63/70,Uncommon
-Zinnia,64/70,Uncommon
-Reshiram-GX,65/70,Rare Ultra
-Kingdra-GX,66/70,Rare Ultra
-Dragonite-GX,67/70,Rare Ultra
-Altaria-GX,68/70,Rare Ultra
-Blaine's Last Stand,69/70,Rare Ultra
-Zinnia,70/70,Rare Ultra
-Reshiram-GX,71/70,Rare Rainbow
-Altaria-GX,72/70,Rare Rainbow
-Salamence-GX,73/70,Rare Rainbow
-White Kyurem-GX,74/70,Rare Rainbow
-Dragon Talon,75/70,Rare Secret
-Fiery Flint,76/70,Rare Secret
-Switch Raft,77/70,Rare Secret
-Ultra Necrozma-GX,78/70,Rare Secret
+Name,Number,Rarity,URL
+Charmander,1/70,Common,https://pokemon.tradingcarddex.com/database/Charmander-1-70-Dragon-Majesty-details
+Charmeleon,2/70,Uncommon,https://pokemon.tradingcarddex.com/database/Charmeleon-2-70-Dragon-Majesty-details
+Charizard,3/70,Rare Holo,https://pokemon.tradingcarddex.com/database/Charizard-3-70-Dragon-Majesty-details
+Torchic,4/70,Common,https://pokemon.tradingcarddex.com/database/Torchic-4-70-Dragon-Majesty-details
+Combusken,5/70,Uncommon,https://pokemon.tradingcarddex.com/database/Combusken-5-70-Dragon-Majesty-details
+Blaziken,6/70,Rare Holo,https://pokemon.tradingcarddex.com/database/Blaziken-6-70-Dragon-Majesty-details
+Victini ◇,7/70,Rare Prism Star,https://pokemon.tradingcarddex.com/database/Victini-7-70-Dragon-Majesty-details
+Darumaka,8/70,Common,https://pokemon.tradingcarddex.com/database/Darumaka-8-70-Dragon-Majesty-details
+Darmanitan,9/70,Uncommon,https://pokemon.tradingcarddex.com/database/Darmanitan-9-70-Dragon-Majesty-details
+Heatmor,10/70,Uncommon,https://pokemon.tradingcarddex.com/database/Heatmor-10-70-Dragon-Majesty-details
+Reshiram-GX,11/70,Rare Holo GX,https://pokemon.tradingcarddex.com/database/Reshiram-GX-11-70-Dragon-Majesty-details
+Litten,12/70,Common,https://pokemon.tradingcarddex.com/database/Litten-12-70-Dragon-Majesty-details
+Salandit,13/70,Common,https://pokemon.tradingcarddex.com/database/Salandit-13-70-Dragon-Majesty-details
+Salazzle,14/70,Uncommon,https://pokemon.tradingcarddex.com/database/Salazzle-14-70-Dragon-Majesty-details
+Horsea,15/70,Common,https://pokemon.tradingcarddex.com/database/Horsea-15-70-Dragon-Majesty-details
+Horsea,16/70,Common,https://pokemon.tradingcarddex.com/database/Horsea-16-70-Dragon-Majesty-details
+Seadra,17/70,Uncommon,https://pokemon.tradingcarddex.com/database/Seadra-17-70-Dragon-Majesty-details
+Kingdra-GX,18/70,Rare Holo GX,https://pokemon.tradingcarddex.com/database/Kingdra-GX-18-70-Dragon-Majesty-details
+Magikarp,19/70,Common,https://pokemon.tradingcarddex.com/database/Magikarp-19-70-Dragon-Majesty-details
+Gyarados,20/70,Rare Holo,https://pokemon.tradingcarddex.com/database/Gyarados-20-70-Dragon-Majesty-details
+Lapras,21/70,Uncommon,https://pokemon.tradingcarddex.com/database/Lapras-21-70-Dragon-Majesty-details
+Totodile,22/70,Common,https://pokemon.tradingcarddex.com/database/Totodile-22-70-Dragon-Majesty-details
+Croconaw,23/70,Uncommon,https://pokemon.tradingcarddex.com/database/Croconaw-23-70-Dragon-Majesty-details
+Feraligatr,24/70,Rare Holo,https://pokemon.tradingcarddex.com/database/Feraligatr-24-70-Dragon-Majesty-details
+Wooper,25/70,Common,https://pokemon.tradingcarddex.com/database/Wooper-25-70-Dragon-Majesty-details
+Quagsire,26/70,Uncommon,https://pokemon.tradingcarddex.com/database/Quagsire-26-70-Dragon-Majesty-details
+Corsola,27/70,Common,https://pokemon.tradingcarddex.com/database/Corsola-27-70-Dragon-Majesty-details
+Feebas,28/70,Common,https://pokemon.tradingcarddex.com/database/Feebas-28-70-Dragon-Majesty-details
+Milotic,29/70,Uncommon,https://pokemon.tradingcarddex.com/database/Milotic-29-70-Dragon-Majesty-details
+Phione,30/70,Uncommon,https://pokemon.tradingcarddex.com/database/Phione-30-70-Dragon-Majesty-details
+Wishiwashi,31/70,Common,https://pokemon.tradingcarddex.com/database/Wishiwashi-31-70-Dragon-Majesty-details
+Trapinch,32/70,Common,https://pokemon.tradingcarddex.com/database/Trapinch-32-70-Dragon-Majesty-details
+Hydreigon,33/70,Rare Holo,https://pokemon.tradingcarddex.com/database/Hydreigon-33-70-Dragon-Majesty-details
+Dratini,34/70,Common,https://pokemon.tradingcarddex.com/database/Dratini-34-70-Dragon-Majesty-details
+Dratini,35/70,Common,https://pokemon.tradingcarddex.com/database/Dratini-35-70-Dragon-Majesty-details
+Dragonair,36/70,Uncommon,https://pokemon.tradingcarddex.com/database/Dragonair-36-70-Dragon-Majesty-details
+Dragonite-GX,37/70,Rare Holo GX,https://pokemon.tradingcarddex.com/database/Dragonite-GX-37-70-Dragon-Majesty-details
+Vibrava,38/70,Common,https://pokemon.tradingcarddex.com/database/Vibrava-38-70-Dragon-Majesty-details
+Flygon,39/70,Uncommon,https://pokemon.tradingcarddex.com/database/Flygon-39-70-Dragon-Majesty-details
+Altaria,40/70,Rare Holo,https://pokemon.tradingcarddex.com/database/Altaria-40-70-Dragon-Majesty-details
+Altaria,40a/70,Rare Holo,https://pokemon.tradingcarddex.com/database/Altaria-40a-70-Dragon-Majesty-details
+Altaria-GX,41/70,Rare Holo GX,https://pokemon.tradingcarddex.com/database/Altaria-GX-41-70-Dragon-Majesty-details
+Bagon,42/70,Common,https://pokemon.tradingcarddex.com/database/Bagon-42-70-Dragon-Majesty-details
+Shelgon,43/70,Uncommon,https://pokemon.tradingcarddex.com/database/Shelgon-43-70-Dragon-Majesty-details
+Salamence-GX,44/70,Rare Holo GX,https://pokemon.tradingcarddex.com/database/Salamence-GX-44-70-Dragon-Majesty-details
+Druddigon,45/70,Uncommon,https://pokemon.tradingcarddex.com/database/Druddigon-45-70-Dragon-Majesty-details
+Zekrom,46/70,Rare Holo,https://pokemon.tradingcarddex.com/database/Zekrom-46-70-Dragon-Majesty-details
+Kyurem,47/70,Rare Holo,https://pokemon.tradingcarddex.com/database/Kyurem-47-70-Dragon-Majesty-details
+White Kyurem-GX,48/70,Rare Holo GX,https://pokemon.tradingcarddex.com/database/White-Kyurem-GX-48-70-Dragon-Majesty-details
+Zygarde,49/70,Uncommon,https://pokemon.tradingcarddex.com/database/Zygarde-49-70-Dragon-Majesty-details
+Turtonator,50/70,Uncommon,https://pokemon.tradingcarddex.com/database/Turtonator-50-70-Dragon-Majesty-details
+Drampa,51/70,Uncommon,https://pokemon.tradingcarddex.com/database/Drampa-51-70-Dragon-Majesty-details
+Jangmo-o,52/70,Common,https://pokemon.tradingcarddex.com/database/Jangmo-o-52-70-Dragon-Majesty-details
+Hakamo-o,53/70,Common,https://pokemon.tradingcarddex.com/database/Hakamo-o-53-70-Dragon-Majesty-details
+Kommo-o,54/70,Rare Holo,https://pokemon.tradingcarddex.com/database/Kommo-o-54-70-Dragon-Majesty-details
+Kangaskhan,55/70,Common,https://pokemon.tradingcarddex.com/database/Kangaskhan-55-70-Dragon-Majesty-details
+Swablu,56/70,Common,https://pokemon.tradingcarddex.com/database/Swablu-56-70-Dragon-Majesty-details
+Swablu,57/70,Common,https://pokemon.tradingcarddex.com/database/Swablu-57-70-Dragon-Majesty-details
+Blaine's Last Stand,58/70,Rare Holo,https://pokemon.tradingcarddex.com/database/Blaines-Last-Stand-58-70-Dragon-Majesty-details
+Dragon Talon,59/70,Uncommon,https://pokemon.tradingcarddex.com/database/Dragon-Talon-59-70-Dragon-Majesty-details
+Fiery Flint,60/70,Uncommon,https://pokemon.tradingcarddex.com/database/Fiery-Flint-60-70-Dragon-Majesty-details
+Fiery Flint,60a/70,Uncommon,https://pokemon.tradingcarddex.com/database/Fiery-Flint-60a-70-Dragon-Majesty-details
+Lance ◇,61/70,Rare Prism Star,https://pokemon.tradingcarddex.com/database/Lance-61-70-Dragon-Majesty-details
+Switch Raft,62/70,Uncommon,https://pokemon.tradingcarddex.com/database/Switch-Raft-62-70-Dragon-Majesty-details
+Wela Volcano Park,63/70,Uncommon,https://pokemon.tradingcarddex.com/database/Wela-Volcano-Park-63-70-Dragon-Majesty-details
+Zinnia,64/70,Uncommon,https://pokemon.tradingcarddex.com/database/Zinnia-64-70-Dragon-Majesty-details
+Reshiram-GX,65/70,Rare Ultra,https://pokemon.tradingcarddex.com/database/Reshiram-GX-65-70-Dragon-Majesty-details
+Kingdra-GX,66/70,Rare Ultra,https://pokemon.tradingcarddex.com/database/Kingdra-GX-66-70-Dragon-Majesty-details
+Dragonite-GX,67/70,Rare Ultra,https://pokemon.tradingcarddex.com/database/Dragonite-GX-67-70-Dragon-Majesty-details
+Altaria-GX,68/70,Rare Ultra,https://pokemon.tradingcarddex.com/database/Altaria-GX-68-70-Dragon-Majesty-details
+Blaine's Last Stand,69/70,Rare Ultra,https://pokemon.tradingcarddex.com/database/Blaines-Last-Stand-69-70-Dragon-Majesty-details
+Zinnia,70/70,Rare Ultra,https://pokemon.tradingcarddex.com/database/Zinnia-70-70-Dragon-Majesty-details
+Reshiram-GX,71/70,Rare Rainbow,https://pokemon.tradingcarddex.com/database/Reshiram-GX-71-70-Dragon-Majesty-details
+Altaria-GX,72/70,Rare Rainbow,https://pokemon.tradingcarddex.com/database/Altaria-GX-72-70-Dragon-Majesty-details
+Salamence-GX,73/70,Rare Rainbow,https://pokemon.tradingcarddex.com/database/Salamence-GX-73-70-Dragon-Majesty-details
+White Kyurem-GX,74/70,Rare Rainbow,https://pokemon.tradingcarddex.com/database/White-Kyurem-GX-74-70-Dragon-Majesty-details
+Dragon Talon,75/70,Rare Secret,https://pokemon.tradingcarddex.com/database/Dragon-Talon-75-70-Dragon-Majesty-details
+Fiery Flint,76/70,Rare Secret,https://pokemon.tradingcarddex.com/database/Fiery-Flint-76-70-Dragon-Majesty-details
+Switch Raft,77/70,Rare Secret,https://pokemon.tradingcarddex.com/database/Switch-Raft-77-70-Dragon-Majesty-details
+Ultra Necrozma-GX,78/70,Rare Secret,https://pokemon.tradingcarddex.com/database/Ultra-Necrozma-GX-78-70-Dragon-Majesty-details

@@ -1,74 +1,74 @@
-Name,Number,Rarity
-Yanma,1/72,Common
-Yanmega,2/72,Rare
-Celebi,3/72,Rare
-Cacnea,4/72,Common
-Tropius,5/72,Uncommon
-Rowlet,6/72,Common
-Dartrix,7/72,Uncommon
-Decidueye,8/72,Rare Holo
-Dhelmise V,9/72,Rare Holo V
-Dhelmise VMAX,10/72,Rare Holo VMAX
-Grookey,11/72,Common
-Thwackey,12/72,Uncommon
-Rillaboom,13/72,Rare Holo
-Gossifleur,14/72,Common
-Eldegoss,15/72,Uncommon
-Zarude,16/72,Rare
-Reshiram,17/72,Amazing Rare
-Cinderace V,18/72,Rare Holo V
-Cinderace VMAX,19/72,Rare Holo VMAX
-Horsea,20/72,Common
-Kyogre,21/72,Amazing Rare
-Buizel,22/72,Common
-Floatzel,23/72,Uncommon
-Manaphy,24/72,Rare
-Volcanion,25/72,Rare
-Chewtle,26/72,Common
-Drednaw,27/72,Rare
-Cramorant,28/72,Uncommon
-Snom,29/72,Common
-Frosmoth,30/72,Rare Holo
-Shinx,31/72,Common
-Luxio,32/72,Uncommon
-Luxray,33/72,Rare Holo
-Rotom,34/72,Uncommon
-Morpeko,35/72,Common
-Morpeko,36/72,Common
-Morpeko V,37/72,Rare Holo V
-Morpeko VMAX,38/72,Rare Holo VMAX
-Indeedee V,39/72,Rare Holo V
-Trapinch,40/72,Common
-Koffing,41/72,Common
-Galarian Weezing,42/72,Rare Holo
-Spinarak,43/72,Common
-Crobat V,44/72,Rare Holo V
-Crobat VMAX,45/72,Rare Holo VMAX
-Yveltal,46/72,Amazing Rare
-Nickit,47/72,Common
-Thievul,48/72,Rare Holo
-Cufant,49/72,Common
-Ditto V,50/72,Rare Holo V
-Ditto VMAX,51/72,Rare Holo VMAX
-Eevee,52/72,Common
-Greedent V,53/72,Rare Holo V
-Cramorant V,54/72,Rare Holo V
-Cramorant VMAX,55/72,Rare Holo VMAX
-Indeedee,56/72,Rare Holo
-Ball Guy,57/72,Uncommon
-Boss's Orders,58/72,Rare
-Gym Trainer,59/72,Uncommon
-Professor's Research,60/72,Rare
-Rusted Shield,61/72,Uncommon
-Rusted Sword,62/72,Uncommon
-Team Yell Towel,63/72,Uncommon
-Alcremie V,64/72,Rare Ultra
-Ball Guy,65/72,Rare Ultra
-Bird Keeper,66/72,Rare Ultra
-Cara Liss,67/72,Rare Ultra
-Gym Trainer,68/72,Rare Ultra
-Piers,69/72,Rare Ultra
-Poké Kid,70/72,Rare Ultra
-Rose,71/72,Rare Ultra
-Skyla,72/72,Rare Ultra
-Alcremie VMAX,73/72,Rare Rainbow
+Name,Number,Rarity,URL
+Yanma,1/72,Common,https://pokemon.tradingcarddex.com/database/Yanma-1-72-Shining-Fates-details
+Yanmega,2/72,Rare,https://pokemon.tradingcarddex.com/database/Yanmega-2-72-Shining-Fates-details
+Celebi,3/72,Rare,https://pokemon.tradingcarddex.com/database/Celebi-3-72-Shining-Fates-details
+Cacnea,4/72,Common,https://pokemon.tradingcarddex.com/database/Cacnea-4-72-Shining-Fates-details
+Tropius,5/72,Uncommon,https://pokemon.tradingcarddex.com/database/Tropius-5-72-Shining-Fates-details
+Rowlet,6/72,Common,https://pokemon.tradingcarddex.com/database/Rowlet-6-72-Shining-Fates-details
+Dartrix,7/72,Uncommon,https://pokemon.tradingcarddex.com/database/Dartrix-7-72-Shining-Fates-details
+Decidueye,8/72,Rare Holo,https://pokemon.tradingcarddex.com/database/Decidueye-8-72-Shining-Fates-details
+Dhelmise V,9/72,Rare Holo V,https://pokemon.tradingcarddex.com/database/Dhelmise-V-9-72-Shining-Fates-details
+Dhelmise VMAX,10/72,Rare Holo VMAX,https://pokemon.tradingcarddex.com/database/Dhelmise-VMAX-10-72-Shining-Fates-details
+Grookey,11/72,Common,https://pokemon.tradingcarddex.com/database/Grookey-11-72-Shining-Fates-details
+Thwackey,12/72,Uncommon,https://pokemon.tradingcarddex.com/database/Thwackey-12-72-Shining-Fates-details
+Rillaboom,13/72,Rare Holo,https://pokemon.tradingcarddex.com/database/Rillaboom-13-72-Shining-Fates-details
+Gossifleur,14/72,Common,https://pokemon.tradingcarddex.com/database/Gossifleur-14-72-Shining-Fates-details
+Eldegoss,15/72,Uncommon,https://pokemon.tradingcarddex.com/database/Eldegoss-15-72-Shining-Fates-details
+Zarude,16/72,Rare,https://pokemon.tradingcarddex.com/database/Zarude-16-72-Shining-Fates-details
+Reshiram,17/72,Amazing Rare,https://pokemon.tradingcarddex.com/database/Reshiram-17-72-Shining-Fates-details
+Cinderace V,18/72,Rare Holo V,https://pokemon.tradingcarddex.com/database/Cinderace-V-18-72-Shining-Fates-details
+Cinderace VMAX,19/72,Rare Holo VMAX,https://pokemon.tradingcarddex.com/database/Cinderace-VMAX-19-72-Shining-Fates-details
+Horsea,20/72,Common,https://pokemon.tradingcarddex.com/database/Horsea-20-72-Shining-Fates-details
+Kyogre,21/72,Amazing Rare,https://pokemon.tradingcarddex.com/database/Kyogre-21-72-Shining-Fates-details
+Buizel,22/72,Common,https://pokemon.tradingcarddex.com/database/Buizel-22-72-Shining-Fates-details
+Floatzel,23/72,Uncommon,https://pokemon.tradingcarddex.com/database/Floatzel-23-72-Shining-Fates-details
+Manaphy,24/72,Rare,https://pokemon.tradingcarddex.com/database/Manaphy-24-72-Shining-Fates-details
+Volcanion,25/72,Rare,https://pokemon.tradingcarddex.com/database/Volcanion-25-72-Shining-Fates-details
+Chewtle,26/72,Common,https://pokemon.tradingcarddex.com/database/Chewtle-26-72-Shining-Fates-details
+Drednaw,27/72,Rare,https://pokemon.tradingcarddex.com/database/Drednaw-27-72-Shining-Fates-details
+Cramorant,28/72,Uncommon,https://pokemon.tradingcarddex.com/database/Cramorant-28-72-Shining-Fates-details
+Snom,29/72,Common,https://pokemon.tradingcarddex.com/database/Snom-29-72-Shining-Fates-details
+Frosmoth,30/72,Rare Holo,https://pokemon.tradingcarddex.com/database/Frosmoth-30-72-Shining-Fates-details
+Shinx,31/72,Common,https://pokemon.tradingcarddex.com/database/Shinx-31-72-Shining-Fates-details
+Luxio,32/72,Uncommon,https://pokemon.tradingcarddex.com/database/Luxio-32-72-Shining-Fates-details
+Luxray,33/72,Rare Holo,https://pokemon.tradingcarddex.com/database/Luxray-33-72-Shining-Fates-details
+Rotom,34/72,Uncommon,https://pokemon.tradingcarddex.com/database/Rotom-34-72-Shining-Fates-details
+Morpeko,35/72,Common,https://pokemon.tradingcarddex.com/database/Morpeko-35-72-Shining-Fates-details
+Morpeko,36/72,Common,https://pokemon.tradingcarddex.com/database/Morpeko-36-72-Shining-Fates-details
+Morpeko V,37/72,Rare Holo V,https://pokemon.tradingcarddex.com/database/Morpeko-V-37-72-Shining-Fates-details
+Morpeko VMAX,38/72,Rare Holo VMAX,https://pokemon.tradingcarddex.com/database/Morpeko-VMAX-38-72-Shining-Fates-details
+Indeedee V,39/72,Rare Holo V,https://pokemon.tradingcarddex.com/database/Indeedee-V-39-72-Shining-Fates-details
+Trapinch,40/72,Common,https://pokemon.tradingcarddex.com/database/Trapinch-40-72-Shining-Fates-details
+Koffing,41/72,Common,https://pokemon.tradingcarddex.com/database/Koffing-41-72-Shining-Fates-details
+Galarian Weezing,42/72,Rare Holo,https://pokemon.tradingcarddex.com/database/Galarian-Weezing-42-72-Shining-Fates-details
+Spinarak,43/72,Common,https://pokemon.tradingcarddex.com/database/Spinarak-43-72-Shining-Fates-details
+Crobat V,44/72,Rare Holo V,https://pokemon.tradingcarddex.com/database/Crobat-V-44-72-Shining-Fates-details
+Crobat VMAX,45/72,Rare Holo VMAX,https://pokemon.tradingcarddex.com/database/Crobat-VMAX-45-72-Shining-Fates-details
+Yveltal,46/72,Amazing Rare,https://pokemon.tradingcarddex.com/database/Yveltal-46-72-Shining-Fates-details
+Nickit,47/72,Common,https://pokemon.tradingcarddex.com/database/Nickit-47-72-Shining-Fates-details
+Thievul,48/72,Rare Holo,https://pokemon.tradingcarddex.com/database/Thievul-48-72-Shining-Fates-details
+Cufant,49/72,Common,https://pokemon.tradingcarddex.com/database/Cufant-49-72-Shining-Fates-details
+Ditto V,50/72,Rare Holo V,https://pokemon.tradingcarddex.com/database/Ditto-V-50-72-Shining-Fates-details
+Ditto VMAX,51/72,Rare Holo VMAX,https://pokemon.tradingcarddex.com/database/Ditto-VMAX-51-72-Shining-Fates-details
+Eevee,52/72,Common,https://pokemon.tradingcarddex.com/database/Eevee-52-72-Shining-Fates-details
+Greedent V,53/72,Rare Holo V,https://pokemon.tradingcarddex.com/database/Greedent-V-53-72-Shining-Fates-details
+Cramorant V,54/72,Rare Holo V,https://pokemon.tradingcarddex.com/database/Cramorant-V-54-72-Shining-Fates-details
+Cramorant VMAX,55/72,Rare Holo VMAX,https://pokemon.tradingcarddex.com/database/Cramorant-VMAX-55-72-Shining-Fates-details
+Indeedee,56/72,Rare Holo,https://pokemon.tradingcarddex.com/database/Indeedee-56-72-Shining-Fates-details
+Ball Guy,57/72,Uncommon,https://pokemon.tradingcarddex.com/database/Ball-Guy-57-72-Shining-Fates-details
+Boss's Orders,58/72,Rare,https://pokemon.tradingcarddex.com/database/Bosss-Orders-58-72-Shining-Fates-details
+Gym Trainer,59/72,Uncommon,https://pokemon.tradingcarddex.com/database/Gym-Trainer-59-72-Shining-Fates-details
+Professor's Research,60/72,Rare,https://pokemon.tradingcarddex.com/database/Professors-Research-60-72-Shining-Fates-details
+Rusted Shield,61/72,Uncommon,https://pokemon.tradingcarddex.com/database/Rusted-Shield-61-72-Shining-Fates-details
+Rusted Sword,62/72,Uncommon,https://pokemon.tradingcarddex.com/database/Rusted-Sword-62-72-Shining-Fates-details
+Team Yell Towel,63/72,Uncommon,https://pokemon.tradingcarddex.com/database/Team-Yell-Towel-63-72-Shining-Fates-details
+Alcremie V,64/72,Rare Ultra,https://pokemon.tradingcarddex.com/database/Alcremie-V-64-72-Shining-Fates-details
+Ball Guy,65/72,Rare Ultra,https://pokemon.tradingcarddex.com/database/Ball-Guy-65-72-Shining-Fates-details
+Bird Keeper,66/72,Rare Ultra,https://pokemon.tradingcarddex.com/database/Bird-Keeper-66-72-Shining-Fates-details
+Cara Liss,67/72,Rare Ultra,https://pokemon.tradingcarddex.com/database/Cara-Liss-67-72-Shining-Fates-details
+Gym Trainer,68/72,Rare Ultra,https://pokemon.tradingcarddex.com/database/Gym-Trainer-68-72-Shining-Fates-details
+Piers,69/72,Rare Ultra,https://pokemon.tradingcarddex.com/database/Piers-69-72-Shining-Fates-details
+Poké Kid,70/72,Rare Ultra,https://pokemon.tradingcarddex.com/database/Pok-Kid-70-72-Shining-Fates-details
+Rose,71/72,Rare Ultra,https://pokemon.tradingcarddex.com/database/Rose-71-72-Shining-Fates-details
+Skyla,72/72,Rare Ultra,https://pokemon.tradingcarddex.com/database/Skyla-72-72-Shining-Fates-details
+Alcremie VMAX,73/72,Rare Rainbow,https://pokemon.tradingcarddex.com/database/Alcremie-VMAX-73-72-Shining-Fates-details

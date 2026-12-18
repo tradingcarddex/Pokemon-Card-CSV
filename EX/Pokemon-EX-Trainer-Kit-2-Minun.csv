@@ -1,13 +1,13 @@
-Name,Number,Rarity
-Arcanine,1/12,
-Charmander,2/12,
-Charmeleon,3/12,Uncommon
-Growlithe,4/12,
-Mareep,5/12,
-Minun,6/12,
-Vulpix,7/12,
-Celio's Network,8/12,
-Energy Search,9/12,
-Potion,10/12,
-Fire Energy,11/12,
-Lightning Energy,12/12,
+Name,Number,Rarity,URL
+Arcanine,1/12,,https://pokemon.tradingcarddex.com/database/Arcanine-1-12-EX-Trainer-Kit-2-Minun-details
+Charmander,2/12,,https://pokemon.tradingcarddex.com/database/Charmander-2-12-EX-Trainer-Kit-2-Minun-details
+Charmeleon,3/12,Uncommon,https://pokemon.tradingcarddex.com/database/Charmeleon-3-12-EX-Trainer-Kit-2-Minun-details
+Growlithe,4/12,,https://pokemon.tradingcarddex.com/database/Growlithe-4-12-EX-Trainer-Kit-2-Minun-details
+Mareep,5/12,,https://pokemon.tradingcarddex.com/database/Mareep-5-12-EX-Trainer-Kit-2-Minun-details
+Minun,6/12,,https://pokemon.tradingcarddex.com/database/Minun-6-12-EX-Trainer-Kit-2-Minun-details
+Vulpix,7/12,,https://pokemon.tradingcarddex.com/database/Vulpix-7-12-EX-Trainer-Kit-2-Minun-details
+Celio's Network,8/12,,https://pokemon.tradingcarddex.com/database/Celios-Network-8-12-EX-Trainer-Kit-2-Minun-details
+Energy Search,9/12,,https://pokemon.tradingcarddex.com/database/Energy-Search-9-12-EX-Trainer-Kit-2-Minun-details
+Potion,10/12,,https://pokemon.tradingcarddex.com/database/Potion-10-12-EX-Trainer-Kit-2-Minun-details
+Fire Energy,11/12,,https://pokemon.tradingcarddex.com/database/Fire-Energy-11-12-EX-Trainer-Kit-2-Minun-details
+Lightning Energy,12/12,,https://pokemon.tradingcarddex.com/database/Lightning-Energy-12-12-EX-Trainer-Kit-2-Minun-details

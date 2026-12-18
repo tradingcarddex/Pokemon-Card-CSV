@@ -1,97 +1,97 @@
-Name,Number,Rarity
-Jirachi,1/95,Rare Holo
-Magmortar,2/95,Rare Holo
-Manaphy,3/95,Rare Holo
-Metagross,4/95,Rare Holo
-Mismagius,5/95,Rare Holo
-Octillery,6/95,Rare Holo
-Politoed,7/95,Rare Holo
-Shaymin,8/95,Rare Holo
-Sudowoodo,9/95,Rare Holo
-Torterra,10/95,Rare Holo
-Xatu,11/95,Rare Holo
-Beedrill,12/95,Rare
-Blastoise,13/95,Rare
-Crobat,14/95,Rare
-Fearow,15/95,Rare
-Floatzel,16/95,Rare
-Kingdra,17/95,Rare
-Lanturn,18/95,Rare
-Lucario,19/95,Rare
-Ninetales,20/95,Rare
-Poliwrath,21/95,Rare
-Primeape,22/95,Rare
-Roserade,23/95,Rare
-Steelix,24/95,Rare
-Torkoal,25/95,Rare
-Tyranitar,26/95,Rare
-Ursaring,27/95,Rare
-Cherrim,28/95,Uncommon
-Dunsparce,29/95,Uncommon
-Golbat,30/95,Uncommon
-Grotle,31/95,Uncommon
-Kakuna,32/95,Uncommon
-Metang,33/95,Uncommon
-Minun,34/95,Uncommon
-Numel,35/95,Uncommon
-Plusle,36/95,Uncommon
-Poliwhirl,37/95,Uncommon
-Pupitar,38/95,Uncommon
-Pupitar,39/95,Uncommon
-Seadra,40/95,Uncommon
-Tauros,41/95,Uncommon
-Wartortle,42/95,Uncommon
-Aipom,43/95,Common
-Beldum,44/95,Common
-Buizel,45/95,Common
-Carnivine,46/95,Common
-Cherubi,47/95,Common
-Chinchou,48/95,Common
-Horsea,49/95,Common
-Larvitar,50/95,Common
-Larvitar,51/95,Common
-Magmar,52/95,Common
-Mankey,53/95,Common
-Misdreavus,54/95,Common
-Natu,55/95,Common
-Onix,56/95,Common
-Onix,57/95,Common
-Poliwag,58/95,Common
-Remoraid,59/95,Common
-Riolu,60/95,Common
-Roselia,61/95,Common
-Spearow,62/95,Common
-Squirtle,63/95,Common
-Stantler,64/95,Common
-Teddiursa,65/95,Common
-Tropius,66/95,Common
-Turtwig,67/95,Common
-Vulpix,68/95,Common
-Weedle,69/95,Common
-Zubat,70/95,Common
-Cheerleader's Cheer,71/95,Uncommon
-Dual Ball,72/95,Uncommon
-Emcee's Chatter,73/95,Uncommon
-Energy Returner,74/95,Uncommon
-Engineer's Adjustments,75/95,Uncommon
-Good Rod,76/95,Uncommon
-Interviewer's Questions,77/95,Uncommon
-Judge,78/95,Uncommon
-Life Herb,79/95,Uncommon
-PlusPower,80/95,Uncommon
-Pokémon Circulator,81/95,Uncommon
-Rare Candy,82/95,Uncommon
-Super Scoop Up,83/95,Uncommon
-Crobat,84/95,Rare Prime
-Kingdra,85/95,Rare Prime
-Lanturn,86/95,Rare Prime
-Steelix,87/95,Rare Prime
-Tyranitar,88/95,Rare Prime
-Ursaring,89/95,Rare Prime
-Entei & Raikou LEGEND,90/95,LEGEND
-Entei & Raikou LEGEND,91/95,LEGEND
-Raikou & Suicune LEGEND,92/95,LEGEND
-Raikou & Suicune LEGEND,93/95,LEGEND
-Suicune & Entei LEGEND,94/95,LEGEND
-Suicune & Entei LEGEND,95/95,LEGEND
-Alph Lithograph,TWO/95,Rare Secret
+Name,Number,Rarity,URL
+Jirachi,1/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Jirachi-1-95-HSUnleashed-details
+Magmortar,2/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Magmortar-2-95-HSUnleashed-details
+Manaphy,3/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Manaphy-3-95-HSUnleashed-details
+Metagross,4/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Metagross-4-95-HSUnleashed-details
+Mismagius,5/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Mismagius-5-95-HSUnleashed-details
+Octillery,6/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Octillery-6-95-HSUnleashed-details
+Politoed,7/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Politoed-7-95-HSUnleashed-details
+Shaymin,8/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Shaymin-8-95-HSUnleashed-details
+Sudowoodo,9/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Sudowoodo-9-95-HSUnleashed-details
+Torterra,10/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Torterra-10-95-HSUnleashed-details
+Xatu,11/95,Rare Holo,https://pokemon.tradingcarddex.com/database/Xatu-11-95-HSUnleashed-details
+Beedrill,12/95,Rare,https://pokemon.tradingcarddex.com/database/Beedrill-12-95-HSUnleashed-details
+Blastoise,13/95,Rare,https://pokemon.tradingcarddex.com/database/Blastoise-13-95-HSUnleashed-details
+Crobat,14/95,Rare,https://pokemon.tradingcarddex.com/database/Crobat-14-95-HSUnleashed-details
+Fearow,15/95,Rare,https://pokemon.tradingcarddex.com/database/Fearow-15-95-HSUnleashed-details
+Floatzel,16/95,Rare,https://pokemon.tradingcarddex.com/database/Floatzel-16-95-HSUnleashed-details
+Kingdra,17/95,Rare,https://pokemon.tradingcarddex.com/database/Kingdra-17-95-HSUnleashed-details
+Lanturn,18/95,Rare,https://pokemon.tradingcarddex.com/database/Lanturn-18-95-HSUnleashed-details
+Lucario,19/95,Rare,https://pokemon.tradingcarddex.com/database/Lucario-19-95-HSUnleashed-details
+Ninetales,20/95,Rare,https://pokemon.tradingcarddex.com/database/Ninetales-20-95-HSUnleashed-details
+Poliwrath,21/95,Rare,https://pokemon.tradingcarddex.com/database/Poliwrath-21-95-HSUnleashed-details
+Primeape,22/95,Rare,https://pokemon.tradingcarddex.com/database/Primeape-22-95-HSUnleashed-details
+Roserade,23/95,Rare,https://pokemon.tradingcarddex.com/database/Roserade-23-95-HSUnleashed-details
+Steelix,24/95,Rare,https://pokemon.tradingcarddex.com/database/Steelix-24-95-HSUnleashed-details
+Torkoal,25/95,Rare,https://pokemon.tradingcarddex.com/database/Torkoal-25-95-HSUnleashed-details
+Tyranitar,26/95,Rare,https://pokemon.tradingcarddex.com/database/Tyranitar-26-95-HSUnleashed-details
+Ursaring,27/95,Rare,https://pokemon.tradingcarddex.com/database/Ursaring-27-95-HSUnleashed-details
+Cherrim,28/95,Uncommon,https://pokemon.tradingcarddex.com/database/Cherrim-28-95-HSUnleashed-details
+Dunsparce,29/95,Uncommon,https://pokemon.tradingcarddex.com/database/Dunsparce-29-95-HSUnleashed-details
+Golbat,30/95,Uncommon,https://pokemon.tradingcarddex.com/database/Golbat-30-95-HSUnleashed-details
+Grotle,31/95,Uncommon,https://pokemon.tradingcarddex.com/database/Grotle-31-95-HSUnleashed-details
+Kakuna,32/95,Uncommon,https://pokemon.tradingcarddex.com/database/Kakuna-32-95-HSUnleashed-details
+Metang,33/95,Uncommon,https://pokemon.tradingcarddex.com/database/Metang-33-95-HSUnleashed-details
+Minun,34/95,Uncommon,https://pokemon.tradingcarddex.com/database/Minun-34-95-HSUnleashed-details
+Numel,35/95,Uncommon,https://pokemon.tradingcarddex.com/database/Numel-35-95-HSUnleashed-details
+Plusle,36/95,Uncommon,https://pokemon.tradingcarddex.com/database/Plusle-36-95-HSUnleashed-details
+Poliwhirl,37/95,Uncommon,https://pokemon.tradingcarddex.com/database/Poliwhirl-37-95-HSUnleashed-details
+Pupitar,38/95,Uncommon,https://pokemon.tradingcarddex.com/database/Pupitar-38-95-HSUnleashed-details
+Pupitar,39/95,Uncommon,https://pokemon.tradingcarddex.com/database/Pupitar-39-95-HSUnleashed-details
+Seadra,40/95,Uncommon,https://pokemon.tradingcarddex.com/database/Seadra-40-95-HSUnleashed-details
+Tauros,41/95,Uncommon,https://pokemon.tradingcarddex.com/database/Tauros-41-95-HSUnleashed-details
+Wartortle,42/95,Uncommon,https://pokemon.tradingcarddex.com/database/Wartortle-42-95-HSUnleashed-details
+Aipom,43/95,Common,https://pokemon.tradingcarddex.com/database/Aipom-43-95-HSUnleashed-details
+Beldum,44/95,Common,https://pokemon.tradingcarddex.com/database/Beldum-44-95-HSUnleashed-details
+Buizel,45/95,Common,https://pokemon.tradingcarddex.com/database/Buizel-45-95-HSUnleashed-details
+Carnivine,46/95,Common,https://pokemon.tradingcarddex.com/database/Carnivine-46-95-HSUnleashed-details
+Cherubi,47/95,Common,https://pokemon.tradingcarddex.com/database/Cherubi-47-95-HSUnleashed-details
+Chinchou,48/95,Common,https://pokemon.tradingcarddex.com/database/Chinchou-48-95-HSUnleashed-details
+Horsea,49/95,Common,https://pokemon.tradingcarddex.com/database/Horsea-49-95-HSUnleashed-details
+Larvitar,50/95,Common,https://pokemon.tradingcarddex.com/database/Larvitar-50-95-HSUnleashed-details
+Larvitar,51/95,Common,https://pokemon.tradingcarddex.com/database/Larvitar-51-95-HSUnleashed-details
+Magmar,52/95,Common,https://pokemon.tradingcarddex.com/database/Magmar-52-95-HSUnleashed-details
+Mankey,53/95,Common,https://pokemon.tradingcarddex.com/database/Mankey-53-95-HSUnleashed-details
+Misdreavus,54/95,Common,https://pokemon.tradingcarddex.com/database/Misdreavus-54-95-HSUnleashed-details
+Natu,55/95,Common,https://pokemon.tradingcarddex.com/database/Natu-55-95-HSUnleashed-details
+Onix,56/95,Common,https://pokemon.tradingcarddex.com/database/Onix-56-95-HSUnleashed-details
+Onix,57/95,Common,https://pokemon.tradingcarddex.com/database/Onix-57-95-HSUnleashed-details
+Poliwag,58/95,Common,https://pokemon.tradingcarddex.com/database/Poliwag-58-95-HSUnleashed-details
+Remoraid,59/95,Common,https://pokemon.tradingcarddex.com/database/Remoraid-59-95-HSUnleashed-details
+Riolu,60/95,Common,https://pokemon.tradingcarddex.com/database/Riolu-60-95-HSUnleashed-details
+Roselia,61/95,Common,https://pokemon.tradingcarddex.com/database/Roselia-61-95-HSUnleashed-details
+Spearow,62/95,Common,https://pokemon.tradingcarddex.com/database/Spearow-62-95-HSUnleashed-details
+Squirtle,63/95,Common,https://pokemon.tradingcarddex.com/database/Squirtle-63-95-HSUnleashed-details
+Stantler,64/95,Common,https://pokemon.tradingcarddex.com/database/Stantler-64-95-HSUnleashed-details
+Teddiursa,65/95,Common,https://pokemon.tradingcarddex.com/database/Teddiursa-65-95-HSUnleashed-details
+Tropius,66/95,Common,https://pokemon.tradingcarddex.com/database/Tropius-66-95-HSUnleashed-details
+Turtwig,67/95,Common,https://pokemon.tradingcarddex.com/database/Turtwig-67-95-HSUnleashed-details
+Vulpix,68/95,Common,https://pokemon.tradingcarddex.com/database/Vulpix-68-95-HSUnleashed-details
+Weedle,69/95,Common,https://pokemon.tradingcarddex.com/database/Weedle-69-95-HSUnleashed-details
+Zubat,70/95,Common,https://pokemon.tradingcarddex.com/database/Zubat-70-95-HSUnleashed-details
+Cheerleader's Cheer,71/95,Uncommon,https://pokemon.tradingcarddex.com/database/Cheerleaders-Cheer-71-95-HSUnleashed-details
+Dual Ball,72/95,Uncommon,https://pokemon.tradingcarddex.com/database/Dual-Ball-72-95-HSUnleashed-details
+Emcee's Chatter,73/95,Uncommon,https://pokemon.tradingcarddex.com/database/Emcees-Chatter-73-95-HSUnleashed-details
+Energy Returner,74/95,Uncommon,https://pokemon.tradingcarddex.com/database/Energy-Returner-74-95-HSUnleashed-details
+Engineer's Adjustments,75/95,Uncommon,https://pokemon.tradingcarddex.com/database/Engineers-Adjustments-75-95-HSUnleashed-details
+Good Rod,76/95,Uncommon,https://pokemon.tradingcarddex.com/database/Good-Rod-76-95-HSUnleashed-details
+Interviewer's Questions,77/95,Uncommon,https://pokemon.tradingcarddex.com/database/Interviewers-Questions-77-95-HSUnleashed-details
+Judge,78/95,Uncommon,https://pokemon.tradingcarddex.com/database/Judge-78-95-HSUnleashed-details
+Life Herb,79/95,Uncommon,https://pokemon.tradingcarddex.com/database/Life-Herb-79-95-HSUnleashed-details
+PlusPower,80/95,Uncommon,https://pokemon.tradingcarddex.com/database/PlusPower-80-95-HSUnleashed-details
+Pokémon Circulator,81/95,Uncommon,https://pokemon.tradingcarddex.com/database/Pokmon-Circulator-81-95-HSUnleashed-details
+Rare Candy,82/95,Uncommon,https://pokemon.tradingcarddex.com/database/Rare-Candy-82-95-HSUnleashed-details
+Super Scoop Up,83/95,Uncommon,https://pokemon.tradingcarddex.com/database/Super-Scoop-Up-83-95-HSUnleashed-details
+Crobat,84/95,Rare Prime,https://pokemon.tradingcarddex.com/database/Crobat-84-95-HSUnleashed-details
+Kingdra,85/95,Rare Prime,https://pokemon.tradingcarddex.com/database/Kingdra-85-95-HSUnleashed-details
+Lanturn,86/95,Rare Prime,https://pokemon.tradingcarddex.com/database/Lanturn-86-95-HSUnleashed-details
+Steelix,87/95,Rare Prime,https://pokemon.tradingcarddex.com/database/Steelix-87-95-HSUnleashed-details
+Tyranitar,88/95,Rare Prime,https://pokemon.tradingcarddex.com/database/Tyranitar-88-95-HSUnleashed-details
+Ursaring,89/95,Rare Prime,https://pokemon.tradingcarddex.com/database/Ursaring-89-95-HSUnleashed-details
+Entei & Raikou LEGEND,90/95,LEGEND,https://pokemon.tradingcarddex.com/database/Entei-Raikou-LEGEND-90-95-HSUnleashed-details
+Entei & Raikou LEGEND,91/95,LEGEND,https://pokemon.tradingcarddex.com/database/Entei-Raikou-LEGEND-91-95-HSUnleashed-details
+Raikou & Suicune LEGEND,92/95,LEGEND,https://pokemon.tradingcarddex.com/database/Raikou-Suicune-LEGEND-92-95-HSUnleashed-details
+Raikou & Suicune LEGEND,93/95,LEGEND,https://pokemon.tradingcarddex.com/database/Raikou-Suicune-LEGEND-93-95-HSUnleashed-details
+Suicune & Entei LEGEND,94/95,LEGEND,https://pokemon.tradingcarddex.com/database/Suicune-Entei-LEGEND-94-95-HSUnleashed-details
+Suicune & Entei LEGEND,95/95,LEGEND,https://pokemon.tradingcarddex.com/database/Suicune-Entei-LEGEND-95-95-HSUnleashed-details
+Alph Lithograph,TWO/95,Rare Secret,https://pokemon.tradingcarddex.com/database/Alph-Lithograph-TWO-95-HSUnleashed-details

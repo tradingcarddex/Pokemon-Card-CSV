@@ -1,76 +1,76 @@
-Name,Number,Rarity
-Espeon,1/75,Rare Holo
-Forretress,2/75,Rare Holo
-Hitmontop,3/75,Rare Holo
-Houndoom,4/75,Rare Holo
-Houndour,5/75,Rare Holo
-Kabutops,6/75,Rare Holo
-Magnemite,7/75,Rare Holo
-Politoed,8/75,Rare Holo
-Poliwrath,9/75,Rare Holo
-Scizor,10/75,Rare Holo
-Smeargle,11/75,Rare Holo
-Tyranitar,12/75,Rare Holo
-Umbreon,13/75,Rare Holo
-Unown [A],14/75,Rare Holo
-Ursaring,15/75,Rare Holo
-Wobbuffet,16/75,Rare Holo
-Yanma,17/75,Rare Holo
-Beedrill,18/75,Rare
-Butterfree,19/75,Rare
-Espeon,20/75,Rare
-Forretress,21/75,Rare
-Hitmontop,22/75,Rare
-Houndoom,23/75,Rare
-Houndour,24/75,Rare
-Kabutops,25/75,Rare
-Magnemite,26/75,Rare
-Politoed,27/75,Rare
-Poliwrath,28/75,Rare
-Scizor,29/75,Rare
-Smeargle,30/75,Rare
-Tyranitar,31/75,Rare
-Umbreon,32/75,Rare
-Unown [A],33/75,Rare
-Ursaring,34/75,Rare
-Wobbuffet,35/75,Rare
-Yanma,36/75,Rare
-Corsola,37/75,Uncommon
-Eevee,38/75,Uncommon
-Houndour,39/75,Uncommon
-Igglybuff,40/75,Uncommon
-Kakuna,41/75,Uncommon
-Metapod,42/75,Uncommon
-Omastar,43/75,Uncommon
-Poliwhirl,44/75,Uncommon
-Pupitar,45/75,Uncommon
-Scyther,46/75,Uncommon
-Unown [D],47/75,Uncommon
-Unown [F],48/75,Uncommon
-Unown [M],49/75,Uncommon
-Unown [N],50/75,Uncommon
-Unown [U],51/75,Uncommon
-Xatu,52/75,Uncommon
-Caterpie,53/75,Common
-Dunsparce,54/75,Common
-Hoppip,55/75,Common
-Kabuto,56/75,Common
-Larvitar,57/75,Common
-Mareep,58/75,Common
-Natu,59/75,Common
-Omanyte,60/75,Common
-Pineco,61/75,Common
-Poliwag,62/75,Common
-Sentret,63/75,Common
-Spinarak,64/75,Common
-Teddiursa,65/75,Common
-Tyrogue,66/75,Common
-Unown [E],67/75,Common
-Unown [I],68/75,Common
-Unown [O],69/75,Common
-Weedle,70/75,Common
-Wooper,71/75,Common
-Fossil Egg,72/75,Uncommon
-Hyper Devolution Spray,73/75,Uncommon
-Ruin Wall,74/75,Uncommon
-Energy Ark,75/75,Common
+Name,Number,Rarity,URL
+Espeon,1/75,Rare Holo,https://pokemon.tradingcarddex.com/database/Espeon-1-75-Neo-Discovery-details
+Forretress,2/75,Rare Holo,https://pokemon.tradingcarddex.com/database/Forretress-2-75-Neo-Discovery-details
+Hitmontop,3/75,Rare Holo,https://pokemon.tradingcarddex.com/database/Hitmontop-3-75-Neo-Discovery-details
+Houndoom,4/75,Rare Holo,https://pokemon.tradingcarddex.com/database/Houndoom-4-75-Neo-Discovery-details
+Houndour,5/75,Rare Holo,https://pokemon.tradingcarddex.com/database/Houndour-5-75-Neo-Discovery-details
+Kabutops,6/75,Rare Holo,https://pokemon.tradingcarddex.com/database/Kabutops-6-75-Neo-Discovery-details
+Magnemite,7/75,Rare Holo,https://pokemon.tradingcarddex.com/database/Magnemite-7-75-Neo-Discovery-details
+Politoed,8/75,Rare Holo,https://pokemon.tradingcarddex.com/database/Politoed-8-75-Neo-Discovery-details
+Poliwrath,9/75,Rare Holo,https://pokemon.tradingcarddex.com/database/Poliwrath-9-75-Neo-Discovery-details
+Scizor,10/75,Rare Holo,https://pokemon.tradingcarddex.com/database/Scizor-10-75-Neo-Discovery-details
+Smeargle,11/75,Rare Holo,https://pokemon.tradingcarddex.com/database/Smeargle-11-75-Neo-Discovery-details
+Tyranitar,12/75,Rare Holo,https://pokemon.tradingcarddex.com/database/Tyranitar-12-75-Neo-Discovery-details
+Umbreon,13/75,Rare Holo,https://pokemon.tradingcarddex.com/database/Umbreon-13-75-Neo-Discovery-details
+Unown [A],14/75,Rare Holo,https://pokemon.tradingcarddex.com/database/Unown-A-14-75-Neo-Discovery-details
+Ursaring,15/75,Rare Holo,https://pokemon.tradingcarddex.com/database/Ursaring-15-75-Neo-Discovery-details
+Wobbuffet,16/75,Rare Holo,https://pokemon.tradingcarddex.com/database/Wobbuffet-16-75-Neo-Discovery-details
+Yanma,17/75,Rare Holo,https://pokemon.tradingcarddex.com/database/Yanma-17-75-Neo-Discovery-details
+Beedrill,18/75,Rare,https://pokemon.tradingcarddex.com/database/Beedrill-18-75-Neo-Discovery-details
+Butterfree,19/75,Rare,https://pokemon.tradingcarddex.com/database/Butterfree-19-75-Neo-Discovery-details
+Espeon,20/75,Rare,https://pokemon.tradingcarddex.com/database/Espeon-20-75-Neo-Discovery-details
+Forretress,21/75,Rare,https://pokemon.tradingcarddex.com/database/Forretress-21-75-Neo-Discovery-details
+Hitmontop,22/75,Rare,https://pokemon.tradingcarddex.com/database/Hitmontop-22-75-Neo-Discovery-details
+Houndoom,23/75,Rare,https://pokemon.tradingcarddex.com/database/Houndoom-23-75-Neo-Discovery-details
+Houndour,24/75,Rare,https://pokemon.tradingcarddex.com/database/Houndour-24-75-Neo-Discovery-details
+Kabutops,25/75,Rare,https://pokemon.tradingcarddex.com/database/Kabutops-25-75-Neo-Discovery-details
+Magnemite,26/75,Rare,https://pokemon.tradingcarddex.com/database/Magnemite-26-75-Neo-Discovery-details
+Politoed,27/75,Rare,https://pokemon.tradingcarddex.com/database/Politoed-27-75-Neo-Discovery-details
+Poliwrath,28/75,Rare,https://pokemon.tradingcarddex.com/database/Poliwrath-28-75-Neo-Discovery-details
+Scizor,29/75,Rare,https://pokemon.tradingcarddex.com/database/Scizor-29-75-Neo-Discovery-details
+Smeargle,30/75,Rare,https://pokemon.tradingcarddex.com/database/Smeargle-30-75-Neo-Discovery-details
+Tyranitar,31/75,Rare,https://pokemon.tradingcarddex.com/database/Tyranitar-31-75-Neo-Discovery-details
+Umbreon,32/75,Rare,https://pokemon.tradingcarddex.com/database/Umbreon-32-75-Neo-Discovery-details
+Unown [A],33/75,Rare,https://pokemon.tradingcarddex.com/database/Unown-A-33-75-Neo-Discovery-details
+Ursaring,34/75,Rare,https://pokemon.tradingcarddex.com/database/Ursaring-34-75-Neo-Discovery-details
+Wobbuffet,35/75,Rare,https://pokemon.tradingcarddex.com/database/Wobbuffet-35-75-Neo-Discovery-details
+Yanma,36/75,Rare,https://pokemon.tradingcarddex.com/database/Yanma-36-75-Neo-Discovery-details
+Corsola,37/75,Uncommon,https://pokemon.tradingcarddex.com/database/Corsola-37-75-Neo-Discovery-details
+Eevee,38/75,Uncommon,https://pokemon.tradingcarddex.com/database/Eevee-38-75-Neo-Discovery-details
+Houndour,39/75,Uncommon,https://pokemon.tradingcarddex.com/database/Houndour-39-75-Neo-Discovery-details
+Igglybuff,40/75,Uncommon,https://pokemon.tradingcarddex.com/database/Igglybuff-40-75-Neo-Discovery-details
+Kakuna,41/75,Uncommon,https://pokemon.tradingcarddex.com/database/Kakuna-41-75-Neo-Discovery-details
+Metapod,42/75,Uncommon,https://pokemon.tradingcarddex.com/database/Metapod-42-75-Neo-Discovery-details
+Omastar,43/75,Uncommon,https://pokemon.tradingcarddex.com/database/Omastar-43-75-Neo-Discovery-details
+Poliwhirl,44/75,Uncommon,https://pokemon.tradingcarddex.com/database/Poliwhirl-44-75-Neo-Discovery-details
+Pupitar,45/75,Uncommon,https://pokemon.tradingcarddex.com/database/Pupitar-45-75-Neo-Discovery-details
+Scyther,46/75,Uncommon,https://pokemon.tradingcarddex.com/database/Scyther-46-75-Neo-Discovery-details
+Unown [D],47/75,Uncommon,https://pokemon.tradingcarddex.com/database/Unown-D-47-75-Neo-Discovery-details
+Unown [F],48/75,Uncommon,https://pokemon.tradingcarddex.com/database/Unown-F-48-75-Neo-Discovery-details
+Unown [M],49/75,Uncommon,https://pokemon.tradingcarddex.com/database/Unown-M-49-75-Neo-Discovery-details
+Unown [N],50/75,Uncommon,https://pokemon.tradingcarddex.com/database/Unown-N-50-75-Neo-Discovery-details
+Unown [U],51/75,Uncommon,https://pokemon.tradingcarddex.com/database/Unown-U-51-75-Neo-Discovery-details
+Xatu,52/75,Uncommon,https://pokemon.tradingcarddex.com/database/Xatu-52-75-Neo-Discovery-details
+Caterpie,53/75,Common,https://pokemon.tradingcarddex.com/database/Caterpie-53-75-Neo-Discovery-details
+Dunsparce,54/75,Common,https://pokemon.tradingcarddex.com/database/Dunsparce-54-75-Neo-Discovery-details
+Hoppip,55/75,Common,https://pokemon.tradingcarddex.com/database/Hoppip-55-75-Neo-Discovery-details
+Kabuto,56/75,Common,https://pokemon.tradingcarddex.com/database/Kabuto-56-75-Neo-Discovery-details
+Larvitar,57/75,Common,https://pokemon.tradingcarddex.com/database/Larvitar-57-75-Neo-Discovery-details
+Mareep,58/75,Common,https://pokemon.tradingcarddex.com/database/Mareep-58-75-Neo-Discovery-details
+Natu,59/75,Common,https://pokemon.tradingcarddex.com/database/Natu-59-75-Neo-Discovery-details
+Omanyte,60/75,Common,https://pokemon.tradingcarddex.com/database/Omanyte-60-75-Neo-Discovery-details
+Pineco,61/75,Common,https://pokemon.tradingcarddex.com/database/Pineco-61-75-Neo-Discovery-details
+Poliwag,62/75,Common,https://pokemon.tradingcarddex.com/database/Poliwag-62-75-Neo-Discovery-details
+Sentret,63/75,Common,https://pokemon.tradingcarddex.com/database/Sentret-63-75-Neo-Discovery-details
+Spinarak,64/75,Common,https://pokemon.tradingcarddex.com/database/Spinarak-64-75-Neo-Discovery-details
+Teddiursa,65/75,Common,https://pokemon.tradingcarddex.com/database/Teddiursa-65-75-Neo-Discovery-details
+Tyrogue,66/75,Common,https://pokemon.tradingcarddex.com/database/Tyrogue-66-75-Neo-Discovery-details
+Unown [E],67/75,Common,https://pokemon.tradingcarddex.com/database/Unown-E-67-75-Neo-Discovery-details
+Unown [I],68/75,Common,https://pokemon.tradingcarddex.com/database/Unown-I-68-75-Neo-Discovery-details
+Unown [O],69/75,Common,https://pokemon.tradingcarddex.com/database/Unown-O-69-75-Neo-Discovery-details
+Weedle,70/75,Common,https://pokemon.tradingcarddex.com/database/Weedle-70-75-Neo-Discovery-details
+Wooper,71/75,Common,https://pokemon.tradingcarddex.com/database/Wooper-71-75-Neo-Discovery-details
+Fossil Egg,72/75,Uncommon,https://pokemon.tradingcarddex.com/database/Fossil-Egg-72-75-Neo-Discovery-details
+Hyper Devolution Spray,73/75,Uncommon,https://pokemon.tradingcarddex.com/database/Hyper-Devolution-Spray-73-75-Neo-Discovery-details
+Ruin Wall,74/75,Uncommon,https://pokemon.tradingcarddex.com/database/Ruin-Wall-74-75-Neo-Discovery-details
+Energy Ark,75/75,Common,https://pokemon.tradingcarddex.com/database/Energy-Ark-75-75-Neo-Discovery-details

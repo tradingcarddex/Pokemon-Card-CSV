@@ -1,82 +1,82 @@
-Name,Number,Rarity
-Bulbasaur,1/73,Common
-Ivysaur,2/73,Common
-Venusaur,3/73,Uncommon
-Shroomish,4/73,Common
-Breloom,5/73,Common
-Carnivine,6/73,Uncommon
-Shaymin,7/73,Rare Holo
-Virizion,8/73,Rare Holo
-Shining Genesect,9/73,Rare Shining
-Entei-GX,10/73,Rare Holo GX
-Entei-GX,10a/73,Rare Holo GX
-Torkoal,11/73,Common
-Larvesta,12/73,Common
-Volcarona,13/73,Uncommon
-Reshiram,14/73,Rare Holo
-Litten,15/73,Common
-Torracat,16/73,Common
-Incineroar,17/73,Uncommon
-Totodile,18/73,Common
-Croconaw,19/73,Common
-Feraligatr,20/73,Uncommon
-Qwilfish,21/73,Common
-Buizel,22/73,Common
-Floatzel,23/73,Uncommon
-Palkia,24/73,Rare Holo
-Manaphy,25/73,Rare Holo
-Keldeo,26/73,Rare Holo
-Shining Volcanion,27/73,Rare Shining
-Pikachu,28/73,Common
-Raichu-GX,29/73,Rare Holo GX
-Voltorb,30/73,Common
-Electrode,31/73,Uncommon
-Raikou,32/73,Rare Holo
-Plusle,33/73,Common
-Minun,34/73,Common
-Zekrom,35/73,Rare Holo
-Ekans,36/73,Common
-Arbok,37/73,Uncommon
-Jynx,38/73,Common
-Mewtwo-GX,39/73,Rare Holo GX
-Shining Mew,40/73,Rare Shining
-Latios,41/73,Rare Holo
-Shining Jirachi,42/73,Rare Shining
-Golett,43/73,Common
-Golurk,44/73,Uncommon
-Marshadow,45/73,Rare Holo
-Stunfisk,46/73,Common
-Spiritomb,47/73,Uncommon
-Purrloin,48/73,Common
-Liepard,49/73,Uncommon
-Scraggy,50/73,Common
-Scrafty,51/73,Uncommon
-Zorua,52/73,Common
-Zoroark-GX,53/73,Rare Holo GX
-Yveltal,54/73,Rare Holo
-Hoopa,55/73,Rare Holo
-Shining Rayquaza,56/73,Rare Shining
-Shining Arceus,57/73,Rare Shining
-Damage Mover,58/73,Uncommon
-Energy Retrieval,59/73,Uncommon
-Great Ball,60/73,Uncommon
-Hau,61/73,Uncommon
-Lillie,62/73,Uncommon
-Pokémon Breeder,63/73,Uncommon
-Pokémon Catcher,64/73,Uncommon
-Sophocles,65/73,Uncommon
-Super Scoop Up,66/73,Uncommon
-Switch,67/73,Uncommon
-Ultra Ball,68/73,Uncommon
-Ultra Ball,68a/73,Uncommon
-Double Colorless Energy,69/73,Uncommon
-Warp Energy,70/73,Uncommon
-Entei-GX,71/73,Rare Ultra
-Mewtwo-GX,72/73,Rare Ultra
-Pokémon Breeder,73/73,Rare Ultra
-Entei-GX,74/73,Rare Rainbow
-Raichu-GX,75/73,Rare Rainbow
-Mewtwo-GX,76/73,Rare Rainbow
-Zoroark-GX,77/73,Rare Rainbow
-Zoroark-GX,77a/73,Rare Ultra
-Mewtwo-GX,78/73,Rare Secret
+Name,Number,Rarity,URL
+Bulbasaur,1/73,Common,https://pokemon.tradingcarddex.com/database/Bulbasaur-1-73-Shining-Legends-details
+Ivysaur,2/73,Common,https://pokemon.tradingcarddex.com/database/Ivysaur-2-73-Shining-Legends-details
+Venusaur,3/73,Uncommon,https://pokemon.tradingcarddex.com/database/Venusaur-3-73-Shining-Legends-details
+Shroomish,4/73,Common,https://pokemon.tradingcarddex.com/database/Shroomish-4-73-Shining-Legends-details
+Breloom,5/73,Common,https://pokemon.tradingcarddex.com/database/Breloom-5-73-Shining-Legends-details
+Carnivine,6/73,Uncommon,https://pokemon.tradingcarddex.com/database/Carnivine-6-73-Shining-Legends-details
+Shaymin,7/73,Rare Holo,https://pokemon.tradingcarddex.com/database/Shaymin-7-73-Shining-Legends-details
+Virizion,8/73,Rare Holo,https://pokemon.tradingcarddex.com/database/Virizion-8-73-Shining-Legends-details
+Shining Genesect,9/73,Rare Shining,https://pokemon.tradingcarddex.com/database/Shining-Genesect-9-73-Shining-Legends-details
+Entei-GX,10/73,Rare Holo GX,https://pokemon.tradingcarddex.com/database/Entei-GX-10-73-Shining-Legends-details
+Entei-GX,10a/73,Rare Holo GX,https://pokemon.tradingcarddex.com/database/Entei-GX-10a-73-Shining-Legends-details
+Torkoal,11/73,Common,https://pokemon.tradingcarddex.com/database/Torkoal-11-73-Shining-Legends-details
+Larvesta,12/73,Common,https://pokemon.tradingcarddex.com/database/Larvesta-12-73-Shining-Legends-details
+Volcarona,13/73,Uncommon,https://pokemon.tradingcarddex.com/database/Volcarona-13-73-Shining-Legends-details
+Reshiram,14/73,Rare Holo,https://pokemon.tradingcarddex.com/database/Reshiram-14-73-Shining-Legends-details
+Litten,15/73,Common,https://pokemon.tradingcarddex.com/database/Litten-15-73-Shining-Legends-details
+Torracat,16/73,Common,https://pokemon.tradingcarddex.com/database/Torracat-16-73-Shining-Legends-details
+Incineroar,17/73,Uncommon,https://pokemon.tradingcarddex.com/database/Incineroar-17-73-Shining-Legends-details
+Totodile,18/73,Common,https://pokemon.tradingcarddex.com/database/Totodile-18-73-Shining-Legends-details
+Croconaw,19/73,Common,https://pokemon.tradingcarddex.com/database/Croconaw-19-73-Shining-Legends-details
+Feraligatr,20/73,Uncommon,https://pokemon.tradingcarddex.com/database/Feraligatr-20-73-Shining-Legends-details
+Qwilfish,21/73,Common,https://pokemon.tradingcarddex.com/database/Qwilfish-21-73-Shining-Legends-details
+Buizel,22/73,Common,https://pokemon.tradingcarddex.com/database/Buizel-22-73-Shining-Legends-details
+Floatzel,23/73,Uncommon,https://pokemon.tradingcarddex.com/database/Floatzel-23-73-Shining-Legends-details
+Palkia,24/73,Rare Holo,https://pokemon.tradingcarddex.com/database/Palkia-24-73-Shining-Legends-details
+Manaphy,25/73,Rare Holo,https://pokemon.tradingcarddex.com/database/Manaphy-25-73-Shining-Legends-details
+Keldeo,26/73,Rare Holo,https://pokemon.tradingcarddex.com/database/Keldeo-26-73-Shining-Legends-details
+Shining Volcanion,27/73,Rare Shining,https://pokemon.tradingcarddex.com/database/Shining-Volcanion-27-73-Shining-Legends-details
+Pikachu,28/73,Common,https://pokemon.tradingcarddex.com/database/Pikachu-28-73-Shining-Legends-details
+Raichu-GX,29/73,Rare Holo GX,https://pokemon.tradingcarddex.com/database/Raichu-GX-29-73-Shining-Legends-details
+Voltorb,30/73,Common,https://pokemon.tradingcarddex.com/database/Voltorb-30-73-Shining-Legends-details
+Electrode,31/73,Uncommon,https://pokemon.tradingcarddex.com/database/Electrode-31-73-Shining-Legends-details
+Raikou,32/73,Rare Holo,https://pokemon.tradingcarddex.com/database/Raikou-32-73-Shining-Legends-details
+Plusle,33/73,Common,https://pokemon.tradingcarddex.com/database/Plusle-33-73-Shining-Legends-details
+Minun,34/73,Common,https://pokemon.tradingcarddex.com/database/Minun-34-73-Shining-Legends-details
+Zekrom,35/73,Rare Holo,https://pokemon.tradingcarddex.com/database/Zekrom-35-73-Shining-Legends-details
+Ekans,36/73,Common,https://pokemon.tradingcarddex.com/database/Ekans-36-73-Shining-Legends-details
+Arbok,37/73,Uncommon,https://pokemon.tradingcarddex.com/database/Arbok-37-73-Shining-Legends-details
+Jynx,38/73,Common,https://pokemon.tradingcarddex.com/database/Jynx-38-73-Shining-Legends-details
+Mewtwo-GX,39/73,Rare Holo GX,https://pokemon.tradingcarddex.com/database/Mewtwo-GX-39-73-Shining-Legends-details
+Shining Mew,40/73,Rare Shining,https://pokemon.tradingcarddex.com/database/Shining-Mew-40-73-Shining-Legends-details
+Latios,41/73,Rare Holo,https://pokemon.tradingcarddex.com/database/Latios-41-73-Shining-Legends-details
+Shining Jirachi,42/73,Rare Shining,https://pokemon.tradingcarddex.com/database/Shining-Jirachi-42-73-Shining-Legends-details
+Golett,43/73,Common,https://pokemon.tradingcarddex.com/database/Golett-43-73-Shining-Legends-details
+Golurk,44/73,Uncommon,https://pokemon.tradingcarddex.com/database/Golurk-44-73-Shining-Legends-details
+Marshadow,45/73,Rare Holo,https://pokemon.tradingcarddex.com/database/Marshadow-45-73-Shining-Legends-details
+Stunfisk,46/73,Common,https://pokemon.tradingcarddex.com/database/Stunfisk-46-73-Shining-Legends-details
+Spiritomb,47/73,Uncommon,https://pokemon.tradingcarddex.com/database/Spiritomb-47-73-Shining-Legends-details
+Purrloin,48/73,Common,https://pokemon.tradingcarddex.com/database/Purrloin-48-73-Shining-Legends-details
+Liepard,49/73,Uncommon,https://pokemon.tradingcarddex.com/database/Liepard-49-73-Shining-Legends-details
+Scraggy,50/73,Common,https://pokemon.tradingcarddex.com/database/Scraggy-50-73-Shining-Legends-details
+Scrafty,51/73,Uncommon,https://pokemon.tradingcarddex.com/database/Scrafty-51-73-Shining-Legends-details
+Zorua,52/73,Common,https://pokemon.tradingcarddex.com/database/Zorua-52-73-Shining-Legends-details
+Zoroark-GX,53/73,Rare Holo GX,https://pokemon.tradingcarddex.com/database/Zoroark-GX-53-73-Shining-Legends-details
+Yveltal,54/73,Rare Holo,https://pokemon.tradingcarddex.com/database/Yveltal-54-73-Shining-Legends-details
+Hoopa,55/73,Rare Holo,https://pokemon.tradingcarddex.com/database/Hoopa-55-73-Shining-Legends-details
+Shining Rayquaza,56/73,Rare Shining,https://pokemon.tradingcarddex.com/database/Shining-Rayquaza-56-73-Shining-Legends-details
+Shining Arceus,57/73,Rare Shining,https://pokemon.tradingcarddex.com/database/Shining-Arceus-57-73-Shining-Legends-details
+Damage Mover,58/73,Uncommon,https://pokemon.tradingcarddex.com/database/Damage-Mover-58-73-Shining-Legends-details
+Energy Retrieval,59/73,Uncommon,https://pokemon.tradingcarddex.com/database/Energy-Retrieval-59-73-Shining-Legends-details
+Great Ball,60/73,Uncommon,https://pokemon.tradingcarddex.com/database/Great-Ball-60-73-Shining-Legends-details
+Hau,61/73,Uncommon,https://pokemon.tradingcarddex.com/database/Hau-61-73-Shining-Legends-details
+Lillie,62/73,Uncommon,https://pokemon.tradingcarddex.com/database/Lillie-62-73-Shining-Legends-details
+Pokémon Breeder,63/73,Uncommon,https://pokemon.tradingcarddex.com/database/Pokmon-Breeder-63-73-Shining-Legends-details
+Pokémon Catcher,64/73,Uncommon,https://pokemon.tradingcarddex.com/database/Pokmon-Catcher-64-73-Shining-Legends-details
+Sophocles,65/73,Uncommon,https://pokemon.tradingcarddex.com/database/Sophocles-65-73-Shining-Legends-details
+Super Scoop Up,66/73,Uncommon,https://pokemon.tradingcarddex.com/database/Super-Scoop-Up-66-73-Shining-Legends-details
+Switch,67/73,Uncommon,https://pokemon.tradingcarddex.com/database/Switch-67-73-Shining-Legends-details
+Ultra Ball,68/73,Uncommon,https://pokemon.tradingcarddex.com/database/Ultra-Ball-68-73-Shining-Legends-details
+Ultra Ball,68a/73,Uncommon,https://pokemon.tradingcarddex.com/database/Ultra-Ball-68a-73-Shining-Legends-details
+Double Colorless Energy,69/73,Uncommon,https://pokemon.tradingcarddex.com/database/Double-Colorless-Energy-69-73-Shining-Legends-details
+Warp Energy,70/73,Uncommon,https://pokemon.tradingcarddex.com/database/Warp-Energy-70-73-Shining-Legends-details
+Entei-GX,71/73,Rare Ultra,https://pokemon.tradingcarddex.com/database/Entei-GX-71-73-Shining-Legends-details
+Mewtwo-GX,72/73,Rare Ultra,https://pokemon.tradingcarddex.com/database/Mewtwo-GX-72-73-Shining-Legends-details
+Pokémon Breeder,73/73,Rare Ultra,https://pokemon.tradingcarddex.com/database/Pokmon-Breeder-73-73-Shining-Legends-details
+Entei-GX,74/73,Rare Rainbow,https://pokemon.tradingcarddex.com/database/Entei-GX-74-73-Shining-Legends-details
+Raichu-GX,75/73,Rare Rainbow,https://pokemon.tradingcarddex.com/database/Raichu-GX-75-73-Shining-Legends-details
+Mewtwo-GX,76/73,Rare Rainbow,https://pokemon.tradingcarddex.com/database/Mewtwo-GX-76-73-Shining-Legends-details
+Zoroark-GX,77/73,Rare Rainbow,https://pokemon.tradingcarddex.com/database/Zoroark-GX-77-73-Shining-Legends-details
+Zoroark-GX,77a/73,Rare Ultra,https://pokemon.tradingcarddex.com/database/Zoroark-GX-77a-73-Shining-Legends-details
+Mewtwo-GX,78/73,Rare Secret,https://pokemon.tradingcarddex.com/database/Mewtwo-GX-78-73-Shining-Legends-details

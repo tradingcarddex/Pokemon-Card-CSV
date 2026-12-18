@@ -1,81 +1,81 @@
-Name,Number,Rarity
-Venusaur V,1/73,Rare Holo V
-Weedle,2/73,Common
-Kakuna,3/73,Common
-Beedrill,4/73,Uncommon
-Eldegoss V,5/73,Rare Holo V
-Vulpix,6/73,Common
-Victini,7/73,Uncommon
-Incineroar V,8/73,Rare Holo V
-Sizzlipede,9/73,Common
-Centiskorch,10/73,Rare Holo
-Carvanha,11/73,Common
-Sharpedo,12/73,Uncommon
-Wailord V,13/73,Rare Holo V
-Drednaw V,14/73,Rare Holo V
-Drednaw VMAX,15/73,Rare Holo VMAX
-Gardevoir V,16/73,Rare Holo V
-Gardevoir VMAX,17/73,Rare Holo VMAX
-Hatenna,18/73,Common
-Hattrem,19/73,Uncommon
-Hatterene,20/73,Rare Holo
-Galarian Cursola V,21/73,Rare Holo V
-Alcremie V,22/73,Rare Holo V
-Alcremie VMAX,23/73,Rare Holo VMAX
-Machop,24/73,Common
-Machoke,25/73,Uncommon
-Machamp,26/73,Rare Holo
-Lucario V,27/73,Rare Holo V
-Zygarde,28/73,Rare Holo
-Rockruff,29/73,Common
-Lycanroc,30/73,Rare Holo
-Rolycoly,31/73,Common
-Grapploct V,32/73,Rare Holo V
-Ekans,33/73,Common
-Arbok,34/73,Uncommon
-Galarian Zigzagoon,35/73,Common
-Galarian Linoone,36/73,Common
-Galarian Obstagoon,37/73,Rare Holo
-Absol,38/73,Uncommon
-Purrloin,39/73,Common
-Liepard,40/73,Uncommon
-Scraggy,41/73,Common
-Scrafty,42/73,Rare Holo
-Trubbish,43/73,Common
-Inkay,44/73,Common
-Malamar,45/73,Uncommon
-Nickit,46/73,Common
-Duraludon V,47/73,Rare Holo V
-Swablu,48/73,Common
-Altaria,49/73,Rare Holo
-Bede,50/73,Uncommon
-Full Heal,51/73,Uncommon
-Great Ball,52/73,Uncommon
-Hop,53/73,Uncommon
-Hyper Potion,54/73,Uncommon
-Kabu,55/73,Uncommon
-Marnie,56/73,Rare Holo
-Milo,57/73,Uncommon
-Piers,58/73,Uncommon
-Poké Ball,59/73,Common
-Pokémon Center Lady,60/73,Uncommon
-Potion,61/73,Common
-Professor's Research (Professor Magnolia),62/73,Rare Holo
-Rotom Bike,63/73,Uncommon
-Rotom Phone,64/73,Uncommon
-Sonia,65/73,Uncommon
-Suspicious Food Tin,66/73,Uncommon
-Team Yell Grunt,67/73,Uncommon
-Turffield Stadium,68/73,Uncommon
-Drednaw V,69/73,Rare Ultra
-Gardevoir V,70/73,Rare Ultra
-Galarian Cursola V,71/73,Rare Ultra
-Grapploct V,72/73,Rare Ultra
-Hop,73/73,Rare Ultra
-Charizard VMAX,74/73,Rare Rainbow
-Drednaw VMAX,75/73,Rare Rainbow
-Gardevoir VMAX,76/73,Rare Rainbow
-Kabu,77/73,Rare Rainbow
-Piers,78/73,Rare Rainbow
-Charizard V,79/73,Rare Secret
-Suspicious Food Tin,80/73,Rare Secret
+Name,Number,Rarity,URL
+Venusaur V,1/73,Rare Holo V,https://pokemon.tradingcarddex.com/database/Venusaur-V-1-73-Champions-Path-details
+Weedle,2/73,Common,https://pokemon.tradingcarddex.com/database/Weedle-2-73-Champions-Path-details
+Kakuna,3/73,Common,https://pokemon.tradingcarddex.com/database/Kakuna-3-73-Champions-Path-details
+Beedrill,4/73,Uncommon,https://pokemon.tradingcarddex.com/database/Beedrill-4-73-Champions-Path-details
+Eldegoss V,5/73,Rare Holo V,https://pokemon.tradingcarddex.com/database/Eldegoss-V-5-73-Champions-Path-details
+Vulpix,6/73,Common,https://pokemon.tradingcarddex.com/database/Vulpix-6-73-Champions-Path-details
+Victini,7/73,Uncommon,https://pokemon.tradingcarddex.com/database/Victini-7-73-Champions-Path-details
+Incineroar V,8/73,Rare Holo V,https://pokemon.tradingcarddex.com/database/Incineroar-V-8-73-Champions-Path-details
+Sizzlipede,9/73,Common,https://pokemon.tradingcarddex.com/database/Sizzlipede-9-73-Champions-Path-details
+Centiskorch,10/73,Rare Holo,https://pokemon.tradingcarddex.com/database/Centiskorch-10-73-Champions-Path-details
+Carvanha,11/73,Common,https://pokemon.tradingcarddex.com/database/Carvanha-11-73-Champions-Path-details
+Sharpedo,12/73,Uncommon,https://pokemon.tradingcarddex.com/database/Sharpedo-12-73-Champions-Path-details
+Wailord V,13/73,Rare Holo V,https://pokemon.tradingcarddex.com/database/Wailord-V-13-73-Champions-Path-details
+Drednaw V,14/73,Rare Holo V,https://pokemon.tradingcarddex.com/database/Drednaw-V-14-73-Champions-Path-details
+Drednaw VMAX,15/73,Rare Holo VMAX,https://pokemon.tradingcarddex.com/database/Drednaw-VMAX-15-73-Champions-Path-details
+Gardevoir V,16/73,Rare Holo V,https://pokemon.tradingcarddex.com/database/Gardevoir-V-16-73-Champions-Path-details
+Gardevoir VMAX,17/73,Rare Holo VMAX,https://pokemon.tradingcarddex.com/database/Gardevoir-VMAX-17-73-Champions-Path-details
+Hatenna,18/73,Common,https://pokemon.tradingcarddex.com/database/Hatenna-18-73-Champions-Path-details
+Hattrem,19/73,Uncommon,https://pokemon.tradingcarddex.com/database/Hattrem-19-73-Champions-Path-details
+Hatterene,20/73,Rare Holo,https://pokemon.tradingcarddex.com/database/Hatterene-20-73-Champions-Path-details
+Galarian Cursola V,21/73,Rare Holo V,https://pokemon.tradingcarddex.com/database/Galarian-Cursola-V-21-73-Champions-Path-details
+Alcremie V,22/73,Rare Holo V,https://pokemon.tradingcarddex.com/database/Alcremie-V-22-73-Champions-Path-details
+Alcremie VMAX,23/73,Rare Holo VMAX,https://pokemon.tradingcarddex.com/database/Alcremie-VMAX-23-73-Champions-Path-details
+Machop,24/73,Common,https://pokemon.tradingcarddex.com/database/Machop-24-73-Champions-Path-details
+Machoke,25/73,Uncommon,https://pokemon.tradingcarddex.com/database/Machoke-25-73-Champions-Path-details
+Machamp,26/73,Rare Holo,https://pokemon.tradingcarddex.com/database/Machamp-26-73-Champions-Path-details
+Lucario V,27/73,Rare Holo V,https://pokemon.tradingcarddex.com/database/Lucario-V-27-73-Champions-Path-details
+Zygarde,28/73,Rare Holo,https://pokemon.tradingcarddex.com/database/Zygarde-28-73-Champions-Path-details
+Rockruff,29/73,Common,https://pokemon.tradingcarddex.com/database/Rockruff-29-73-Champions-Path-details
+Lycanroc,30/73,Rare Holo,https://pokemon.tradingcarddex.com/database/Lycanroc-30-73-Champions-Path-details
+Rolycoly,31/73,Common,https://pokemon.tradingcarddex.com/database/Rolycoly-31-73-Champions-Path-details
+Grapploct V,32/73,Rare Holo V,https://pokemon.tradingcarddex.com/database/Grapploct-V-32-73-Champions-Path-details
+Ekans,33/73,Common,https://pokemon.tradingcarddex.com/database/Ekans-33-73-Champions-Path-details
+Arbok,34/73,Uncommon,https://pokemon.tradingcarddex.com/database/Arbok-34-73-Champions-Path-details
+Galarian Zigzagoon,35/73,Common,https://pokemon.tradingcarddex.com/database/Galarian-Zigzagoon-35-73-Champions-Path-details
+Galarian Linoone,36/73,Common,https://pokemon.tradingcarddex.com/database/Galarian-Linoone-36-73-Champions-Path-details
+Galarian Obstagoon,37/73,Rare Holo,https://pokemon.tradingcarddex.com/database/Galarian-Obstagoon-37-73-Champions-Path-details
+Absol,38/73,Uncommon,https://pokemon.tradingcarddex.com/database/Absol-38-73-Champions-Path-details
+Purrloin,39/73,Common,https://pokemon.tradingcarddex.com/database/Purrloin-39-73-Champions-Path-details
+Liepard,40/73,Uncommon,https://pokemon.tradingcarddex.com/database/Liepard-40-73-Champions-Path-details
+Scraggy,41/73,Common,https://pokemon.tradingcarddex.com/database/Scraggy-41-73-Champions-Path-details
+Scrafty,42/73,Rare Holo,https://pokemon.tradingcarddex.com/database/Scrafty-42-73-Champions-Path-details
+Trubbish,43/73,Common,https://pokemon.tradingcarddex.com/database/Trubbish-43-73-Champions-Path-details
+Inkay,44/73,Common,https://pokemon.tradingcarddex.com/database/Inkay-44-73-Champions-Path-details
+Malamar,45/73,Uncommon,https://pokemon.tradingcarddex.com/database/Malamar-45-73-Champions-Path-details
+Nickit,46/73,Common,https://pokemon.tradingcarddex.com/database/Nickit-46-73-Champions-Path-details
+Duraludon V,47/73,Rare Holo V,https://pokemon.tradingcarddex.com/database/Duraludon-V-47-73-Champions-Path-details
+Swablu,48/73,Common,https://pokemon.tradingcarddex.com/database/Swablu-48-73-Champions-Path-details
+Altaria,49/73,Rare Holo,https://pokemon.tradingcarddex.com/database/Altaria-49-73-Champions-Path-details
+Bede,50/73,Uncommon,https://pokemon.tradingcarddex.com/database/Bede-50-73-Champions-Path-details
+Full Heal,51/73,Uncommon,https://pokemon.tradingcarddex.com/database/Full-Heal-51-73-Champions-Path-details
+Great Ball,52/73,Uncommon,https://pokemon.tradingcarddex.com/database/Great-Ball-52-73-Champions-Path-details
+Hop,53/73,Uncommon,https://pokemon.tradingcarddex.com/database/Hop-53-73-Champions-Path-details
+Hyper Potion,54/73,Uncommon,https://pokemon.tradingcarddex.com/database/Hyper-Potion-54-73-Champions-Path-details
+Kabu,55/73,Uncommon,https://pokemon.tradingcarddex.com/database/Kabu-55-73-Champions-Path-details
+Marnie,56/73,Rare Holo,https://pokemon.tradingcarddex.com/database/Marnie-56-73-Champions-Path-details
+Milo,57/73,Uncommon,https://pokemon.tradingcarddex.com/database/Milo-57-73-Champions-Path-details
+Piers,58/73,Uncommon,https://pokemon.tradingcarddex.com/database/Piers-58-73-Champions-Path-details
+Poké Ball,59/73,Common,https://pokemon.tradingcarddex.com/database/Pok-Ball-59-73-Champions-Path-details
+Pokémon Center Lady,60/73,Uncommon,https://pokemon.tradingcarddex.com/database/Pokmon-Center-Lady-60-73-Champions-Path-details
+Potion,61/73,Common,https://pokemon.tradingcarddex.com/database/Potion-61-73-Champions-Path-details
+Professor's Research (Professor Magnolia),62/73,Rare Holo,https://pokemon.tradingcarddex.com/database/Professors-Research-Professor-Magnolia-62-73-Champions-Path-details
+Rotom Bike,63/73,Uncommon,https://pokemon.tradingcarddex.com/database/Rotom-Bike-63-73-Champions-Path-details
+Rotom Phone,64/73,Uncommon,https://pokemon.tradingcarddex.com/database/Rotom-Phone-64-73-Champions-Path-details
+Sonia,65/73,Uncommon,https://pokemon.tradingcarddex.com/database/Sonia-65-73-Champions-Path-details
+Suspicious Food Tin,66/73,Uncommon,https://pokemon.tradingcarddex.com/database/Suspicious-Food-Tin-66-73-Champions-Path-details
+Team Yell Grunt,67/73,Uncommon,https://pokemon.tradingcarddex.com/database/Team-Yell-Grunt-67-73-Champions-Path-details
+Turffield Stadium,68/73,Uncommon,https://pokemon.tradingcarddex.com/database/Turffield-Stadium-68-73-Champions-Path-details
+Drednaw V,69/73,Rare Ultra,https://pokemon.tradingcarddex.com/database/Drednaw-V-69-73-Champions-Path-details
+Gardevoir V,70/73,Rare Ultra,https://pokemon.tradingcarddex.com/database/Gardevoir-V-70-73-Champions-Path-details
+Galarian Cursola V,71/73,Rare Ultra,https://pokemon.tradingcarddex.com/database/Galarian-Cursola-V-71-73-Champions-Path-details
+Grapploct V,72/73,Rare Ultra,https://pokemon.tradingcarddex.com/database/Grapploct-V-72-73-Champions-Path-details
+Hop,73/73,Rare Ultra,https://pokemon.tradingcarddex.com/database/Hop-73-73-Champions-Path-details
+Charizard VMAX,74/73,Rare Rainbow,https://pokemon.tradingcarddex.com/database/Charizard-VMAX-74-73-Champions-Path-details
+Drednaw VMAX,75/73,Rare Rainbow,https://pokemon.tradingcarddex.com/database/Drednaw-VMAX-75-73-Champions-Path-details
+Gardevoir VMAX,76/73,Rare Rainbow,https://pokemon.tradingcarddex.com/database/Gardevoir-VMAX-76-73-Champions-Path-details
+Kabu,77/73,Rare Rainbow,https://pokemon.tradingcarddex.com/database/Kabu-77-73-Champions-Path-details
+Piers,78/73,Rare Rainbow,https://pokemon.tradingcarddex.com/database/Piers-78-73-Champions-Path-details
+Charizard V,79/73,Rare Secret,https://pokemon.tradingcarddex.com/database/Charizard-V-79-73-Champions-Path-details
+Suspicious Food Tin,80/73,Rare Secret,https://pokemon.tradingcarddex.com/database/Suspicious-Food-Tin-80-73-Champions-Path-details

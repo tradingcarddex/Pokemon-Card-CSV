@@ -1,101 +1,101 @@
-Name,Number,Rarity
-Articuno,1/100,Rare Holo
-Cresselia,2/100,Rare Holo
-Darkrai,3/100,Rare Holo
-Dialga,4/100,Rare Holo
-Glaceon,5/100,Rare Holo
-Kabutops,6/100,Rare Holo
-Leafeon,7/100,Rare Holo
-Manaphy,8/100,Rare Holo
-Mewtwo,9/100,Rare Holo
-Moltres,10/100,Rare Holo
-Palkia,11/100,Rare Holo
-Phione,12/100,Rare Holo
-Rotom,13/100,Rare Holo
-Zapdos,14/100,Rare Holo
-Aerodactyl,15/100,Rare
-Bronzong,16/100,Rare
-Empoleon,17/100,Rare
-Espeon,18/100,Rare
-Flareon,19/100,Rare
-Glaceon,20/100,Rare
-Hippowdon,21/100,Rare
-Infernape,22/100,Rare
-Jolteon,23/100,Rare
-Leafeon,24/100,Rare
-Minun,25/100,Rare
-Omastar,26/100,Rare
-Phione,27/100,Rare
-Plusle,28/100,Rare
-Scizor,29/100,Rare
-Torterra,30/100,Rare
-Toxicroak,31/100,Rare
-Umbreon,32/100,Rare
-Unown [P],33/100,Rare
-Vaporeon,34/100,Rare
-Ambipom,35/100,Uncommon
-Fearow,36/100,Uncommon
-Grotle,37/100,Uncommon
-Kangaskhan,38/100,Uncommon
-Lickitung,39/100,Uncommon
-Manectric,40/100,Uncommon
-Monferno,41/100,Uncommon
-Mothim,42/100,Uncommon
-Pachirisu,43/100,Uncommon
-Prinplup,44/100,Uncommon
-Raichu,45/100,Uncommon
-Scyther,46/100,Uncommon
-Staravia,47/100,Uncommon
-Sudowoodo,48/100,Uncommon
-Unown [Q],49/100,Uncommon
-Aipom,50/100,Common
-Aipom,51/100,Common
-Bronzor,52/100,Common
-Buneary,53/100,Common
-Burmy Sandy Cloak,54/100,Common
-Chatot,55/100,Common
-Chimchar,56/100,Common
-Chimchar,57/100,Common
-Chingling,58/100,Common
-Combee,59/100,Common
-Croagunk,60/100,Common
-Drifloon,61/100,Common
-Eevee,62/100,Common
-Eevee,63/100,Common
-Electrike,64/100,Common
-Glameow,65/100,Common
-Hippopotas,66/100,Common
-Kabuto,67/100,Common
-Munchlax,68/100,Common
-Omanyte,69/100,Common
-Pikachu,70/100,Common
-Piplup,71/100,Common
-Piplup,72/100,Common
-Shellos East Sea,73/100,Common
-Spearow,74/100,Common
-Starly,75/100,Common
-Stunky,76/100,Common
-Turtwig,77/100,Common
-Turtwig,78/100,Common
-Dawn Stadium,79/100,Uncommon
-Dusk Ball,80/100,Uncommon
-Energy Restore,81/100,Uncommon
-Fossil Excavator,82/100,Uncommon
-Mom's Kindness,83/100,Uncommon
-Old Amber,84/100,Uncommon
-Poké Ball,85/100,Uncommon
-Quick Ball,86/100,Uncommon
-Super Scoop Up,87/100,Uncommon
-Warp Point,88/100,Uncommon
-Dome Fossil,89/100,Common
-Energy Search,90/100,Common
-Helix Fossil,91/100,Common
-Call Energy,92/100,Uncommon
-Darkness Energy,93/100,Uncommon
-Health Energy,94/100,Uncommon
-Metal Energy,95/100,Uncommon
-Recover Energy,96/100,Uncommon
-Garchomp LV.X,97/100,Rare Holo LV.X
-Glaceon LV.X,98/100,Rare Holo LV.X
-Leafeon LV.X,99/100,Rare Holo LV.X
-Porygon-Z LV.X,100/100,Rare Holo LV.X
+Name,Number,Rarity,URL
+Articuno,1/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Articuno-1-100-Majestic-Dawn-details
+Cresselia,2/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Cresselia-2-100-Majestic-Dawn-details
+Darkrai,3/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Darkrai-3-100-Majestic-Dawn-details
+Dialga,4/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Dialga-4-100-Majestic-Dawn-details
+Glaceon,5/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Glaceon-5-100-Majestic-Dawn-details
+Kabutops,6/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Kabutops-6-100-Majestic-Dawn-details
+Leafeon,7/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Leafeon-7-100-Majestic-Dawn-details
+Manaphy,8/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Manaphy-8-100-Majestic-Dawn-details
+Mewtwo,9/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Mewtwo-9-100-Majestic-Dawn-details
+Moltres,10/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Moltres-10-100-Majestic-Dawn-details
+Palkia,11/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Palkia-11-100-Majestic-Dawn-details
+Phione,12/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Phione-12-100-Majestic-Dawn-details
+Rotom,13/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Rotom-13-100-Majestic-Dawn-details
+Zapdos,14/100,Rare Holo,https://pokemon.tradingcarddex.com/database/Zapdos-14-100-Majestic-Dawn-details
+Aerodactyl,15/100,Rare,https://pokemon.tradingcarddex.com/database/Aerodactyl-15-100-Majestic-Dawn-details
+Bronzong,16/100,Rare,https://pokemon.tradingcarddex.com/database/Bronzong-16-100-Majestic-Dawn-details
+Empoleon,17/100,Rare,https://pokemon.tradingcarddex.com/database/Empoleon-17-100-Majestic-Dawn-details
+Espeon,18/100,Rare,https://pokemon.tradingcarddex.com/database/Espeon-18-100-Majestic-Dawn-details
+Flareon,19/100,Rare,https://pokemon.tradingcarddex.com/database/Flareon-19-100-Majestic-Dawn-details
+Glaceon,20/100,Rare,https://pokemon.tradingcarddex.com/database/Glaceon-20-100-Majestic-Dawn-details
+Hippowdon,21/100,Rare,https://pokemon.tradingcarddex.com/database/Hippowdon-21-100-Majestic-Dawn-details
+Infernape,22/100,Rare,https://pokemon.tradingcarddex.com/database/Infernape-22-100-Majestic-Dawn-details
+Jolteon,23/100,Rare,https://pokemon.tradingcarddex.com/database/Jolteon-23-100-Majestic-Dawn-details
+Leafeon,24/100,Rare,https://pokemon.tradingcarddex.com/database/Leafeon-24-100-Majestic-Dawn-details
+Minun,25/100,Rare,https://pokemon.tradingcarddex.com/database/Minun-25-100-Majestic-Dawn-details
+Omastar,26/100,Rare,https://pokemon.tradingcarddex.com/database/Omastar-26-100-Majestic-Dawn-details
+Phione,27/100,Rare,https://pokemon.tradingcarddex.com/database/Phione-27-100-Majestic-Dawn-details
+Plusle,28/100,Rare,https://pokemon.tradingcarddex.com/database/Plusle-28-100-Majestic-Dawn-details
+Scizor,29/100,Rare,https://pokemon.tradingcarddex.com/database/Scizor-29-100-Majestic-Dawn-details
+Torterra,30/100,Rare,https://pokemon.tradingcarddex.com/database/Torterra-30-100-Majestic-Dawn-details
+Toxicroak,31/100,Rare,https://pokemon.tradingcarddex.com/database/Toxicroak-31-100-Majestic-Dawn-details
+Umbreon,32/100,Rare,https://pokemon.tradingcarddex.com/database/Umbreon-32-100-Majestic-Dawn-details
+Unown [P],33/100,Rare,https://pokemon.tradingcarddex.com/database/Unown-P-33-100-Majestic-Dawn-details
+Vaporeon,34/100,Rare,https://pokemon.tradingcarddex.com/database/Vaporeon-34-100-Majestic-Dawn-details
+Ambipom,35/100,Uncommon,https://pokemon.tradingcarddex.com/database/Ambipom-35-100-Majestic-Dawn-details
+Fearow,36/100,Uncommon,https://pokemon.tradingcarddex.com/database/Fearow-36-100-Majestic-Dawn-details
+Grotle,37/100,Uncommon,https://pokemon.tradingcarddex.com/database/Grotle-37-100-Majestic-Dawn-details
+Kangaskhan,38/100,Uncommon,https://pokemon.tradingcarddex.com/database/Kangaskhan-38-100-Majestic-Dawn-details
+Lickitung,39/100,Uncommon,https://pokemon.tradingcarddex.com/database/Lickitung-39-100-Majestic-Dawn-details
+Manectric,40/100,Uncommon,https://pokemon.tradingcarddex.com/database/Manectric-40-100-Majestic-Dawn-details
+Monferno,41/100,Uncommon,https://pokemon.tradingcarddex.com/database/Monferno-41-100-Majestic-Dawn-details
+Mothim,42/100,Uncommon,https://pokemon.tradingcarddex.com/database/Mothim-42-100-Majestic-Dawn-details
+Pachirisu,43/100,Uncommon,https://pokemon.tradingcarddex.com/database/Pachirisu-43-100-Majestic-Dawn-details
+Prinplup,44/100,Uncommon,https://pokemon.tradingcarddex.com/database/Prinplup-44-100-Majestic-Dawn-details
+Raichu,45/100,Uncommon,https://pokemon.tradingcarddex.com/database/Raichu-45-100-Majestic-Dawn-details
+Scyther,46/100,Uncommon,https://pokemon.tradingcarddex.com/database/Scyther-46-100-Majestic-Dawn-details
+Staravia,47/100,Uncommon,https://pokemon.tradingcarddex.com/database/Staravia-47-100-Majestic-Dawn-details
+Sudowoodo,48/100,Uncommon,https://pokemon.tradingcarddex.com/database/Sudowoodo-48-100-Majestic-Dawn-details
+Unown [Q],49/100,Uncommon,https://pokemon.tradingcarddex.com/database/Unown-Q-49-100-Majestic-Dawn-details
+Aipom,50/100,Common,https://pokemon.tradingcarddex.com/database/Aipom-50-100-Majestic-Dawn-details
+Aipom,51/100,Common,https://pokemon.tradingcarddex.com/database/Aipom-51-100-Majestic-Dawn-details
+Bronzor,52/100,Common,https://pokemon.tradingcarddex.com/database/Bronzor-52-100-Majestic-Dawn-details
+Buneary,53/100,Common,https://pokemon.tradingcarddex.com/database/Buneary-53-100-Majestic-Dawn-details
+Burmy Sandy Cloak,54/100,Common,https://pokemon.tradingcarddex.com/database/Burmy-Sandy-Cloak-54-100-Majestic-Dawn-details
+Chatot,55/100,Common,https://pokemon.tradingcarddex.com/database/Chatot-55-100-Majestic-Dawn-details
+Chimchar,56/100,Common,https://pokemon.tradingcarddex.com/database/Chimchar-56-100-Majestic-Dawn-details
+Chimchar,57/100,Common,https://pokemon.tradingcarddex.com/database/Chimchar-57-100-Majestic-Dawn-details
+Chingling,58/100,Common,https://pokemon.tradingcarddex.com/database/Chingling-58-100-Majestic-Dawn-details
+Combee,59/100,Common,https://pokemon.tradingcarddex.com/database/Combee-59-100-Majestic-Dawn-details
+Croagunk,60/100,Common,https://pokemon.tradingcarddex.com/database/Croagunk-60-100-Majestic-Dawn-details
+Drifloon,61/100,Common,https://pokemon.tradingcarddex.com/database/Drifloon-61-100-Majestic-Dawn-details
+Eevee,62/100,Common,https://pokemon.tradingcarddex.com/database/Eevee-62-100-Majestic-Dawn-details
+Eevee,63/100,Common,https://pokemon.tradingcarddex.com/database/Eevee-63-100-Majestic-Dawn-details
+Electrike,64/100,Common,https://pokemon.tradingcarddex.com/database/Electrike-64-100-Majestic-Dawn-details
+Glameow,65/100,Common,https://pokemon.tradingcarddex.com/database/Glameow-65-100-Majestic-Dawn-details
+Hippopotas,66/100,Common,https://pokemon.tradingcarddex.com/database/Hippopotas-66-100-Majestic-Dawn-details
+Kabuto,67/100,Common,https://pokemon.tradingcarddex.com/database/Kabuto-67-100-Majestic-Dawn-details
+Munchlax,68/100,Common,https://pokemon.tradingcarddex.com/database/Munchlax-68-100-Majestic-Dawn-details
+Omanyte,69/100,Common,https://pokemon.tradingcarddex.com/database/Omanyte-69-100-Majestic-Dawn-details
+Pikachu,70/100,Common,https://pokemon.tradingcarddex.com/database/Pikachu-70-100-Majestic-Dawn-details
+Piplup,71/100,Common,https://pokemon.tradingcarddex.com/database/Piplup-71-100-Majestic-Dawn-details
+Piplup,72/100,Common,https://pokemon.tradingcarddex.com/database/Piplup-72-100-Majestic-Dawn-details
+Shellos East Sea,73/100,Common,https://pokemon.tradingcarddex.com/database/Shellos-East-Sea-73-100-Majestic-Dawn-details
+Spearow,74/100,Common,https://pokemon.tradingcarddex.com/database/Spearow-74-100-Majestic-Dawn-details
+Starly,75/100,Common,https://pokemon.tradingcarddex.com/database/Starly-75-100-Majestic-Dawn-details
+Stunky,76/100,Common,https://pokemon.tradingcarddex.com/database/Stunky-76-100-Majestic-Dawn-details
+Turtwig,77/100,Common,https://pokemon.tradingcarddex.com/database/Turtwig-77-100-Majestic-Dawn-details
+Turtwig,78/100,Common,https://pokemon.tradingcarddex.com/database/Turtwig-78-100-Majestic-Dawn-details
+Dawn Stadium,79/100,Uncommon,https://pokemon.tradingcarddex.com/database/Dawn-Stadium-79-100-Majestic-Dawn-details
+Dusk Ball,80/100,Uncommon,https://pokemon.tradingcarddex.com/database/Dusk-Ball-80-100-Majestic-Dawn-details
+Energy Restore,81/100,Uncommon,https://pokemon.tradingcarddex.com/database/Energy-Restore-81-100-Majestic-Dawn-details
+Fossil Excavator,82/100,Uncommon,https://pokemon.tradingcarddex.com/database/Fossil-Excavator-82-100-Majestic-Dawn-details
+Mom's Kindness,83/100,Uncommon,https://pokemon.tradingcarddex.com/database/Moms-Kindness-83-100-Majestic-Dawn-details
+Old Amber,84/100,Uncommon,https://pokemon.tradingcarddex.com/database/Old-Amber-84-100-Majestic-Dawn-details
+Poké Ball,85/100,Uncommon,https://pokemon.tradingcarddex.com/database/Pok-Ball-85-100-Majestic-Dawn-details
+Quick Ball,86/100,Uncommon,https://pokemon.tradingcarddex.com/database/Quick-Ball-86-100-Majestic-Dawn-details
+Super Scoop Up,87/100,Uncommon,https://pokemon.tradingcarddex.com/database/Super-Scoop-Up-87-100-Majestic-Dawn-details
+Warp Point,88/100,Uncommon,https://pokemon.tradingcarddex.com/database/Warp-Point-88-100-Majestic-Dawn-details
+Dome Fossil,89/100,Common,https://pokemon.tradingcarddex.com/database/Dome-Fossil-89-100-Majestic-Dawn-details
+Energy Search,90/100,Common,https://pokemon.tradingcarddex.com/database/Energy-Search-90-100-Majestic-Dawn-details
+Helix Fossil,91/100,Common,https://pokemon.tradingcarddex.com/database/Helix-Fossil-91-100-Majestic-Dawn-details
+Call Energy,92/100,Uncommon,https://pokemon.tradingcarddex.com/database/Call-Energy-92-100-Majestic-Dawn-details
+Darkness Energy,93/100,Uncommon,https://pokemon.tradingcarddex.com/database/Darkness-Energy-93-100-Majestic-Dawn-details
+Health Energy,94/100,Uncommon,https://pokemon.tradingcarddex.com/database/Health-Energy-94-100-Majestic-Dawn-details
+Metal Energy,95/100,Uncommon,https://pokemon.tradingcarddex.com/database/Metal-Energy-95-100-Majestic-Dawn-details
+Recover Energy,96/100,Uncommon,https://pokemon.tradingcarddex.com/database/Recover-Energy-96-100-Majestic-Dawn-details
+Garchomp LV.X,97/100,Rare Holo LV.X,https://pokemon.tradingcarddex.com/database/Garchomp-LVX-97-100-Majestic-Dawn-details
+Glaceon LV.X,98/100,Rare Holo LV.X,https://pokemon.tradingcarddex.com/database/Glaceon-LVX-98-100-Majestic-Dawn-details
+Leafeon LV.X,99/100,Rare Holo LV.X,https://pokemon.tradingcarddex.com/database/Leafeon-LVX-99-100-Majestic-Dawn-details
+Porygon-Z LV.X,100/100,Rare Holo LV.X,https://pokemon.tradingcarddex.com/database/Porygon-Z-LVX-100-100-Majestic-Dawn-details
